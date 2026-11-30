@@ -30,6 +30,8 @@ _High-Performance Desktop PC_
 
 Rob's main workstation PC located at his desk in the office upstairs. Connected to the local network through the [TP-Link Switch](tp-link_switch.md#physical-overview){ data-preview }.
 
+![Windows 11](https://img.shields.io/badge/Windows-11_Pro-0078d4)
+
 **Hostname**
 
 - `Rob-Desktop`

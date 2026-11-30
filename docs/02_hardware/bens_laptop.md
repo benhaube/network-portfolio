@@ -31,7 +31,7 @@ _ThinkPad X1 Yoga_
 
 Ben's main laptop PC, a ThinkPad X1 Yoga, used primarily for getting work done on-the-go. A mobile device connected to the Trusted Wi-Fi network _(SSID: `Home`)_.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/161/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/161/uptime)
+![status badge](https://uptime.rac3r4life.online/api/badge/161/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/161/uptime)&ensp;![Fedora release version](https://img.shields.io/fedora/v/fedora-release/f45?label=Fedora&color=51A2DA)
 
 **Hostname**
 
@@ -45,7 +45,7 @@ Ben's main laptop PC, a ThinkPad X1 Yoga, used primarily for getting work done o
 
 **OS / Firmware**
 
-- [:brands-fedora:&ensp;Fedora Linux](https://fedoraproject.org/kde/ "Download Fedora (KDE Plasma)"){ external-link }&ensp;![Fedora kernel version](https://img.shields.io/fedora/v/kernel/f45?label=kernel&color=51A2DA){ style="vertical-align: middle;" }
+- [:brands-fedora:&ensp;Fedora Linux](https://fedoraproject.org/kde/ "Download Fedora (KDE Plasma)"){ external-link }
 { .no-bullets }
 
 **Credentials**

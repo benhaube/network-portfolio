@@ -32,7 +32,7 @@ _Primary DNS Server_
 
 The primary DNS server in the [Technitium](../03_services/technitium.md#overview){ data-preview } cluster. It is a VM hosted on the rack-mounted [ZimaOS NAS](zimaos_nas.md#device-overview){ data-preview }.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/119/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/119/uptime)
+![status badge](https://uptime.rac3r4life.online/api/badge/119/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/119/uptime)&ensp;![Debian version](https://img.shields.io/badge/Debian-v13_trixie-A80030)
 
 **Hostname**
 
@@ -51,7 +51,7 @@ The primary DNS server in the [Technitium](../03_services/technitium.md#overview
 
 **Operating System**
 
-- [:brands-debian:&ensp;Debian Linux](https://www.debian.org/distrib/ "Download Debian"){ external-link }&ensp;![trixie v13](https://img.shields.io/badge/trixie-v13-A80030){ style="vertical-align: middle;" }
+- [:brands-debian:&ensp;Debian Linux](https://www.debian.org/distrib/ "Download Debian"){ external-link }
 { .no-bullets }
 
 **Host Node**

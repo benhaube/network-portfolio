@@ -30,7 +30,7 @@ _Modified Creality K1C_
 
 The Creality K1C 3D-printer located in the office upstairs, and connected to the local network through 2.4 GHz Wi-Fi _(SSID: `Home`)_. Affectionately, named 'Kacey' as a play on the model name, K1C.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/169/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/169/uptime)
+![status badge](https://uptime.rac3r4life.online/api/badge/169/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/169/uptime)&ensp;![Firmware version 1.3.3.46](https://img.shields.io/badge/Firmware-v1.3.3.46-12A34C)
 
 !!! links
 
@@ -50,11 +50,11 @@ The Creality K1C 3D-printer located in the office upstairs, and connected to the
 
 **OS / Firmware**
 
-- [:brands-creality:&ensp;Creality FW](https://www.crealitycloud.com/downloads/firmware/flagship-series/k1c "Download Firmware Images"){ external-link }&ensp;![version 1.3.3.46](https://img.shields.io/badge/1.3.3.46-12A34C){ style='vertical-align: middle;' }
+- [:brands-creality:&ensp;Creality FW](https://www.crealitycloud.com/downloads/firmware/flagship-series/k1c "Download Firmware Images"){ external-link }
 { .no-bullets }
-- [:symbols-tux:&ensp;Buildroot](https://buildroot.org/){ external-link }&ensp;![version 2020.02.1](https://img.shields.io/badge/2020.02.1-EDC92F){ style='vertical-align: middle;' }
+- [:symbols-tux:&ensp;Buildroot](https://buildroot.org/){ external-link }
 { .no-bullets }
-- [:services-klipper:&ensp;Klipper](https://www.klipper3d.org/Releases.html#klipper-0130){ external-link }&ensp;![version 0.13.0](https://img.shields.io/badge/0.13.0-b12f35){ style='vertical-align: middle;' }
+- [:services-klipper:&ensp;Klipper](https://www.klipper3d.org/Releases.html#klipper-0130){ external-link }
 { .no-bullets }
 
 **Credentials**

@@ -31,7 +31,7 @@ _High-Performance Desktop PC_
 
 Ben's main workstation PC located at his desk in the office upstairs. Connected to the local network through the [TP-Link Switch](tp-link_switch.md#physical-overview){ data-preview }.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/160/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/160/uptime)
+![status badge](https://uptime.rac3r4life.online/api/badge/160/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/160/uptime)&ensp;![Fedora release version](https://img.shields.io/fedora/v/fedora-release/f45?label=Fedora&color=51A2DA)
 
 **Hostname**
 
@@ -45,7 +45,7 @@ Ben's main workstation PC located at his desk in the office upstairs. Connected 
 
 **OS / Firmware**
 
-- [:brands-fedora:&ensp;Fedora Linux](https://fedoraproject.org/kde/ "Download Fedora (KDE Plasma)"){ external-link }&ensp;![Fedora kernel version](https://img.shields.io/fedora/v/kernel/f45?label=kernel&color=51A2DA){ style="vertical-align: middle;" }
+- [:brands-fedora:&ensp;Fedora Linux](https://fedoraproject.org/kde/ "Download Fedora (KDE Plasma)"){ external-link }
 { .no-bullets }
 
 **Credentials**

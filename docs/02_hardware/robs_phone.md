@@ -28,6 +28,8 @@ _Samsung Galaxy S25+_
 
 Rob's main mobile device. A Samsung Galaxy S25+ connected to the Trusted Wi-Fi network _(SSID: `Home`)_.
 
+![Android v17](https://img.shields.io/badge/Android-v17-3DDC84)
+
 **Hostname**
 
 - `robert-s-s25`
@@ -35,7 +37,7 @@ Rob's main mobile device. A Samsung Galaxy S25+ connected to the Trusted Wi-Fi n
 
 **OS / Firmware**
 
-- [:brands-android-2:&ensp;Android 17](https://www.android.com/){ external-link }
+- [:brands-android-2:&ensp;Android](https://www.android.com/){ external-link }
 { .no-bullets }
 
 **Credentials**

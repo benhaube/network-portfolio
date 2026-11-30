@@ -33,7 +33,7 @@ _Reverse-Proxy Server_
 
 A tiny, low-power server acting as a dedicated as Caddy reverse-proxy, giving unique `.internal` FQDNs to services hosted on the local network. Located on the stationary printer cart in the office upstairs, and connected to the local network via 2.4 GHz Wi-Fi _(SSID: `Home`)_.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/121/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/121/uptime)
+![status badge](https://uptime.rac3r4life.online/api/badge/121/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/121/uptime)&ensp;![Debian version](https://img.shields.io/badge/Debian-v13_trixie-A80030)
 
 **Hostname**
 
@@ -47,7 +47,7 @@ A tiny, low-power server acting as a dedicated as Caddy reverse-proxy, giving un
 
 **OS / Firmware**
 
-- [:brands-debian:&ensp;Debian Linux](https://www.debian.org/distrib/ "Download Debian"){ external-link }&ensp;![trixie v13](https://img.shields.io/badge/trixie-v13-A80030){ style="vertical-align: middle;" }
+- [:brands-debian:&ensp;Debian Linux](https://www.debian.org/distrib/ "Download Debian"){ external-link }
 { .no-bullets }
 
 **Credentials**

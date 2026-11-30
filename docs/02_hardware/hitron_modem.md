@@ -30,12 +30,7 @@ _DOCSIS 3.1 Cable Modem_
 
 The DOCSIS 3.1 cable modem that communicates with the ISP _([Xfinity](https://www.xfinity.com/overview){ external-link })_. Located in the 10-inch server rack.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/158/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/158/uptime)
-
-**OS / Firmware**
-
-- Hitron FW&ensp;![version 7.3.5.3.2b2](https://img.shields.io/badge/version-7.3.5.3.2b2-009CE5){ style='vertical-align: middle;' }
-{ .no-bullets }
+![status badge](https://uptime.rac3r4life.online/api/badge/158/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/158/uptime)&ensp;![Firmware version 7.3.5.3.2b2](https://img.shields.io/badge/Firmware-v7.3.5.3.2b2-009CE5)
 
 ### :symbols-map-pin:&ensp;Location
 

@@ -30,7 +30,7 @@ _AiMesh Node_
 
 A secondary router located on the stationary printer cart in the office upstairs, acting as an "_AiMesh_" node to expand Wi-Fi coverage to the upper levels. All settings and firmware updates are managed through the main router's Web-UI.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/127/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/127/uptime)
+![status badge](https://uptime.rac3r4life.online/api/badge/127/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/127/uptime)&ensp;![Firmware version 3004.386_53370](https://img.shields.io/badge/Firmware-3004.386__53370-1982FF)
 
 **Hostname**
 
@@ -44,7 +44,7 @@ A secondary router located on the stationary printer cart in the office upstairs
 
 **OS / Firmware**
 
-- [:symbols-wizard-hat:&ensp;asuswrt](https://www.asus.com/us/content/asuswrt/){ external-link }&ensp;![3004.386_53370](https://img.shields.io/badge/3004.386__53370-1982FF){ style="vertical-align: middle;" }
+- [:symbols-wizard-hat:&ensp;asuswrt](https://www.asus.com/us/content/asuswrt/){ external-link }
 { .no-bullets }
 
 **Credentials**

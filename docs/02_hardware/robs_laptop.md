@@ -30,6 +30,8 @@ _ASUS TUF Gaming A16_
 
 Rob's laptop PC, an ASUS TUF Gaming laptop, used for work and gaming. A mobile device primarily connected to the Trusted Wi-Fi network _(SSID: `Home`)_. However, sometimes it has a 2.5 Gb/s Ethernet connection through the rack-mounted [Ugreen Switch](ugreen_switch.md#physical-overview){ data-preview }.
 
+![Windows 11](https://img.shields.io/badge/Windows-11_Pro-0078d4)
+
 **Hostname**
 
 - `ems1`

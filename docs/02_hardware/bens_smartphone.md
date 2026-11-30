@@ -28,6 +28,8 @@ _Google Pixel 9 Pro_
 
 Ben's main mobile device. A Google Pixel 9 Pro connected to the Trusted Wi-Fi network _(SSID: `Home`)_.
 
+![Android v17](https://img.shields.io/badge/Android-v17-3DDC84)
+
 **Hostname**
 
 - `ben-s-phone`
@@ -35,7 +37,7 @@ Ben's main mobile device. A Google Pixel 9 Pro connected to the Trusted Wi-Fi ne
 
 **OS / Firmware**
 
-- [:brands-android-2:&ensp;Android 17](https://www.android.com/){ external-link }
+- [:brands-android-2:&ensp;Android](https://www.android.com/){ external-link }
 { .no-bullets }
 
 **Credentials**

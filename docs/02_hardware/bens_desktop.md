@@ -38,6 +38,11 @@ Ben's main workstation PC located at his desk in the office upstairs. Connected 
 - `bens-workstation`
 { .no-bullets }
 
+**FQDN**
+
+- `bens-workstation.internal`
+{ .no-bullets }
+
 **OS / Firmware**
 
 - [:brands-fedora:&ensp;Fedora Linux](https://fedoraproject.org/kde/ "Download Fedora (KDE Plasma)"){ external-link }&ensp;![Fedora kernel version](https://img.shields.io/fedora/v/kernel/f45?label=kernel&color=51A2DA){ style="vertical-align: middle;" }

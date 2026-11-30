@@ -43,6 +43,11 @@ The Creality K1C 3D-printer located in the office upstairs, and connected to the
 - `k1c-a71e`
 { .no-bullets }
 
+**FQDN**
+
+- `kacey.internal`
+{ .no-bullets }
+
 **OS / Firmware**
 
 - [:brands-creality:&ensp;Creality FW](https://www.crealitycloud.com/downloads/firmware/flagship-series/k1c "Download Firmware Images"){ external-link }&ensp;![version 1.3.3.46](https://img.shields.io/badge/1.3.3.46-12A34C){ style='vertical-align: middle;' }

@@ -40,6 +40,13 @@ The primary rack-mounted NAS server & VM host for the local network. With a [Zim
 - `ZimaOS-NAS`
 { .no-bullets }
 
+**FQDN**
+
+- `storage-server.internal`
+{ .no-bullets }
+- `storage-server-2.internal`
+{ .no-bullets }
+
 **OS / Firmware**
 
 - [:services-zimaos:&ensp;ZimaOS](https://www.zimaspace.com/zimaos "Download ZimaOS"){ external-link }&ensp;![ZimaOS release version](https://img.shields.io/github/v/release/IceWhaleTech/ZimaOS?label=&color=%23FFAA00){ style="vertical-align: middle;" }

@@ -38,6 +38,11 @@ Ben's main laptop PC, a ThinkPad X1 Yoga, used primarily for getting work done o
 - `ben-laptop`
 { .no-bullets }
 
+**FQDN**
+
+- `bens-laptop.internal`
+{ .no-bullets }
+
 **OS / Firmware**
 
 - [:brands-fedora:&ensp;Fedora Linux](https://fedoraproject.org/kde/ "Download Fedora (KDE Plasma)"){ external-link }&ensp;![Fedora kernel version](https://img.shields.io/fedora/v/kernel/f45?label=kernel&color=51A2DA){ style="vertical-align: middle;" }

@@ -42,6 +42,11 @@ The secondary DNS server in the [Technitium](../03_services/technitium.md#overvi
 - `home-assistant` _(VLAN53 / `wlan0`)_
 { .no-bullets }
 
+**FQDN**
+
+- `pi-server.internal`
+{ .no-bullets }
+
 **OS / Firmware**
 
 - [:brands-debian:&ensp;Debian Linux](https://www.debian.org/distrib/ "Download Debian"){ external-link }&ensp;![trixie v13](https://img.shields.io/badge/trixie-v13-A80030){ style="vertical-align: middle;" }

@@ -39,6 +39,11 @@ The primary DNS server in the [Technitium](../03_services/technitium.md#overview
 - `debian-vm`
 { .no-bullets }
 
+**FQDN**
+
+- `debian-vm.internal`
+{ .no-bullets }
+
 **Hypervisor**
 
 - [:services-zimaos:&ensp;ZimaOS](https://www.zimaspace.com/zimaos "Download ZimaOS"){ external-link } _(KVM / QEMU)_

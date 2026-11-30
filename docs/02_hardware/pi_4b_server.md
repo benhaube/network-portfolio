@@ -51,6 +51,7 @@ The secondary DNS server in the [Technitium](../03_services/technitium.md#overvi
 
 -   [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
 { .no-bullets }
+    - Local Network&ensp;:symbols-move-right:&ensp;"admin @ pi-server"
     - SSH Keys&ensp;:symbols-move-right:&ensp;"Pi 4B Server (admin)"
 
 ### :symbols-map-pin:&ensp;Location

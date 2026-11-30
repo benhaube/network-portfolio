@@ -47,7 +47,8 @@ Ben's main workstation PC located at his desk in the office upstairs. Connected 
 
 -   [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
 { .no-bullets }
-    - Local Network&ensp;:symbols-move-right:&ensp;"Local User @ Ben's-Workstation"
+    - Local Network&ensp;:symbols-move-right:&ensp;"bhaube @ bens-workstation"
+    - SSH Keys&ensp;:symbols-move-right:&ensp;"Ben's-Workstation (bhaube)"
 
 ### :symbols-brick-wall-shield:&ensp;Device Security
 

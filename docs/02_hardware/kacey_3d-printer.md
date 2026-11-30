@@ -57,7 +57,7 @@ The Creality K1C 3D-printer located in the office upstairs, and connected to the
 - [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
 { .no-bullets }
     - Local Network&ensp;:symbols-move-right:&ensp;"Fluidd (Creality K1C)"
-    - Local Network&ensp;:symbols-move-right:&ensp;"Root User @ Kacey"
+    - Local Network&ensp;:symbols-move-right:&ensp;"root @ k1c-a71e"
     - SSH Keys&ensp;:symbols-move-right:&ensp;"Kacey (root)"
 
 ### :symbols-map-pin:&ensp;Location

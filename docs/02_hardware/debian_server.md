@@ -58,6 +58,7 @@ The primary DNS server in the [Technitium](../03_services/technitium.md#overview
 
 -   [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
 { .no-bullets }
+    - Local Network&ensp;:symbols-move-right:&ensp;"server-admin @ debian-vm"
     - SSH Keys&ensp;:symbols-move-right:&ensp;"Debian Server (server-admin)"
 
 ### :symbols-square-activity:&ensp;Resource Allocation

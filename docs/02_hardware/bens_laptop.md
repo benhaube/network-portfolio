@@ -47,7 +47,7 @@ Ben's main laptop PC, a ThinkPad X1 Yoga, used primarily for getting work done o
 
 -   [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
 { .no-bullets }
-    - Local Network&ensp;:symbols-move-right:&ensp;"Local User @ Ben's-Laptop"
+    - Local Network&ensp;:symbols-move-right:&ensp;"bhaube @ ben-laptop"
 
 ### :symbols-brick-wall-shield:&ensp;Device Security
 

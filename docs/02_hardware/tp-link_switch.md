@@ -30,6 +30,8 @@ _Model SG105_
 
 A gigabit desktop switch _(5-port)_ distributing Ethernet connections to devices in the office. It is located on the floor underneath the stationary printer cart.
 
+![Model No. SG105](https://img.shields.io/badge/Model_No.-SG105-4ACBD6)
+
 **Power Source**
 
 - :symbols-plug:&ensp;Wall Wart _(5V / 0.6A)_

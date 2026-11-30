@@ -30,6 +30,8 @@ _Model UM106X_
 
 A rack-mounted 2.5 gigabit switch in the living room with a 10 Gb/s SFP+ uplink to the router, distributing Ethernet connections to the devices in the 10-inch server rack with extra ports available for future network expansion.
 
+![Model No. UM106X](https://img.shields.io/badge/Model_No.-UM106X-02D591)
+
 **Power Source**
 
 - :symbols-plug:&ensp;Wall wart _(12.0V / 1.0A)_
@@ -74,23 +76,21 @@ A rack-mounted 2.5 gigabit switch in the living room with a 10 Gb/s SFP+ uplink 
 
 !!! visual inline "Visual Indicators"
 
-    **Ethernet Ports**
+    **Ethernet Ports:**
 
-    - :symbols-led:&ensp;**Green:** 2500 Mb/s
-    { .no-bullets }
-    - :symbols-led:&ensp;**Amber:** 10/100/1000 Mb/s
-    { .no-bullets }
-    - :symbols-led-on:&ensp;**Flashing:** Network Activity
-    { .no-bullets }
+    :symbols-led:&ensp;**Green:** 2500 Mb/s
 
-    **SFP+ Port**
+    :symbols-led:&ensp;**Amber:** 10/100/1000 Mb/s
 
-    - :symbols-led:&ensp;**Green:** 10 Gb/s
-    { .no-bullets }
-    - :symbols-led:&ensp;**Amber:** 1000 / 2500 Mb/s
-    { .no-bullets }
-    - :symbols-led-on:&ensp;**Flashing:** Network Activity
-    { .no-bullets }
+    :symbols-led-on:&ensp;**Flashing:** Network Activity
+
+    **SFP+ Ports:**
+
+    :symbols-led:&ensp;**Green:** 10 Gb/s
+
+    :symbols-led:&ensp;**Amber:** 1000 / 2500 Mb/s
+
+    :symbols-led-on:&ensp;**Flashing:** Network Activity
 
 !!! warning inline "Troubleshooting"
 

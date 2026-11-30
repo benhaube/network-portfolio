@@ -31,6 +31,8 @@ _Model LS1005G_
 
 A gigabit desktop switch _(5-port)_ distributing Ethernet connections to devices in the TV stand in the living room. Located on the back of the TV stand, attached with Velcro.
 
+![Model No. LS1005G](https://img.shields.io/badge/Model_No.-LS1005G-4ACBD6)
+
 **Power Source**
 
 - :symbols-plug:&ensp;Wall Wart _(5V / 0.6A)_

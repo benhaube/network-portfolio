@@ -4,24 +4,13 @@ x-arcane:
 services:
   couchdb:
     container_name: obsidian-livesync
-    image: couchdb:3.5.0
+    image: couchdb:latest
     restart: unless-stopped
     ports:
-      - mode: ingress
-        target: 5984
-        published: "5984"
-        protocol: tcp
+      - 5984:5984
     volumes:
-      - type: bind
-        source: /DATA/AppData/obsidian-livesync/data/couchdb
-        target: /opt/couchdb/data
-        bind:
-          create_host_path: true
-      - type: bind
-        source: /DATA/AppData/obsidian-livesync/data/local.ini
-        target: /opt/couchdb/etc/local.ini
-        bind:
-          create_host_path: true
+      - /DATA/AppData/obsidian-livesync/data/couchdb:/opt/couchdb/data
+      - /DATA/AppData/obsidian-livesync/data/local.ini:/opt/couchdb/etc/local.ini
     environment:
-      - COUCHDB_PASSWORD=password # (1)!
-      - COUCHDB_USER=admin
+      - COUCHDB_PASSWORD=${PASSWORD}
+      - COUCHDB_USER=${USER}

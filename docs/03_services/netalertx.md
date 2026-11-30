@@ -69,11 +69,10 @@ Centralized network visibility and continuous asset discovery. Monitor devices, 
 
 ### :symbols-folder-git-2:&ensp;Data Directories
 
-| Contents            | Path                                                 |
-| :------------------ | :--------------------------------------------------- |
-| Docker Compose File | `/media/nvme0n1p1/AppData/netalertx/compose.yaml`    |
-| Configuration File  | `/media/nvme0n1p1/AppData/netalertx/config/app.conf` |
-| Database File       | `/media/nvme0n1p1/AppData/netalertx/db/app.db`       |
+| Contents            | Path                                                            |
+| :------------------ | :-------------------------------------------------------------- |
+| Docker Compose File | `/media/nvme0n1p1/AppData/dockge/stacks/netalertx/compose.yaml` |
+| App Data            | `/media/nvme0n1p1/AppData/netalertx/`                           |
 
 ### :symbols-file-code-corner:&ensp;Docker Compose File
 

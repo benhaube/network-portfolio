@@ -79,9 +79,9 @@ Ben's main mobile device. A Google Pixel 9 Pro connected to the Trusted Wi-Fi ne
 | :-------- | :--------------------------------------- | :------------------ | :------------------------------------------------------------------------------------------ |
 | Wi-Fi     | `DHCP`                                   | `08:8B:C8:4E:19:7B` | [:symbols-wifi-lock:&nbsp;Home](asus_rt-be92u.md#wi-fi-networks){ data-preview } _(VLAN50)_ |
 
-| Interface | VLAN { data-sort-method="number" } | FQDN                   | DNS Servers { data-sort-method="dotsep" } | Gateway { data-sort-method="dotsep" } |
-| :-------- | :--------------------------------- | :--------------------- | :---------------------------------------- | :------------------------------------ |
-| Wi-Fi     | :symbols-shield:&nbsp;VLAN50       | `ben-s-phone.internal` | `192.168.50.6` `192.168.50.2`             | `192.168.50.1`                        |
+| Interface | VLAN { data-sort-method="number" } | FQDN | DNS Servers { data-sort-method="dotsep" } | Gateway { data-sort-method="dotsep" } |
+| :-------- | :--------------------------------- | :--- | :---------------------------------------- | :------------------------------------ |
+| Wi-Fi     | :symbols-shield:&nbsp;VLAN50       | `-`  | `192.168.50.6` `192.168.50.2`             | `192.168.50.1`                        |
 
 ## :symbols-folder-tree:&ensp;Storage & Mounts
 

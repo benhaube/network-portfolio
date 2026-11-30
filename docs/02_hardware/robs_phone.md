@@ -77,9 +77,9 @@ Rob's main mobile device. A Samsung Galaxy S25+ connected to the Trusted Wi-Fi n
 | :-------- | :--------------------------------------- | :------------------ | :------------------------------------------------------------------------------------------ |
 | Wi-Fi     | `DHCP`                                   | `1A:5C:54:48:81:37` | [:symbols-wifi-lock:&nbsp;Home](asus_rt-be92u.md#wi-fi-networks){ data-preview } _(VLAN50)_ |
 
-| Interface | VLAN { data-sort-method="number" } | FQDN                    | DNS Servers { data-sort-method="none" } | Gateway { data-sort-method="dotsep" } |
-| :-------- | :--------------------------------- | :---------------------- | :-------------------------------------- | :------------------------------------ |
-| Wi-Fi     | :symbols-shield:&nbsp;VLAN50       | `robert-s-s25.internal` | `192.168.50.6` `192.168.50.2`           | `192.168.50.1`                        |
+| Interface | VLAN { data-sort-method="number" } | FQDN | DNS Servers { data-sort-method="none" } | Gateway { data-sort-method="dotsep" } |
+| :-------- | :--------------------------------- | :--- | :-------------------------------------- | :------------------------------------ |
+| Wi-Fi     | :symbols-shield:&nbsp;VLAN50       | `-`  | `192.168.50.6` `192.168.50.2`           | `192.168.50.1`                        |
 
 ## :symbols-folders:&ensp;Storage & Mounts
 

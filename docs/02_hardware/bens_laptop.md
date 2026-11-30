@@ -141,10 +141,10 @@ Ben's main laptop PC, a ThinkPad X1 Yoga, used primarily for getting work done o
 
 ### :symbols-tux:&ensp;Native Linux
 
-| Service                                                                | Port(s) { data-sort-method="number" } | Role / Notes { data-sort-method="none" }                                                             |
-| :--------------------------------------------------------------------- | :-----------------------------------: | :--------------------------------------------------------------------------------------------------- |
-| [:services-beszel:&nbsp;Beszel Agent](../03_services/beszel.md)        |                `45876`                | Agent for Beszel Hub *(hosted on [Pi 4B Server](pi_4b_server.md#docker-container){ data-preview })*. |
-| [:services-syncthing-alt:&nbsp;Syncthing](../03_services/syncthing.md) |     `8384`<br>`22000`<br>`21027`      | Open decentralized file synchronization.                                                             |
+| Service                                                                | Port(s) { data-sort-method="number" } | Status                                                                                                               | Role / Notes { data-sort-method="none" }                                                             |
+| :--------------------------------------------------------------------- | :-----------------------------------: | :------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------- |
+| [:services-beszel:&nbsp;Beszel Agent](../03_services/beszel.md)        |                `45876`                | ![Beszel status](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' }      | Agent for Beszel Hub *(hosted on [Pi 4B Server](pi_4b_server.md#docker-container){ data-preview })*. |
+| [:services-syncthing-alt:&nbsp;Syncthing](../03_services/syncthing.md) |     `8384`<br>`22000`<br>`21027`      | ![Syncthing status](https://uptime.rac3r4life.online/api/badge/201/status?label=){ style='vertical-align: middle;' } | Open decentralized file synchronization.                                                             |
 
 ---
 

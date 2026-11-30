@@ -6,7 +6,7 @@ x-arcane:
 
 services:
   yt-dlp-webui:
-    image: marcobaobao/yt-dlp-webui:latest
+    image: ghcr.io/marcopiovanello/yt-dlp-web-ui
     restart: unless-stopped
     ports:
       - 3033:3033

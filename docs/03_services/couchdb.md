@@ -57,9 +57,9 @@ Seamless multi-primary syncing database with an intuitive HTTP / JSON API, desig
 
 ## :symbols-package-search:&ensp;Deployment Details
 
-| Host Device                                                          | Method                                    | Container Name      | Image           | Status { data-sort-method="none" }                                                                              | Port(s) |
-| :------------------------------------------------------------------- | :---------------------------------------- | :------------------ | :-------------- | :-------------------------------------------------------------------------------------------------------------- | :------ |
-| [:symbols-server-nas:&nbsp;ZimaOS NAS](../02_hardware/zimaos_nas.md) | :symbols-container:&nbsp;Docker Container | `obsidian-livesync` | `couchdb:3.5.0` | ![status badge](https://uptime.rac3r4life.online/api/badge/88/status?label=){ style='vertical-align: middle;' } | `5984`  |
+| Host Device                                                          | Method                                    | Container Name      | Image            | Status { data-sort-method="none" }                                                                              | Port(s) |
+| :------------------------------------------------------------------- | :---------------------------------------- | :------------------ | :--------------- | :-------------------------------------------------------------------------------------------------------------- | :------ |
+| [:symbols-server-nas:&nbsp;ZimaOS NAS](../02_hardware/zimaos_nas.md) | :symbols-container:&nbsp;Docker Container | `obsidian-livesync` | `couchdb:latest` | ![status badge](https://uptime.rac3r4life.online/api/badge/88/status?label=){ style='vertical-align: middle;' } | `5984`  |
 
 ---
 
@@ -80,8 +80,6 @@ Seamless multi-primary syncing database with an intuitive HTTP / JSON API, desig
 ``` yaml { .mono-title title="../AppData/dockge/stacks/obsidian-livesync/compose.yaml" linenums="1" }
 --8<-- "code/yaml/couchdb.yml"
 ```
-
-1. Leave the default password in the Docker compose file, and change the password from the CouchDB Web UI.
 
 ### :symbols-file-cog:&ensp;Config File
 

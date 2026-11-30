@@ -20,7 +20,7 @@ hide:
 
 _Download Videos from YouTube_
 
-[Docker Hub&ensp;:brands-docker:](https://hub.docker.com/r/marcobaobao/yt-dlp-webui){ .md-button .md-button--primary }&emsp;[Documentation&ensp;:symbols-files:](https://deepwiki.com/qokelate/yt-dlp-webui/2-getting-started){ .md-button .md-button--primary }
+[GitHub&ensp;:brands-github:](https://github.com/marcopiovanello/yt-dlp-web-ui){ .md-button .md-button--primary }&emsp;[Documentation&ensp;:symbols-files:](https://github.com/marcopiovanello/yt-dlp-web-ui/wiki){ .md-button .md-button--primary }
 
 ---
 
@@ -31,7 +31,7 @@ _Download Videos from YouTube_
 
 High performance extendable Web-UI and RPC server for `yt-dlp` with low impact on resources.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/91/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/91/uptime)
+![status badge](https://uptime.rac3r4life.online/api/badge/91/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/91/uptime)&ensp;![Release badge](https://img.shields.io/github/v/release/marcopeocchi/yt-dlp-web-ui?label=Release&color=FF0000)
 
 **Port(s)**
 
@@ -47,15 +47,17 @@ High performance extendable Web-UI and RPC server for `yt-dlp` with low impact o
 
 **Credentials**
 
+-   [:services-authentik:&ensp;Authentik OAuth](https://auth.rac3r4life.online){ external-link }
+{ .no-bullets }
 -   [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
 { .no-bullets }
     - Local Network&ensp;:symbols-move-right:&ensp;"yt-dlp-webui"
 
 ## :symbols-package-search:&ensp;Deployment Details
 
-| Host Device                                                          | Method                                    | Container Name | Image                             | Status { data-sort-method="none" }                                                                              | Port(s) |
-| :------------------------------------------------------------------- | :---------------------------------------- | :------------- | :-------------------------------- | :-------------------------------------------------------------------------------------------------------------- | :------ |
-| [:symbols-server-nas:&nbsp;ZimaOS NAS](../02_hardware/zimaos_nas.md) | :symbols-container:&nbsp;Docker Container | `yt-dlp-webui` | `marcobaobao/yt-dlp-webui:latest` | ![status badge](https://uptime.rac3r4life.online/api/badge/91/status?label=){ style='vertical-align: middle;' } | `3033`  |
+| Host Device                                                          | Method                                    | Container Name | Image                                   | Status { data-sort-method="none" }                                                                              | Port(s) |
+| :------------------------------------------------------------------- | :---------------------------------------- | :------------- | :-------------------------------------- | :-------------------------------------------------------------------------------------------------------------- | :------ |
+| [:symbols-server-nas:&nbsp;ZimaOS NAS](../02_hardware/zimaos_nas.md) | :symbols-container:&nbsp;Docker Container | `yt-dlp-webui` | `ghcr.io/marcopiovanello/yt-dlp-web-ui` | ![status badge](https://uptime.rac3r4life.online/api/badge/91/status?label=){ style='vertical-align: middle;' } | `3033`  |
 
 ---
 
@@ -88,7 +90,7 @@ High performance extendable Web-UI and RPC server for `yt-dlp` with low impact o
 
 3.  Paste the following code into the file, then save and close:
 
-    ``` yaml { .mono-title title="../AppData/dockge/stacks/yt-dlp-webui/data/config.yml" linenums="1" }
+    ``` yaml { .mono-title title="../AppData/dockge/stacks/yt-dlp-webui/data/config.yml" hl_lines="12 15 16" }
     --8<-- "yt-dlp-webui-config.yml"
     ```
 

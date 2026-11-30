@@ -9,8 +9,16 @@ queue_size: 4
 # Authentication
 require_auth: true
 username: admin
-password: your-password  # (1)!
+password: your-password # (1)!
+use_openid: true
+openid_provider_url: https://auth.rac3r4life.online/application/o/yt-dlp-web-ui/
+openid_client_id: client-id
+openid_client_secret: client-secret
+openid_redirect_url: http://storage-server.internal:3033/auth/openid/signin
+openid_email_whitelist:
+  - admin@haube-pereira.com
+  - ben@rac3r4life.me
 
 # Persistence
-session_file_path: /config              
+session_file_path: /config
 local_database_path: /config/local.db

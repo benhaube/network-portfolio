@@ -526,6 +526,8 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 
 ### :brands-antigravity:&ensp;Google Antigravity
 
+![release badge](https://img.shields.io/github/v/release/google-antigravity/antigravity-cli?label=Release)
+
 Google publishes official Linux binaries for both Antigravity apps as standalone archives without native package repositories. This repository packages them into standard RPM and DEB packages and provides an interactive installer for the complete suite. Unlike basic community scripts that download Google tarballs and manually unpack them into `/opt` without package manager integration.
 
 [Antigravity for Linux&ensp;:brands-github:](https://github.com/x3m-industries/antigravity-packages){ .md-button }
@@ -564,9 +566,11 @@ Google publishes official Linux binaries for both Antigravity apps as standalone
 
 ### :brands-firefoxbrowser:&ensp;Mozilla Firefox
 
+![release badge](https://img.shields.io/flathub/v/org.mozilla.firefox?label=Release&color=FF7139)
+
 Fedora Linux comes with Firefox installed and set as the default web browser, however, the RPM package from the Fedora package repository is built and packaged by the Fedora team, and it includes modifications to the source code. Instead of using Fedora's version of Firefox we add the official [Mozilla RPM](https://support.mozilla.org/en-US/kb/install-firefox-linux#w_install-firefox-rpm-package-for-fedora-based-rhel-and-its-derivations-recommended){ external-link } package repository, and replace the Firefox package with the official package from Mozilla.
 
-![release badge](https://img.shields.io/flathub/v/org.mozilla.firefox?label=Release&color=FF7139)
+[Firefox on Linux&ensp;:brands-firefoxbrowser:](https://support.mozilla.org/en-US/kb/install-firefox-linux#w_install-firefox-deb-package-for-debian-based-distributions){ .md-button }
 
 #### Add Repo & Install
 

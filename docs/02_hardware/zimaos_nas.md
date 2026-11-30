@@ -494,7 +494,7 @@ Both scripts are automated using Systemd unit files. The `docker-cleanup.sh` scr
 
 ### :symbols-rocket:&ensp;Starship Terminal Prompt
 
-![GitHub Release](https://img.shields.io/github/v/release/starship/starship?label=Release&color=%23E71467){ style="vertical-align: middle;" }
+![release badge](https://img.shields.io/github/v/release/starship/starship?label=Release&color=%23E71467){ style="vertical-align: middle;" }
 
 The Starship terminal prompt is a cross-platform, cross-shell application that replaces the standard shell prompt on your Android, BSD, Windows, Linux, or MacOS computer. It is compatible with Bash, Cmd, Elvish, Fish, Ion, Nutshell, Powershell, Tcsh, Xonsh, and Zsh.
 
@@ -586,7 +586,7 @@ The Starship terminal prompt is a cross-platform, cross-shell application that r
 ![Fastfetch Login Preset on ZimaOS NAS](../assets/screenshots/fastfetch-zimaos-nas-light.png#only-light){ width=320 align=right .on-glb }
 ![Fastfetch Login Preset on ZimaOS NAS](../assets/screenshots/fastfetch-zimaos-nas-dark.png#only-dark){ width=320 align=right .on-glb }
 
-![GitHub Release](https://img.shields.io/github/v/release/fastfetch-cli/fastfetch?label=Release&color=%230172B1){ style="vertical-align: middle;" }
+![release badge](https://img.shields.io/github/v/release/fastfetch-cli/fastfetch?label=Release&color=%230172B1){ style="vertical-align: middle;" }
 
 The Fastfetch Login Preset prints a customized Fastfetch output that shows relevant information every time a new terminal session is started. All variants of the preset are hosted in a code repository on GitHub. Including a custom ASCII art version of the ZimaOS logo.
 
@@ -707,7 +707,7 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 
 ### :symbols-layout-grid-plus:&ensp;ZimaOS Module Manager
 
-![GitHub Release](https://img.shields.io/github/v/release/chicohaager/modmanager?label=Release&color=%23FFAA00){ style="vertical-align: middle;" }
+![release badge](https://img.shields.io/github/v/release/chicohaager/modmanager?label=Release&color=%23FFAA00){ style="vertical-align: middle;" }
 
 Use Module Manager for ZimaOS to hide or restore built-in apps _(e.g., Photos, PeerDrop, ZVM, Backup)_ and install / update GitHub system extension modules using the `zpkg` command. Hiding a built-in module from the ZimaOS dashboard does not delete it unless you ask it to. Clicking "Restore" brings the module back up exactly as ZimaOS shipped it.
 
@@ -751,7 +751,7 @@ Use Module Manager for ZimaOS to hide or restore built-in apps _(e.g., Photos, P
 
 ### :symbols-clock-fading:&ensp;Zima Cron
 
-![GitHub Release](https://img.shields.io/github/v/release/chicohaager/cron?label=Release&color=%23FFAA00){ style="vertical-align: middle;" }
+![release badge](https://img.shields.io/github/v/release/chicohaager/cron?label=Release&color=%23FFAA00){ style="vertical-align: middle;" }
 
 A modern, reliable task scheduler for ZimaOS with a completely redesigned web interface. Replaces the previous cron implementation with improved task persistence, advanced scheduling options, and comprehensive notification support. The Cron module can be installed / updated manually or via Module Manager.
 
@@ -794,7 +794,7 @@ A modern, reliable task scheduler for ZimaOS with a completely redesigned web in
 
 ### :symbols-brick-wall-fire:&ensp;Zima Firewall
 
-![GitHub Release](https://img.shields.io/github/v/release/chicohaager/zfw?label=Release&color=%23FFAA00){ style="vertical-align: middle;" }
+![release badge](https://img.shields.io/github/v/release/chicohaager/zfw?label=Release&color=%23FFAA00){ style="vertical-align: middle;" }
 
 Host firewall for ZimaOS &mdash; a standalone module with a web UI and a live security dashboard. Default-drop `INPUT` allowlist + `DOCKER-USER` blocklist, IPv6-aware, dead-man Safe-Apply, GeoIP, threat detection.
 
@@ -832,7 +832,7 @@ Host firewall for ZimaOS &mdash; a standalone module with a web UI and a live se
 
 ### :symbols-waypoints:&ensp;WireGuard Tools
 
-![GitHub Release](https://img.shields.io/github/v/release/chicohaager/zimaos-wireguard-sysext?label=Release&color=%23FFAA00){ style="vertical-align: middle;" }
+![release badge](https://img.shields.io/github/v/release/chicohaager/zimaos-wireguard-sysext?label=Release&color=%23FFAA00){ style="vertical-align: middle;" }
 
 WireGuard Tools _(`wg`, `wg-quick`)_ for ZimaOS is a Systemd-sysext module with a dashboard tile and web-UI for creating and managing WireGuard tunnels and clients. The WireGuard service can also be managed in the CLI with the `wg` and `wg-quick` commands. The WireGuard Tools module can be installed / updated manually or through Module Manager.
 
@@ -868,7 +868,7 @@ WireGuard Tools _(`wg`, `wg-quick`)_ for ZimaOS is a Systemd-sysext module with 
 
 ### :symbols-terminal:&ensp;Admin Tools
 
-![GitHub Release](https://img.shields.io/github/v/release/chicohaager/zimaos-admintools-sysext?label=Release&color=%23FFAA00){ style="vertical-align: middle;" }
+![release badge](https://img.shields.io/github/v/release/chicohaager/zimaos-admintools-sysext?label=Release&color=%23FFAA00){ style="vertical-align: middle;" }
 
 Admin Tools for ZimaOS is a Systemd-sysext module with a dashboard tile that installs and manages useful CLI tools for administrators. The Admin Tools module can be installed / updated manually or through Module Manager. The CLI tools installed include `diff`, `strace`, `tcpdump`, `socat`, `7z`, `iotop`, `iftop`, `screen`, `mosh`, `nsenter`, `pv`, and `ping`. The tools come from Debian stable and receive Debian's security fixes. Some upstream projects are further ahead _(`strace`, `tcpdump`)_; a new module release picks up whatever Debian 13 ships then.
 

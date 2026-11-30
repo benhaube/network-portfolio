@@ -29,7 +29,7 @@ _Subtitle_
 
 Insert description of service here
 
-![status badge](https://uptime.rac3r4life.online/api/badge/#/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/#/uptime)&ensp;![cert expire badge](https://uptime.rac3r4life.online/api/badge/#/cert-exp)&ensp;![GitHub Release](https://img.shields.io/github/v/release/{user}/{repo}?label=Release&color=%23{color})
+![status badge](https://uptime.rac3r4life.online/api/badge/#/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/#/uptime)&ensp;![cert expire badge](https://uptime.rac3r4life.online/api/badge/#/cert-exp)&ensp;![release badge](https://img.shields.io/github/v/release/{user}/{repo}?label=Release&color=%23{color})
 
 **Port(s)**
 

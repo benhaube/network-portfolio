@@ -124,7 +124,7 @@ To build a custom logo and / or favicon; clone the Gitea source repository, repl
 
 ### :symbols-palette:&ensp;Gitea GitHub Theme
 
-![GitHub Release](https://img.shields.io/github/v/release/lutinglt/gitea-github-theme?label=Release&color=%234493F8){ style="vertical-align: middle;" }
+![release badge](https://img.shields.io/github/v/release/lutinglt/gitea-github-theme?label=Release&color=%234493F8){ style="vertical-align: middle;" }
 
 The built-in themes are `gitea-light`, `gitea-dark`, and `gitea-auto` _(which automatically adapts to OS settings)_. The default theme can be changed via `DEFAULT_THEME` in the `[ui]` section of `app.ini`. Gitea also has support for user themes, which means every user can select which theme should be used. The list of themes a user can choose from can be configured with the `THEMES` value in the `[ui]` section of `app.ini`.
 

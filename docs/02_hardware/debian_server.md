@@ -205,7 +205,7 @@ Over time the Docker container management system builds up a lot of stale data w
 
 ### :symbols-rocket:&ensp;Starship Terminal Prompt
 
-![GitHub Release](https://img.shields.io/github/v/release/starship/starship?label=Release&color=%23E71467){ style="vertical-align: middle;" }
+![release badge](https://img.shields.io/github/v/release/starship/starship?label=Release&color=%23E71467){ style="vertical-align: middle;" }
 
 The Starship terminal prompt is a cross-platform, cross-shell application that replaces the standard shell prompt on your Android, BSD, Windows, Linux, or MacOS computer. It is compatible with Bash, Cmd, Elvish, Fish, Ion, Nutshell, Powershell, Tcsh, Xonsh, and Zsh.
 

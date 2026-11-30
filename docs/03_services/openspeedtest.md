@@ -31,7 +31,7 @@ _Test Network Performance_
 
 A free & open-source HTML5 network performance estimation tool.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/89/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/89/uptime)&ensp;![GitHub Release](https://img.shields.io/github/v/release/openspeedtest/Docker-Image?label=Release&color=%233da6ff)
+![status badge](https://uptime.rac3r4life.online/api/badge/89/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/89/uptime)&ensp;![release badge](https://img.shields.io/github/v/release/openspeedtest/Docker-Image?label=Release&color=%233da6ff)
 
 **Port(s)**
 

@@ -29,7 +29,7 @@ _The Klipper UI_
 
 A free and open-source Klipper web interface for managing your 3D-printer.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/175/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/175/uptime)&ensp;![GitHub Release](https://img.shields.io/github/v/release/fluidd-core/fluidd?label=Release&color=%230091EC)
+![status badge](https://uptime.rac3r4life.online/api/badge/175/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/175/uptime)&ensp;![release badge](https://img.shields.io/github/v/release/fluidd-core/fluidd?label=Release&color=%230091EC)
 
 **Port(s)**
 

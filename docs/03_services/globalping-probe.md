@@ -31,7 +31,7 @@ _Global Network of Probes_
 
 Globalping allows anyone to run networking commands such as `ping`, `traceroute`, `dig`, and `mtr` on probes distributed around the globe. Gain insights into your network routing from any location in the world! Troubleshoot anycast issues, monitor CDN and DNS performance, perform uptime monitoring, and build your own network tools for personal or public use.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/79/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/79/uptime)&ensp;![Docker image version badge](https://img.shields.io/docker/v/globalping/globalping-probe/latest?color=17D4A7)
+![status badge](https://uptime.rac3r4life.online/api/badge/79/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/79/uptime)&ensp;![release badge](https://img.shields.io/docker/v/globalping/globalping-probe/latest?label=Release&color=17D4A7)
 
 **URL / Access**
 

@@ -30,7 +30,7 @@ _Handy Tools for Devs_
 
 Handy tools for network administrators and developers.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/164/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/164/uptime)&ensp;![cert expire badge](https://uptime.rac3r4life.online/api/badge/138/cert-exp)&ensp;![GitHub Release](https://img.shields.io/github/v/release/sharevb/it-tools?label=Release&color=%2318a058)
+![status badge](https://uptime.rac3r4life.online/api/badge/164/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/164/uptime)&ensp;![cert expire badge](https://uptime.rac3r4life.online/api/badge/138/cert-exp)&ensp;![release badge](https://img.shields.io/github/v/release/sharevb/it-tools?label=Release&color=%2318a058)
 
 **Port(s)**
 

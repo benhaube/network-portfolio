@@ -30,7 +30,7 @@ _Synchronize Pi-hole_
 
 Synchronize configuration between multiple [Pi-hole](pi-hole.md#overview){ data-preview } instances.
 
-![Docker Image Version](https://img.shields.io/docker/v/lovelaze/nebula-sync?label=Release&color=%23f42e1c)
+![release badge](https://img.shields.io/docker/v/lovelaze/nebula-sync?label=Release&color=%23f42e1c)
 
 **Credentials**
 

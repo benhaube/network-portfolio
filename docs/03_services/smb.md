@@ -31,7 +31,7 @@ _Server Message Block_
 
 Samba is an open-source software suite that has, since 1992, provided file and print services to all manner of SMB / CIFS clients, including the numerous versions of Microsoft Windows operating systems.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/106/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/106/uptime)
+![status badge](https://uptime.rac3r4life.online/api/badge/106/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/106/uptime)&ensp;![release badge](https://img.shields.io/badge/Release-v3.1.1-0091EC)
 
 **Port(s)**
 

@@ -34,7 +34,7 @@ _Docker Management_
 
 Modern Docker management, designed for everyone. A comprehensive set of tools to handle every aspect of your container infrastructure.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/179/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/179/uptime)&ensp;![GitHub Release](https://img.shields.io/github/v/release/getarcaneapp/arcane?label=Release&color=%236d28d9)
+![status badge](https://uptime.rac3r4life.online/api/badge/179/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/179/uptime)&ensp;![release badge](https://img.shields.io/github/v/release/getarcaneapp/arcane?label=Release&color=%236d28d9)
 
 **Port(s)**
 

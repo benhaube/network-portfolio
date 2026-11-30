@@ -31,7 +31,7 @@ _Download Videos from YouTube_
 
 High performance extendable Web-UI and RPC server for `yt-dlp` with low impact on resources.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/91/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/91/uptime)&ensp;![Release badge](https://img.shields.io/github/v/release/marcopeocchi/yt-dlp-web-ui?label=Release&color=FF0000)
+![status badge](https://uptime.rac3r4life.online/api/badge/91/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/91/uptime)&ensp;![release badge](https://img.shields.io/github/v/release/marcopeocchi/yt-dlp-web-ui?label=Release&color=C0382D)
 
 **Port(s)**
 

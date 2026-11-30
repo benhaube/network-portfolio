@@ -566,6 +566,8 @@ Google publishes official Linux binaries for both Antigravity apps as standalone
 
 Fedora Linux comes with Firefox installed and set as the default web browser, however, the RPM package from the Fedora package repository is built and packaged by the Fedora team, and it includes modifications to the source code. Instead of using Fedora's version of Firefox we add the official [Mozilla RPM](https://support.mozilla.org/en-US/kb/install-firefox-linux#w_install-firefox-rpm-package-for-fedora-based-rhel-and-its-derivations-recommended){ external-link } package repository, and replace the Firefox package with the official package from Mozilla.
 
+![release badge](https://img.shields.io/flathub/v/org.mozilla.firefox?label=Release&color=FF7139)
+
 #### Add Repo & Install
 
 1.  Add Firefox RPM repository through the dnf5 package manager:

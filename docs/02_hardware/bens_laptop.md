@@ -558,12 +558,6 @@ Google publishes official Linux binaries for both Antigravity apps as standalone
     sudo dnf update antigravity-ide antigravity
     ```
 
-5.  Install `agy`: _(Optional)_
-
-    ``` bash
-    npm install -g agy
-    ```
-
 ### :brands-firefoxbrowser:&ensp;Mozilla Firefox
 
 ![release badge](https://img.shields.io/flathub/v/org.mozilla.firefox?label=Release&color=FF7139){ style="vertical-align: middle;" }

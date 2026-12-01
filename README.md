@@ -28,7 +28,7 @@
 <p align="center">
   <a href="#clone-the-repo">Clone the Repository</a>
   ·
-  <a href="#using-python-the-preferred-method">Build Using Python</a>
+  <a href="#build-with-python">Build Using Python</a>
   ·
   <a href="#zensical-studio-for-vscode">Zensical Studio</a>
   ·
@@ -61,7 +61,7 @@ git clone git@github.com:benhaube/network-portfolio.git
 cd network-portfolio/
 ```
 
-## Using Python _(The Preferred Method)_
+## Build With Python
 
 ### Setup Python Virtual Environment
 

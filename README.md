@@ -160,7 +160,7 @@ Install Zensical Studio in VSCode and open your **Zensical** or **MkDocs** proje
 
 ## 🙏🏻 Special Thanks
 
-**[Google](https://fonts.google.com/)** &mdash; For their `Google Sans` and `Google Sans Code` fonts.
+**[Google](https://fonts.google.com/)** &mdash; For their `Noto Sans` and `Noto Sans Mono` fonts.
 
 - The fonts are used with the [SIL Open Font License](https://openfontlicense.org/open-font-license-official-text/).
 

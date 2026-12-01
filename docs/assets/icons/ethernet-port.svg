@@ -1,5 +1,5 @@
 <svg class="lucide lucide-ethernet-port preview-icon" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" version="1.1" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg">
-  <rect width="26" height="26" rx="4.5" ry="4.5" fill="#0065a0"/>
+  <rect width="26" height="26" rx="4.5" ry="4.5" fill="#005282"/>
   <path d="m20 18a2 2 0 00-1.76 1.06l-.47.882a2 2 0 01-1.76 1.06h-6a2 2 0 01-1.76-1.06l-.47-.882a2 2 0 00-1.76-1.06h-1a2 2 0 01-2-2v-9a2 2 0 012-2h16a2 2 0 012 2v9a2 2 0 01-2 2z" stroke="#0091eb"/>
   <path d="m11 9v1" stroke="#4cae4f"/>
   <path d="m15 9v1" stroke="#4cae4f"/>

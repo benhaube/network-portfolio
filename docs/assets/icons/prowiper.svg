@@ -64,7 +64,7 @@
       <feComposite in="comp1" in2="SourceGraphic" operator="atop" result="comp2"/>
     </filter>
   </defs>
-  <rect x="-2.65e-8" y="-2.65e-8" width="6.88" height="6.88" rx="1.19" ry="1.19" fill="#0065a0"/>
+  <rect x="-2.65e-8" y="-2.65e-8" width="6.88" height="6.88" rx="1.19" ry="1.19" fill="#005282"/>
   <g transform="matrix(.0524 0 0 .0524 .256 .256)">
     <path transform="matrix(1.03 0 0 1.03 -1.81 -1.81)" d="m30 17.5h18a12 12 0 0024 0h18v13l-10 12v25l30 20v15h-100v-15l30-20v-25l-10-12z" fill="#4cae4f" filter="url(#filter2)" stroke="#4cae4f" stroke-linejoin="round" stroke-width="3"/>
     <path transform="matrix(1.03 0 0 1.03 -1.81 -1.81)" d="m48 38 12 8 12-8v6l-12 8-12-8z" fill="#0065a0" filter="url(#filter7)" stroke="#0065a0" stroke-linecap="round" stroke-linejoin="round"/>

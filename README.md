@@ -176,6 +176,6 @@ Install Zensical Studio in VSCode and open your **Zensical** or **MkDocs** proje
 
 - The Mermaid javascript is used with the [MIT](https://github.com/mermaid-js/mermaid/blob/develop/LICENSE) license.
 
-**[VSCodium](https://vscodium.com/)** &ndash; For their excellent open-source, MIT-Licensed IDE that lacks Microsoft's spyware / telemetry. I have used it extensively in the development of this website, and daily in all of my projects and network configuration management.
+**[VSCodium](https://vscodium.com/)** &ndash; For their excellent open-source, MIT-Licensed IDE that lacks Microsoft's spyware / telemetry. I have used it extensively for the development of this website, and daily in my projects and network administration.
 
-**[Inkscape](https://inkscape.org/)** &ndash; For building an incredible piece of software for the FOSS community to create and edit SVG icons.
+**[Inkscape](https://inkscape.org/)** &ndash; For building an incredible piece of software for the FOSS community to create and edit SVG icons. Every SVG in this repository was edited in Inkscape.

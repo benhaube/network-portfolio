@@ -30,6 +30,7 @@ lost+found
 .pcloud/
 .pki/
 .putty/
+.qmk/
 .qt/
 .redhat/
 .skiko/

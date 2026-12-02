@@ -157,6 +157,12 @@ The local [Gitea](gitea.md#overview){ data-preview } server hosting the Network 
       push:
         branches:
           - main
+        paths:
+          - 'docs/**'
+          - 'includes/**'
+          - 'overrides/**'
+          - 'zensical.toml'
+          - '.gitea/workflows/deploy.yaml'
 
     jobs:
       deploy:

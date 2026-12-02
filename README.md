@@ -35,9 +35,9 @@
   <a href="#-special-thanks">Special Thanks</a>
 </p>
 
-This is my personal, self-hosted professional portfolio and network documentation website built with [Zensical](https://github.com/zensical/zensical). This repository only contains the source markdown and development files. The built website in the `/site` directory is not tracked in the repo, but get's uploaded to my Nginx Web server. The website is hosted on my own server and exposed to the internet with a Cloudflare Tunnel.
+This is my personal, self-hosted professional portfolio and network documentation website built with [Zensical](https://github.com/zensical/zensical). The website is hosted on my own server and exposed to the internet with a Cloudflare Tunnel. This repository is a mirror of the main repository on my self-hosted [Gitea](https://about.gitea.com/products/gitea/) server which has a CI/CD workflow that automatically builds and deploys the site when changes are pushed to the source files.
 
-You can build your own network documentation website with the configuration, directory structure, custom icon libraries, and page templates provided in this code repository. Just fork the repo and replace the `*.md` files with your own created using the templates. The provided `zensical.toml` configuration file and customized CSS can be used for any Zensical project regardless of the page content. **Note:**&ensp;You will need to change the `.nav.yml` files to reflect the names of your own markdown files.
+You can build your own network documentation website with the configuration, directory structure, custom icon libraries, and page templates provided in this code repository. Just fork the repo and replace the `*.md` files with your own created using the provided templates. The `zensical.toml` configuration file and customized CSS can be used for any Zensical project regardless of the page content. **Note:**&ensp;You will need to change the `.nav.yml` files to reflect the names of your own markdown files.
 
 ![Screenshot of Index page](readme-assets/index.png)
 

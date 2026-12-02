@@ -70,7 +70,7 @@ source .venv/bin/activate
 pip install zensical
 ```
 
-#### Install Plugins
+### Install Plugins
 
 | Plugin                                                                               | Role                                |
 | :----------------------------------------------------------------------------------- | :---------------------------------- |
@@ -106,15 +106,13 @@ pip show zensical
 
 ### Building / Serving the Site
 
-#### Serve Site for Testing
+Run the following commands to serve the site locally for testing and to build the site for deploying to a web server.
 
 ``` bash
+# Serve the site for testing
 zensical serve
-```
 
-#### Build Site for Deployment
-
-``` bash
+# Build the site to deploy
 zensical build
 ```
 

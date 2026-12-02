@@ -35,7 +35,7 @@
   <a href="#-special-thanks">Special Thanks</a>
 </p>
 
-This is my personal, self-hosted professional portfolio and network documentation website built with [Zensical](https://github.com/zensical/zensical). The website is hosted on my own server and exposed to the internet with a Cloudflare Tunnel. This repository is a mirror of the main repository on my self-hosted [Gitea](https://about.gitea.com/products/gitea/) server which has a CI/CD workflow that automatically builds and deploys the site when changes are pushed to the source files.
+This is my personal, self-hosted professional portfolio and network documentation website built with [Zensical](https://github.com/zensical/zensical). The website is hosted on my own server and exposed to the internet with a Cloudflare Tunnel. This repository is a mirror of the main repository on my self-hosted [Gitea](https://about.gitea.com/products/gitea/) server which has a CI/CD workflow that automatically builds and deploys the site when changes to the source files are pushed.
 
 You can build your own network documentation website with the configuration, directory structure, custom icon libraries, and page templates provided in this code repository. Just fork the repo and replace the `*.md` files with your own created using the provided templates. The `zensical.toml` configuration file and customized CSS can be used for any Zensical project regardless of the page content. **Note:**&ensp;You will need to change the `.nav.yml` files to reflect the names of your own markdown files.
 
@@ -45,19 +45,13 @@ You can build your own network documentation website with the configuration, dir
 
 ## Clone the Repo
 
-#### HTTPS
-
 ``` bash
+# Clone with HTTPS
 git clone https://github.com/benhaube/network-portfolio.git
-
 cd network-portfolio/
-```
 
-#### SSH
-
-``` bash
+# Clone with SSH
 git clone git@github.com:benhaube/network-portfolio.git
-
 cd network-portfolio/
 ```
 
@@ -135,7 +129,7 @@ zensical build
 
 - Python Markdown editing and accurate syntax highlighting, including nested content.
 - Formatting and linting for python markdown files.
-- Automatic link completion, broken link detection, preview links on hover
+- Automatic link completion, broken link detection, preview links on hover.
 - Navigate the content, search workspace symbols, and find references across the project.
 - Live preview to see changes immediately.
 
@@ -160,30 +154,30 @@ Install Zensical Studio in VSCode and open your **Zensical** or **MkDocs** proje
 
 ## 🙏🏻 Special Thanks
 
-**[Google](https://fonts.google.com/)** &mdash; For their `Noto Sans` and `Noto Sans Mono` fonts.
+**[Google](https://fonts.google.com/)** &ndash; For their `Noto Sans` and `Noto Sans Mono` fonts.
 
 - The fonts are used with the [SIL Open Font License](https://openfontlicense.org/open-font-license-official-text/).
 
-**[Zensical](https://github.com/zensical/zensical)** &mdash; For their incredible open-source static website generator.
+**[Zensical](https://github.com/zensical/zensical)** &ndash; For their incredible open-source static website generator.
 
 - Some of the Zensical source code has been modified and redistributed in this repository with the [MIT](https://github.com/zensical/zensical#MIT-1-ov-file) license.
 
-**[Lucide](https://lucide.dev/)** &mdash; For their beautiful and modern icon library.
+**[Lucide](https://lucide.dev/)** &ndash; For their beautiful and modern icon library.
 
 - Some Lucide icons are used, modified and redistributed in this repository with the [ISC and MIT](https://github.com/lucide-icons/lucide/blob/main/LICENSE) licenses.
 
-**[Selfh.st](https://selfh.st/icons/)** &mdash; For their awesome, colorful brand icons.
+**[Selfh.st](https://selfh.st/icons/)** &ndash; For their awesome, colorful brand icons.
 
 - Some Selfh.st icons are used, modified and redistributed in this repository with the [Creative Commons Attribution 4.0](https://github.com/selfhst/icons/blob/main/LICENSE?ref=selfh.st) license.
 
-**[Simple Icons](https://simpleicons.org/)** &mdash; For their monochrome brand icons.
+**[Simple Icons](https://simpleicons.org/)** &ndash; For their monochrome brand icons.
 
 - Some Simple Icons are used, modified and redistributed in this repository with the [CC0 1.0 Universal](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md) license.
 
-**[Mermaid.js](https://mermaid.js.org/)** &mdash; For building an amazing tool for rendering beautiful flowcharts.
+**[Mermaid.js](https://mermaid.js.org/)** &ndash; For building an amazing tool for rendering beautiful flowcharts.
 
 - The Mermaid javascript is used with the [MIT](https://github.com/mermaid-js/mermaid/blob/develop/LICENSE) license.
 
-**[VSCodium](https://vscodium.com/)** &mdash; For their excellent open-source, MIT-Licensed IDE that lacks Microsoft's spyware / telemetry. I have used it extensively in the development of this website, and daily in all of my projects and network configuration management.
+**[VSCodium](https://vscodium.com/)** &ndash; For their excellent open-source, MIT-Licensed IDE that lacks Microsoft's spyware / telemetry. I have used it extensively in the development of this website, and daily in all of my projects and network configuration management.
 
-**[Inkscape](https://inkscape.org/)** &mdash; For building an incredible piece of software for the FOSS community to create and edit SVG icons.
+**[Inkscape](https://inkscape.org/)** &ndash; For building an incredible piece of software for the FOSS community to create and edit SVG icons.

@@ -8,7 +8,7 @@ Fedora Linux comes with Firefox installed and set as the default web browser, ho
 
 #### Add Repo & Install
 
-1.  Add Firefox RPM repository through the dnf5 package manager:
+1.  Add Firefox RPM repository through the DNF package manager:
 
     ``` bash
     sudo dnf config-manager addrepo --id=mozilla \

@@ -158,7 +158,7 @@ Ben's main laptop PC, a ThinkPad X1 Yoga, used primarily for getting work done o
 
 ![Laptop Backup status badge](https://healthchecks.rac3r4life.online/b/3/3e89a6a7-af0b-4175-8fab-8645cae4027a.svg){ style="vertical-align: middle;" }
 
-The `/home` directory backed up every weekday at **23:00 UTC** to [ZimaOS NAS](zimaos_nas.md#data){ data-preview } with a custom [backup script](#zimaos-nas-mounts) triggered by Systemd. With the `Persistent=true` value set in the Systemd `*.timer` unit file, the backup script will run the next time the system is running if the system is powered off or sleeping at the scheduled backup time. Backups of the user files stored on the **ZimaOS NAS** are then backed up to the cloud storage provider, [Backblaze B2](https://www.backblaze.com/cloud-storage){ external-link }, to maintain the [3-2-1 Backup Strategy](../01_infrastructure/disaster_recovery_plan.md#backup-strategy).
+The `/home` directory backed up every weekday at **23:00 UTC** to [ZimaOS NAS](zimaos_nas.md#data){ data-preview } with a custom [backup script](#backup-script) triggered by Systemd. With the `Persistent=true` value set in the Systemd `*.timer` unit file, the backup script will run the next time the system is running if the system is powered off or sleeping at the scheduled backup time. Backups of the user files stored on the **ZimaOS NAS** are then backed up to the cloud storage provider, [Backblaze B2](https://www.backblaze.com/cloud-storage){ external-link }, to maintain the [3-2-1 Backup Strategy](../01_infrastructure/disaster_recovery_plan.md#backup-strategy).
 
 !!! tip
 
@@ -315,36 +315,7 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 
 --8<-- "antigravity-fedora.md"
 
-### :brands-firefoxbrowser:&ensp;Mozilla Firefox
-
-![release badge](https://img.shields.io/flathub/v/org.mozilla.firefox?label=Release&color=FF7139){ style="vertical-align: middle;" }
-
-Fedora Linux comes with Firefox installed and set as the default web browser, however, the RPM package from the Fedora package repository is built and packaged by the Fedora team, and it includes modifications to the source code. Instead of using Fedora's version of Firefox we add the official [Mozilla RPM](https://support.mozilla.org/en-US/kb/install-firefox-linux#w_install-firefox-rpm-package-for-fedora-based-rhel-and-its-derivations-recommended){ external-link } package repository, and replace the Firefox package with the official package from Mozilla.
-
-[Firefox on Linux&ensp;:brands-mozilla:](https://support.mozilla.org/en-US/kb/install-firefox-linux#w_install-firefox-deb-package-for-debian-based-distributions){ .md-button }
-
-#### Add Repo & Install
-
-1.  Add Firefox RPM repository through the dnf5 package manager:
-
-    ``` bash
-    sudo dnf config-manager addrepo --id=mozilla \
-    --set=baseurl=https://packages.mozilla.org/rpm/firefox \
-    --set=gpgkey=https://packages.mozilla.org/rpm/firefox/signing-key.gpg \
-    --set=gpgcheck=1 --set=repo_gpgcheck=0 --set=priority=10
-    ```
-
-2.  Rebuild DNF package cache:
-
-    ``` bash
-    sudo dnf makecache --refresh
-    ```
-
-3.  Replace Firefox from the Fedora repository with the Mozilla version:
-
-    ``` bash
-    sudo dnf swap firefox firefox --from-repo=mozilla --allowerasing
-    ```
+--8<-- "firefox-fedora.md"
 
 ### :symbols-rotate-cw-clock:&ensp;Topgrade
 

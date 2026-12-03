@@ -214,14 +214,7 @@ The `/home` directory backed up every weekday at **23:00 UTC** to [ZimaOS NAS](z
 
 --8<-- "zimaos-nas-mounts.md"
 
-### :symbols-folder-key:&ensp;Encrypted-Documents
-
-1.  Open `kdewallet`, create a folder named `Passwords`, create an entry called `gocryptfspass`, and type in the password.
-2.  Place the `.desktop` file in the `~/.config/autostart` directory.
-
-    ``` desktop { .mono-title title="~/.config/autostart/mount-gocryptfs.desktop" linenums="1" }
-    --8<-- "mount-gocryptfs.desktop"
-    ```
+--8<-- "encrypted-docs.md"
 
 ### :brands-google-drive:&ensp;Google Drive Mount
 

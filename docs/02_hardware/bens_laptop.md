@@ -532,7 +532,7 @@ Google publishes official Linux binaries for both Antigravity apps as standalone
 
 [Antigravity for Linux&ensp;:brands-github:](https://github.com/x3m-industries/antigravity-packages){ .md-button }
 
-#### Add Repo & Install
+#### Install Antigravity
 
 1.  Add the RPM repository file to `/etc/yum.repos.d/`:
 
@@ -557,6 +557,56 @@ Google publishes official Linux binaries for both Antigravity apps as standalone
     ``` bash
     sudo dnf update antigravity-ide antigravity
     ```
+
+#### Install Antigravity-CLI
+
+1.  Download and run the Antigravity-CLI install script to install the native `agy` binary into the `~/.local/bin` directory:
+
+    ``` bash
+    curl -fsSL https://antigravity.google/cli/install.sh | bash
+    ```
+
+    !!! note
+
+        Since the Antigravity-CLI binary is installed in the user-space _(`~/.local/bin`)_, the install script does not require superuser privileges. The same is true for updates with the built-in updater. The install script will automatically add `~/.local/bin` to the `$PATH`.
+
+2.  Open a new shell and run the following command to confirm the installation was successful:
+
+    ``` bash
+    which agy && agy --version
+    ```
+
+    ``` shell-session { title="Example Output" }
+    username@hostname:~$ which agy && agy --version
+    ~/.local/bin/agy
+    1.5.23
+    ```
+
+##### CLI Usage
+
+``` bash
+# Update antigravity-cli binary
+agy update
+
+# Launch interactive terminal session
+agy
+
+# Launch in a specific project directory
+agy --add-dir ./my-project
+
+# Run a prompt non-interactively
+agy -p "Review this file for potential memory leaks"
+```
+
+#### Maintenance & Verification
+
+The table below shows each individual component of Antigravity, the path to their binaries, how the binaries are managed, and what methods are used to update them.
+
+| Component         | Binary Path                | Managed By                 | Update Method                           |
+| :---------------- | :------------------------- | :------------------------- | :-------------------------------------- |
+| `antigravity`     | `/usr/bin/antigravity`     | DNF _(`antigravity.repo`)_ | `sudo dnf upgrade` / `topgrade`         |
+| `antigravity-ide` | `/usr/bin/antigravity-ide` | DNF _(`antigravity.repo`)_ | `sudo dnf upgrade` / `topgrade`         |
+| `agy`             | `~/.local/bin/agy`         | Standalone binary          | `agy update` / auto-update / `topgrade` |
 
 ### :brands-firefoxbrowser:&ensp;Mozilla Firefox
 

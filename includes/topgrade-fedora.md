@@ -28,7 +28,7 @@ Keeping your system up-to-date usually involves invoking multiple package manage
     topgrade
     ```
 
-    !!! note
+    ??? note
 
         You do not need to run the `topgrade` command with `sudo`. Topgrade will ask for superuser privileges when it needs them.
 

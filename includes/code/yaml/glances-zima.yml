@@ -8,9 +8,10 @@ services:
     container_name: glances
     image: nicolargo/glances:latest-full
     restart: always
-    privileged: false
     pid: host
     network_mode: host
+    read_only: true
+    privileged: false
     cap_add:
       - SYS_RAWIO
       - SYS_ADMIN
@@ -20,13 +21,11 @@ services:
       - /dev/nvme0:/dev/nvme0
       - /dev/md0:/dev/md0
       - /dev/mmcblk0:/dev/mmcblk0
-    read_only: true
     volumes:
-      - /media/nvme0n1p1/AppData/glances/glances.conf:/glances/conf/glances.conf
+      - ./glances.conf:/glances/conf/glances.conf
       - /var/run/docker.sock:/var/run/docker.sock:ro
       - /var/run/libvirt/virtqemud-sock-ro:/var/run/libvirt/libvirt-sock:ro
       - /etc/os-release:/etc/os-release:ro
-      - /mnt:/mnt:ro
       - /media/Quick-Storage:/media/Quick-Storage:ro
       - /media/nvme0n1p1:/media/nvme0n1p1:ro
       - /media/ZimaOS-HD:/media/ZimaOS-HD:ro
@@ -35,3 +34,10 @@ services:
     environment:
       - GLANCES_OPT=-C /glances/conf/glances.conf -w --enable-plugin smart
       - TZ=America/New_York
+      - PYTHONPYCACHEPREFIX=/tmp/py_caches
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:61208/healthz"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s

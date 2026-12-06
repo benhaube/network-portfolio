@@ -72,7 +72,7 @@ Glances an Eye on your system. A `top` / `htop` alternative for GNU / Linux, BSD
 
 | Contents              | Path                                                          |
 | :-------------------- | :------------------------------------------------------------ |
-| Glances Configuration | `/media/nvme0n1p1/AppData/glances/glances.conf`               |
+| Glances Configuration | `/media/nvme0n1p1/AppData/dockge/stacks/glances/glances.conf` |
 | Docker Compose File   | `/media/nvme0n1p1/AppData/dockge/stacks/glances/compose.yaml` |
 
 ### :symbols-file-code-corner:&ensp;Docker Compose File

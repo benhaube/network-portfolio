@@ -79,7 +79,7 @@ Glances an Eye on your system. A `top` / `htop` alternative for GNU / Linux, BSD
 
 #### Pi 4B Server
 
-``` yaml { .mono-title title="/opt/stacks/glances/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="/opt/stacks/glances/compose.yaml" }
 --8<-- "glances-pi-4b.yml"
 ```
 
@@ -88,6 +88,6 @@ Glances an Eye on your system. A `top` / `htop` alternative for GNU / Linux, BSD
 
 #### ZimaOS NAS
 
-``` yaml { .mono-title title="../AppData/dockge/stacks/glances/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="../AppData/dockge/stacks/glances/compose.yaml" }
 --8<-- "glances-zima.yml"
 ```

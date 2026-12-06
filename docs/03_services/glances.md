@@ -39,12 +39,13 @@ Glances an Eye on your system. A `top` / `htop` alternative for GNU / Linux, BSD
 
 **URL / Access**
 
-- <http://pi-server.internal:61208>
+-   :symbols-server:&ensp;Pi 4B Server
 { .no-bullets }
-- <http://storage-server.internal:61208>
+    - <http://pi-server.internal:61208>
+-   :symbols-server-nas:&ensp;ZimaOS NAS
 { .no-bullets }
-- <http://storage-server-2.internal:61208>
-{ .no-bullets }
+    - <http://storage-server.internal:61208>
+    - <http://storage-server-2.internal:61208>
 
 ## :symbols-package-search:&ensp;Deployment Details
 

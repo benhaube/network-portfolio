@@ -1,0 +1,12 @@
+[Unit]
+Description=Start Glances server at boot
+After=network.target
+
+[Service]
+User=admin
+ExecStart=/home/admin/.local/bin/glances -w
+Restart=always
+RemainAfterExit=no
+
+[Install]
+WantedBy=multi-user.target

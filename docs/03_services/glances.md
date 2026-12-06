@@ -200,7 +200,7 @@ In addition to the Docker images, Glances is available on PyPI using a native Py
     ```
 
     ``` shell-session { title="Example Output" }
-    admin@debian-vm:~$ systemctl status glances.service
+    admin@pi-zero:~$ systemctl status glances.service
         ● glances.service - Start Glances server at boot
         Loaded: loaded (/etc/systemd/system/glances.service; enabled; preset: enabled)
         Active: active (running) since Sun 2026-12-06 12:16:57 EST; 1h 7min ago

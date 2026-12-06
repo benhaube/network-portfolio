@@ -23,7 +23,8 @@ _An Eye on Your System_
 
 ---
 
-![Glances on ZimaOS-NAS](../assets/screenshots/glances-zimaos-nas.png){ width=400 align=right .on-glb }
+![Glances on ZimaOS-NAS](../assets/screenshots/glances-zimaos-nas-light.png#only-light){ width=400 align=right .on-glb }
+![Glances on ZimaOS-NAS](../assets/screenshots/glances-zimaos-nas-dark.png#only-dark){ width=400 align=right .on-glb }
 
 ## :symbols-info:&ensp;Overview
 
@@ -49,7 +50,7 @@ Glances an Eye on your system. A `top` / `htop` alternative for GNU / Linux, BSD
 
 | Host Device                                                          | Method                                    | Container Name | Image                           | Status { data-sort-method="none" }                                                                              | Port(s) |
 | :------------------------------------------------------------------- | :---------------------------------------- | :------------- | :------------------------------ | :-------------------------------------------------------------------------------------------------------------- | :------ |
-| [:symbols-server:&nbsp;Pi 4B Server](../02_hardware/pi_4b_server.md) | :symbols-container:&nbsp;Docker Container | `glances`      | `nicolargo/glances:latest-full` | ![status badge](https://uptime.rac3r4life.online/api/badge/45/status?label=){ style='vertical-align: middle;' } | `61208` |
+| [:symbols-server:&nbsp;Pi 4B Server](../02_hardware/pi_4b_server.md) | :symbols-container:&nbsp;Docker Container | `glances`      | `nicolargo/glances:latest`      | ![status badge](https://uptime.rac3r4life.online/api/badge/45/status?label=){ style='vertical-align: middle;' } | `61208` |
 | [:symbols-server-nas:&nbsp;ZimaOS NAS](../02_hardware/zimaos_nas.md) | :symbols-container:&nbsp;Docker Container | `glances`      | `nicolargo/glances:latest-full` | ![status badge](https://uptime.rac3r4life.online/api/badge/44/status?label=){ style='vertical-align: middle;' } | `61208` |
 
 ---

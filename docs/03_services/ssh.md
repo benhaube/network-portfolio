@@ -47,6 +47,7 @@ Provides secure encrypted communications between two untrusted hosts over an ins
 -   :symbols-pc-case:&ensp;Ben's Desktop PC
 { .no-bullets }
     - `192.168.50.10:22`
+    - `192.168.50.11:22`
     - `bens-workstation.internal:22`
 -   :symbols-layers:&ensp;Debian Server
 { .no-bullets }

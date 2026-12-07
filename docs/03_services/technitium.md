@@ -49,10 +49,12 @@ An open-source authoritative as well as recursive DNS server that can be used fo
 { .no-bullets }
     - `192.168.50.6` &mdash; Primary server
     - <http://debian-vm.internal:5380>
+    - <https://debian-vm.internal:53443>
 -   :symbols-server:&ensp;Pi 4B Server
 { .no-bullets }
     - `192.168.50.2` &mdash; Secondary server
     - <http://pi-server.internal:5380>
+    - <https://pi-server.internal:53443>
 
 **Credentials**
 
@@ -94,7 +96,7 @@ Most distributions include the `libicu` package by default, but in some instance
 1. Search with the APT package manager for the correct `libicu` package:
 
     ``` bash
-    sudo apt search libicu
+    sudo apt update && sudo apt search libicu
     ```
 
     ``` shell-session title="Example Output" hl_lines="13"
@@ -117,25 +119,25 @@ Most distributions include the `libicu` package by default, but in some instance
 2. If the search output does not show `[installed]` next to the package name, then install the correct `libicu` package:
 
     ``` bash
-    sudo apt install libicu76
+    sudo apt update && sudo apt install libicu76
     ```
 
 ### :symbols-rotate-cw-clock:&ensp;Update
 
 !!! tip inline end
 
-    For a **clustered** setup with multiple nodes, make sure to update all secondary nodes before updating the primary node.
+    For a clustered setup with multiple nodes, you must update all secondary nodes before updating the primary node.
 
 1. Download the install script to the `/opt/scripts` directory, and give it the name `technituim-update.sh`:
 
     ``` bash
-    sudo curl -sSL https://download.technitium.com/dns/install.sh -o /opt/scripts/technitium-update.sh
+    sudo curl -fsSL https://download.technitium.com/dns/install.sh -o /opt/scripts/technitium-update.sh
     ```
 
-2. Give the `root` user read, write, and execute permissions:
+2. Give the `root` user _read_, _write_, and _execute_ permissions and others _read_ and _execute_ permissions:
 
     ``` bash
-    sudo chmod 700 /opt/scripts/technitium-update.sh
+    sudo chmod 755 /opt/scripts/technitium-update.sh
     ```
 
 3. Run the install script as the `root` user to update Technitium:

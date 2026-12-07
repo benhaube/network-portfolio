@@ -125,7 +125,7 @@ In addition to the Docker images, Glances is available on PyPI using a native Py
     ```
 
     ``` shell-session { title="Example Output" }
-    admin@debian-vm:~$ source ~/.bashrc && echo $PATH | tr ":" "\n"
+    admin@pi-zero:~ $ source ~/.bashrc && echo $PATH | tr ":" "\n"
     /home/admin/.local/bin
     /usr/local/sbin
     /usr/local/bin
@@ -148,6 +148,8 @@ In addition to the Docker images, Glances is available on PyPI using a native Py
 
     Glances reads its configuration from a single `glances.conf` file, laid over built-in defaults and overridden by environment variables. A template is available in the `/usr{,/local}/share/doc/glances` _(Unix-like)_ directory or directly on [GitHub](https://raw.githubusercontent.com/nicolargo/glances/master/conf/glances.conf){ external-link }.
 
+    [Config Template&ensp;:symbols-download:](../assets/other/glances.conf){ .md-button }
+
 1.  Create the Glances configuration directory within the `admin` user's `$HOME` directory:
 
     ``` bash
@@ -166,7 +168,11 @@ In addition to the Docker images, Glances is available on PyPI using a native Py
     nano ~/.config/glances/glances.conf
     ```
 
-4.  Save and close the configuration file:&ensp;++ctrl+o+enter++ _then_ ++ctrl+x++
+4.  Save and close the configuration file:
+    - ++ctrl+o++&ensp;:symbols-move-right:&ensp;++enter++&ensp;_(to save)_
+    { .no-bullets }
+    - ++ctrl+x++&ensp;_(to exit)_
+    { .no-bullets }
 
 #### Systemd Service
 
@@ -180,7 +186,11 @@ In addition to the Docker images, Glances is available on PyPI using a native Py
     --8<-- "glances.service"
     ```
 
-2.  Save and close the file:&ensp;++ctrl+o+enter++ _then_ ++ctrl+x++
+2.  Save and close the file:
+    - ++ctrl+o++&ensp;:symbols-move-right:&ensp;++enter++&ensp;_(to save)_
+    { .no-bullets }
+    - ++ctrl+x++&ensp;_(to exit)_
+    { .no-bullets }
 3.  Reload the Systemd daemons:
 
     ``` bash
@@ -200,7 +210,7 @@ In addition to the Docker images, Glances is available on PyPI using a native Py
     ```
 
     ``` shell-session { title="Example Output" }
-    admin@pi-zero:~$ systemctl status glances.service
+    admin@pi-zero:~ $ systemctl status glances.service
         ● glances.service - Start Glances server at boot
         Loaded: loaded (/etc/systemd/system/glances.service; enabled; preset: enabled)
         Active: active (running) since Sun 2026-12-06 12:16:57 EST; 1h 7min ago

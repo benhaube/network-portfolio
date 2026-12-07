@@ -279,7 +279,7 @@ Below is a list of QoS application categories in descending order from **highest
 
 #### Configure spdMerlin
 
-1.  Log into the ASUS Router via [SSH](../03_services/ssh.md#url-access){ data-preview }, run the `amtm` script, and ensure the `spdMerlin` script is installed.
+1.  Log into the ASUS Router via [SSH](../03_services/ssh.md#url-access), run the `amtm` script, and ensure the `spdMerlin` script is installed.
 
     ![Screenshot of AMTM script running on the ASUS Router over SSH](../assets/screenshots/asus_router_amtm_script_light.png#only-light){ .on-glb width=400 }
     ![Screenshot of AMTM script running on the ASUS Router over SSH](../assets/screenshots/asus_router_amtm_script_dark.png#only-dark){ .on-glb width=400 }

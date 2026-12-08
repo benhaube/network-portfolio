@@ -404,7 +404,10 @@ authors_profiles = true
 [project.plugins.social]
 log = true
 log_level = "warn"
-cards_layout_options = { background_color = "#0B0C0F", font_family = "Google Sans" }
+cards_dir = "assets/social"
+cards_layout = "default/variant"
+cards_layout_options = { background_color = "#0B0C0F", font_family = "Noto Sans" }
+cache = false
 
 [project.plugins.meta]
 

@@ -104,7 +104,7 @@ Provides secure encrypted communications between two untrusted hosts over an ins
     **New Session Notification:**
     :    The SSH servers on the local network have **email & push** notifications configured to notify in case of unwanted access.<br>
 
-        [SSH Login Notification&ensp;:symbols-message-square-warning:](../linux_tutorials/setup_ssh_login_notification.md){ .md-button }
+        [SSH Login Notification&ensp;:symbols-message-square-dot:](../linux_tutorials/setup_ssh_login_notification.md){ .md-button }
 
 ### :symbols-server:&ensp;Servers
 

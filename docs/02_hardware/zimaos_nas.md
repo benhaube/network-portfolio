@@ -59,7 +59,7 @@ The primary rack-mounted NAS server & VM host for the local network. With a [Zim
     - Local Network&ensp;:symbols-move-right:&ensp;"ZimaOS NAS (admin)"
     - Local Network&ensp;:symbols-move-right:&ensp;"ZimaOS NAS (bhaube)"
     - Local Network&ensp;:symbols-move-right:&ensp;"ZimaOS NAS (rpereira)"  
-    - SSH Keys&ensp;:symbols-move-right:&ensp;"ZimaOS NAS (admin)"
+    - SSH keys&ensp;:symbols-move-right:&ensp;"ZimaOS NAS"
 
 ### :symbols-map-pin:&ensp;Location
 

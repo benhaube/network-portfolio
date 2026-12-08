@@ -76,12 +76,12 @@ Provides secure encrypted communications between two untrusted hosts over an ins
 
 -    [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
 { .no-bullets }
-    - SSH keys&ensp;:symbols-move-right:&ensp;"Asus Router (Admin)"
-    - SSH keys&ensp;:symbols-move-right:&ensp;"Ben's Workstation (bhaube)"
-    - SSH keys&ensp;:symbols-move-right:&ensp;"Debian Server (server-admin)"
-    - SSH keys&ensp;:symbols-move-right:&ensp;"Pi 4B Server (admin)"
-    - SSH keys&ensp;:symbols-move-right:&ensp;"Pi Zero Server (admin)"
-    - SSH keys&ensp;:symbols-move-right:&ensp;"ZimaOS NAS (admin)"
+    - SSH keys&ensp;:symbols-move-right:&ensp;"Asus Router"
+    - SSH keys&ensp;:symbols-move-right:&ensp;"Ben's Workstation"
+    - SSH keys&ensp;:symbols-move-right:&ensp;"Debian Server"
+    - SSH keys&ensp;:symbols-move-right:&ensp;"Pi 4B Server"
+    - SSH keys&ensp;:symbols-move-right:&ensp;"Pi Zero Server"
+    - SSH keys&ensp;:symbols-move-right:&ensp;"ZimaOS NAS"
 
 ## :symbols-package-search:&ensp;Deployment Details
 
@@ -102,7 +102,7 @@ Provides secure encrypted communications between two untrusted hosts over an ins
 !!! tip 
 
     **New Session Notification:**
-    :    The SSH servers on the local network have **email & push** notifications configured to notify in case of unwanted access.<br>
+    :    The SSH servers on the local network have **email & push** notifications configured to notify in case of unwanted access.
 
         [SSH Login Notification&ensp;:symbols-message-square-dot:](../linux_tutorials/setup_ssh_login_notification.md){ .md-button }
 

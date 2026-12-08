@@ -49,7 +49,7 @@ The world's most popular Web Server, high performance Load Balancer, Reverse Pro
 
 -   [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
 { .no-bullets }
-    - SSH Keys&ensp;:symbols-move-right:&ensp;"ZimaOS NAS (admin)"
+    - SSH keys&ensp;:symbols-move-right:&ensp;"ZimaOS NAS"
 
 ## :symbols-package-search:&ensp;Deployment Details
 

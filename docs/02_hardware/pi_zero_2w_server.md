@@ -55,7 +55,7 @@ A tiny, low-power server acting as a dedicated as Caddy reverse-proxy, giving un
 -   [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
 { .no-bullets }
     - Local Network&ensp;:symbols-move-right:&ensp;"admin @ pi-zero"
-    - SSH Keys&ensp;:symbols-move-right:&ensp;"Pi Zero Server (admin)"
+    - SSH keys&ensp;:symbols-move-right:&ensp;"Pi Zero Server"
 
 ### :symbols-map-pin:&ensp;Location
 

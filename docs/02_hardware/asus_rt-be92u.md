@@ -52,7 +52,7 @@ The main wireless router and firewall for the local network. Located next to the
 -   [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
 { .no-bullets }
     - Local Network&ensp;:symbols-move-right:&ensp;"Asus Router"
-    - SSH Keys&ensp;:symbols-move-right:&ensp;"Asus Router (Admin)"
+    - SSH keys&ensp;:symbols-move-right:&ensp;"Asus Router"
 
 ### :symbols-map-pin:&ensp;Location
 

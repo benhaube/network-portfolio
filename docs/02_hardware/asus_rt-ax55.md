@@ -52,7 +52,7 @@ A secondary router located on the stationary printer cart in the office upstairs
 -   [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
 { .no-bullets }
     - Local Network&ensp;:symbols-move-right:&ensp;"Asus Router"
-    - SSH Keys&ensp;:symbols-move-right:&ensp;"Asus Router (Admin)"
+    - SSH keys&ensp;:symbols-move-right:&ensp;"Asus Router"
 
 ### :symbols-map-pin:&ensp;Location
 

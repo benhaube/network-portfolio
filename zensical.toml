@@ -29,7 +29,17 @@ watch = ["includes"]
 
 # Define extra CSS / Javascript files
 extra_css = ["assets/stylesheets/extra.css"]
-extra_javascript = ["assets/javascripts/open-in-new-tab.js", "assets/javascripts/mermaid.mjs", "assets/javascripts/tablesort.js", "https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js", "https://unpkg.com/tablesort@5.3.0/dist/sorts/tablesort.date.min.js", "https://unpkg.com/tablesort@5.3.0/dist/sorts/tablesort.dotsep.min.js", "https://unpkg.com/tablesort@5.3.0/dist/sorts/tablesort.filesize.min.js", "https://unpkg.com/tablesort@5.3.0/dist/sorts/tablesort.monthname.min.js", "https://unpkg.com/tablesort@5.3.0/dist/sorts/tablesort.number.min.js"]
+extra_javascript = [
+  "assets/javascripts/open-in-new-tab.js",
+  "assets/javascripts/mermaid.mjs",
+  "assets/javascripts/tablesort.js",
+  "https://unpkg.com/tablesort@5.3.0/dist/tablesort.min.js",
+  "https://unpkg.com/tablesort@5.3.0/dist/sorts/tablesort.date.min.js",
+  "https://unpkg.com/tablesort@5.3.0/dist/sorts/tablesort.dotsep.min.js",
+  "https://unpkg.com/tablesort@5.3.0/dist/sorts/tablesort.filesize.min.js",
+  "https://unpkg.com/tablesort@5.3.0/dist/sorts/tablesort.monthname.min.js",
+  "https://unpkg.com/tablesort@5.3.0/dist/sorts/tablesort.number.min.js",
+]
 
 [project.extra]
 # Disable "Made with Zensical" message in site footer
@@ -79,7 +89,11 @@ description = """
     find what they're searching for. With your consent, you're helping us to
     make our documentation better.
 """
-actions = ["accept", "reject", "manage"]
+actions = [
+  "accept",
+  "reject",
+  "manage",
+]
 
 # Set page status tooltip text
 [project.extra.status]
@@ -335,7 +349,17 @@ pygments_lang_class = true
 
 [project.markdown_extensions.pymdownx.snippets]
 auto_append = ["abbreviations.md"]
-base_path = ["*", "includes", "includes/code", "includes/code/bash", "includes/code/config", "includes/code/gcode", "includes/code/mermaid", "includes/code/systemd", "includes/code/yaml"]
+base_path = [
+  "*",
+  "includes",
+  "includes/code",
+  "includes/code/bash",
+  "includes/code/config",
+  "includes/code/gcode",
+  "includes/code/mermaid",
+  "includes/code/systemd",
+  "includes/code/yaml",
+]
 
 [project.markdown_extensions.pymdownx.superfences]
 custom_fences = [{ name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" }]
@@ -383,3 +407,17 @@ log_level = "warn"
 cards_layout_options = { background_color = "#0B0C0F", font_family = "Google Sans" }
 
 [project.plugins.meta]
+
+[project.plugins.optimize]
+enabled = true
+optimize_png = true
+optimize_png_strip = true
+optimize_jpg = true
+optimize_jpg_quality = 60
+optimize_exclude = [
+  "blog/*",
+  "assets/images/*",
+]
+cache = false
+print_gain = true
+print_gain_summary = true

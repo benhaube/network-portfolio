@@ -4,9 +4,9 @@
   }
 }%%
 
-flowchart-elk TD
+flowchart TD
     %% --- Dummy Class Definitions (To register the classes on the SVGs) ---
-    classDef isp fill:, stroke:, padding:2.5em;
+    classDef isp fill:, stroke:;
     classDef multi fill:, stroke:, rx:0.4rem, ry:0.4rem;
     classDef tenGb fill:, stroke:, rx:0.4rem, ry:0.4rem;
     classDef twoFiveGb fill:, stroke:, rx:0.4rem, ry:0.4rem;
@@ -19,14 +19,14 @@ flowchart-elk TD
 %% --- Nodes --- %%
 
     %% --- ISP --- %%
-    ISP(("<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 24 24' style='vertical-align: middle;' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='lucide lucide-globe-icon lucide-globe'><circle cx='12' cy='12' r='10'/><path d='M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20'/><path d='M2 12h20'/></svg><br><b>WAN</b>")):::isp
+    ISP(("<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='lucide lucide-globe-icon lucide-globe'><circle cx='12' cy='12' r='10'/><path d='M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20'/><path d='M2 12h20'/></svg><br>WAN")):::isp
 
     %% --- Living Room & Server Rack --- %%
     subgraph Living_Room ["<b>Living Room</b>"]
         direction TB
         subgraph Server_Rack ["<b>Server Rack</b>"]
             direction TB
-            Modem["Hitron CODA56<br><i>(DOCSIS 3.1 Modem)</i>"]:::twoFiveGb
+            Modem["Hitron Modem"]:::twoFiveGb
             RouterMain["ASUS RT-BE92U<br><i>(Router)</i>"]:::tenGb
             tenGbKeystone["Keystone Jack"]:::tenGb
             twoFiveGbKeystone["Keystone Jack"]:::twoFiveGb
@@ -34,7 +34,7 @@ flowchart-elk TD
             Zima["ZimaOS NAS<br><code>[192.168.50.4]</code><br><code>[192.168.50.5]</code>"]:::twoFiveGb
             VM["Debian Server<br><code>[192.168.50.6]</code>"]:::multi
         end
-        subgraph TV_Stand ["TV Stand</b>"]
+        subgraph TV_Stand ["<b>TV Stand</b>"]
             SwitchTV["LiteWave Switch<br><i>(LS1005G)</i>"]:::gigabit
             GoogleTV["Google TV Streamer"]:::gigabit
             SmartTV["TCL Smart TV"]:::gigabit
@@ -53,7 +53,7 @@ flowchart-elk TD
             PiZero["Pi Zero 2W Server<br><code>[192.168.50.3]</code>"]:::wifi
             BrLaser["Brother HL-L2300D"]:::usb
         end
-        DesktopBen["Ben's Desktop<br><code>[192.168.50.10]</code>"]:::gigabit
+        DesktopBen["Ben's Desktop<br><code>[192.168.50.10]</code><br><code>[192.168.50.11]</code>"]:::gigabit
         DesktopRob["Rob's Desktop"]:::gigabit
         Printer3D["Creality K1C<br><code>[192.168.50.15]</code>"]:::wifi
     end

@@ -382,16 +382,9 @@ auto_themed = true
 # Configure supported MkDocs Plugins
 # ----------------------------------
 
-[project.plugins.tags]
-
 [project.plugins.awesome-nav]
 enabled = true
 filename = ".nav.yml"
-
-[project.plugins.glightbox]
-enabled = true
-manual = true
-auto_themed = true
 
 [project.plugins.blog]
 enabled = true
@@ -399,17 +392,25 @@ authors = true
 authors_file = "{blog}/.authors.yml"
 authors_profiles = true
 
-[project.plugins.search]
+[project.plugins.glightbox]
+enabled = true
+manual = true
+auto_themed = true
 
-[project.plugins.social]
-log = true
-log_level = "warn"
-cards_dir = "assets/social"
-cards_layout = "default/variant"
-cards_layout_options = { background_color = "#0B0C0F", font_family = "Noto Sans" }
-cache = false
+[project.plugins.tags]
 
 [project.plugins.meta]
+
+[project.plugins.minify]
+enabled = true
+minify_html = true
+minify_css = true
+minify_js = true
+css_files = ["assets/stylesheets/extra.css"]
+js_files = [
+  "assets/javascripts/open-in-new-tab.js",
+  "assets/javascripts/tablesort.js",
+]
 
 [project.plugins.optimize]
 enabled = true
@@ -424,3 +425,13 @@ optimize_exclude = [
 cache = false
 print_gain = true
 print_gain_summary = true
+
+[project.plugins.search]
+
+[project.plugins.social]
+log = true
+log_level = "warn"
+cards_dir = "assets/social"
+cards_layout = "default/variant"
+cards_layout_options = { background_color = "#0B0C0F", font_family = "Noto Sans" }
+cache = false

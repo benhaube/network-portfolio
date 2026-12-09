@@ -51,14 +51,14 @@ Description of switch goes here.
 
 ### :symbols-ethernet-port:&ensp;Port Map
 
-| Port # { data-sort-method="number" } | Connected Device                     | Color / Type { data-sort-method="none" } | Notes { data-sort-method="none" } |
-| :----------------------------------: | :----------------------------------- | :--------------------------------------- | :-------------------------------- |
-|                  1                   | :symbols-ethernet-port:&nbsp;_Empty_ | -                                        | -                                 |
-|                  2                   | :symbols-ethernet-port:&nbsp;_Empty_ | -                                        | -                                 |
-|                  3                   | :symbols-ethernet-port:&nbsp;_Empty_ | -                                        | -                                 |
-|                  4                   | :symbols-ethernet-port:&nbsp;_Empty_ | -                                        | -                                 |
-|                  5                   | :symbols-ethernet-port:&nbsp;_Empty_ | -                                        | -                                 |
-|                  6                   | :symbols-ethernet-port:&nbsp;_Empty_ | -                                        | -                                 |
+| Port # { data-sort-method="number" } | Connected Device                     | Status                                                                                                         | Color / Type { data-sort-method="none" } | Notes { data-sort-method="none" } |
+| :----------------------------------: | :----------------------------------- | :------------------------------------------------------------------------------------------------------------- | :--------------------------------------- | :-------------------------------- |
+|                  1                   | :symbols-ethernet-port:&nbsp;_Empty_ | ![status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | -                                        | -                                 |
+|                  2                   | :symbols-ethernet-port:&nbsp;_Empty_ | ![status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | -                                        | -                                 |
+|                  3                   | :symbols-ethernet-port:&nbsp;_Empty_ | ![status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | -                                        | -                                 |
+|                  4                   | :symbols-ethernet-port:&nbsp;_Empty_ | ![status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | -                                        | -                                 |
+|                  5                   | :symbols-ethernet-port:&nbsp;_Empty_ | ![status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | -                                        | -                                 |
+|                  6                   | :symbols-ethernet-port:&nbsp;_Empty_ | ![status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | -                                        | -                                 |
 
 ---
 

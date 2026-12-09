@@ -30,7 +30,7 @@ _ASUS TUF Gaming A16_
 
 Rob's laptop PC, an ASUS TUF Gaming laptop, used for work and gaming. A mobile device primarily connected to the Trusted Wi-Fi network _(SSID: `Home`)_. However, sometimes it has a 2.5 Gb/s Ethernet connection through the rack-mounted [Ugreen Switch](ugreen_switch.md#physical-overview){ data-preview }.
 
-![Windows 11](https://img.shields.io/badge/Windows-11_Pro-0078d4)
+![status badge](https://uptime.rac3r4life.online/api/badge/209/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/209/uptime)&ensp;![Windows 11](https://img.shields.io/badge/Windows-11_Pro-0078d4)
 
 **Hostname**
 
@@ -93,10 +93,10 @@ Rob's laptop PC, an ASUS TUF Gaming laptop, used for work and gaming. A mobile d
 
 ## :symbols-network:&ensp;Network Configuration
 
-| Interface | IP Address { data-sort-method="dotsep" } | MAC Address         | Connected To                                                                                                             |
-| :-------- | :--------------------------------------- | :------------------ | :----------------------------------------------------------------------------------------------------------------------- |
-| Ethernet  | `DHCP`                                   | `E8:9C:25:90:8B:11` | [:symbols-ethernet-port:&nbsp;Ugreen Switch](ugreen_switch.md#port-map){ data-preview } _(Port-1)_, Temporary connection |
-| Wi-Fi     | `DHCP`                                   | `F8:54:F6:C1:88:D2` | [:symbols-wifi-lock:&nbsp;Home](asus_rt-be92u.md#wi-fi-networks){data-preview} _(VLAN50)_                                |
+| Interface | Status { data-sort-method="none" }                                                                                  | IP Address { data-sort-method="dotsep" } | MAC Address         | Connected To                                                                                                             |
+| :-------- | :------------------------------------------------------------------------------------------------------------------ | :--------------------------------------- | :------------------ | :----------------------------------------------------------------------------------------------------------------------- |
+| Ethernet  | ![Ethernet status](https://uptime.rac3r4life.online/api/badge/208/status?label=){ style='vertical-align: middle;' } | `192.168.50.16`                          | `E8:9C:25:90:8B:11` | [:symbols-ethernet-port:&nbsp;Ugreen Switch](ugreen_switch.md#port-map){ data-preview } _(Port-1)_, Temporary connection |
+| Wi-Fi     | ![Wi-Fi status](https://uptime.rac3r4life.online/api/badge/209/status?label=){ style='vertical-align: middle;' }    | `192.168.50.17`                          | `F8:54:F6:C1:88:D2` | [:symbols-wifi-lock:&nbsp;Home](asus_rt-be92u.md#wi-fi-networks){data-preview} _(VLAN50)_                                |
 
 | Interface | VLAN { data-sort-method="number" } | FQDN | DNS Servers { data-sort-method="dotsep" } | Gateway { data-sort-method="dotsep" } |
 | :-------- | :--------------------------------- | :--- | :---------------------------------------- | :------------------------------------ |

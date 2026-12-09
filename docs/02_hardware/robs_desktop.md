@@ -30,7 +30,7 @@ _High-Performance Desktop PC_
 
 Rob's main workstation PC located at his desk in the office upstairs. Connected to the local network through the [TP-Link Switch](tp-link_switch.md#physical-overview){ data-preview }.
 
-![Windows 11](https://img.shields.io/badge/Windows-11_Pro-0078d4)
+![status badge](https://uptime.rac3r4life.online/api/badge/206/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/206/uptime)&ensp;![Windows 11](https://img.shields.io/badge/Windows-11_Pro-0078d4)
 
 **Hostname**
 
@@ -84,10 +84,10 @@ Rob's main workstation PC located at his desk in the office upstairs. Connected 
 
 ## :symbols-network:&ensp;Network Configuration
 
-| Interface | IP Address { data-sort-method="dotsep" } | MAC Address         | Connected To                                                                                        |
-| :-------- | :--------------------------------------- | :------------------ | :-------------------------------------------------------------------------------------------------- |
-| Ethernet  | `DHCP`                                   | `50:EB:F6:59:74:C3` | [:symbols-ethernet-port:&nbsp;TP-Link Switch](tp-link_switch.md#port-map){ data-preview } _(Port2)_ |
-| Wi-Fi     | `DHCP`                                   | `70:A6:CC:B5:F5:4A` | [:symbols-wifi-lock:&nbsp;Home](asus_rt-be92u.md#wi-fi-networks){ data-preview } _(VLAN50)_         |
+| Interface | Status { data-sort-method="none" }                                                                                  | IP Address { data-sort-method="dotsep" } | MAC Address         | Connected To                                                                                        |
+| :-------- | :------------------------------------------------------------------------------------------------------------------ | :--------------------------------------- | :------------------ | :-------------------------------------------------------------------------------------------------- |
+| Ethernet  | ![Ethernet status](https://uptime.rac3r4life.online/api/badge/205/status?label=){ style='vertical-align: middle;' } | `192.168.50.12`                          | `50:EB:F6:59:74:C3` | [:symbols-ethernet-port:&nbsp;TP-Link Switch](tp-link_switch.md#port-map){ data-preview } _(Port2)_ |
+| Wi-Fi     | ![Wi-Fi status](https://uptime.rac3r4life.online/api/badge/206/status?label=){ style='vertical-align: middle;' }    | `192.168.50.13`                          | `70:A6:CC:B5:F5:4A` | [:symbols-wifi-lock:&nbsp;Home](asus_rt-be92u.md#wi-fi-networks){ data-preview } _(VLAN50)_         |
 
 | Interface | VLAN { data-sort-method="number" } | FQDN | DNS Servers { data-sort-method="dotsep" } | Gateway { data-sort-method="dotsep" } |
 | :-------- | :--------------------------------- | :--- | :---------------------------------------- | :------------------------------------ |

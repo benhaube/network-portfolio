@@ -70,7 +70,7 @@ _Organized IP Address Space_
 
 ## :symbols-waypoints:&ensp;VPN Servers / Clients
 
-**WireGuard @ ASUS Router**&ensp;`10.6.0.0/24`&ensp;![WireGuard status badge](https://uptime.rac3r4life.online/api/badge/114/status){ style='vertical-align: middle;' }
+**WireGuard @ ASUS Router**&ensp;`10.6.0.0/24`&ensp;![WireGuard status badge](https://uptime.rac3r4life.online/api/badge/114/status?label=){ style='vertical-align: middle;' }
 
 | Client                                     | CIDR { data-sort-method="dotsep" } | DNS Servers { data-sort-method="dotsep" } | Endpoint                      |
 | :----------------------------------------- | :--------------------------------- | :---------------------------------------- | :---------------------------- |
@@ -79,7 +79,7 @@ _Organized IP Address Space_
 | :symbols-smartphone:&nbsp;Rob's-Phone      | `10.6.0.4/32`                      | `10.6.0.1`                                | `rac3r4life.myaddr.dev:41820` |
 | :symbols-laptop-minimal:&nbsp;Rob's-Laptop | `10.6.0.5/32`                      | `10.6.0.1`                                | `rac3r4life.myaddr.dev:41820` |
 
-**WireGuard @ ZimaOS NAS**&ensp;`10.8.0.0/24`&ensp;![WireGuard status badge](https://uptime.rac3r4life.online/api/badge/1/status){ style='vertical-align: middle;' }
+**WireGuard @ ZimaOS NAS**&ensp;`10.8.0.0/24`&ensp;![WireGuard status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' }
 
 | Client                                   | CIDR { data-sort-method="dotsep" } | DNS Servers { data-sort-method="dotsep" } | Endpoint                      |
 | :--------------------------------------- | :--------------------------------- | :---------------------------------------- | :---------------------------- |

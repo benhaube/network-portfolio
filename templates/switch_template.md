@@ -51,7 +51,7 @@ Description of switch goes here.
 
 ### :symbols-ethernet-port:&ensp;Port Map
 
-| Port # { data-sort-method="number" } | Connected Device                     | Status                                                                                                         | Color / Type { data-sort-method="none" } | Notes { data-sort-method="none" } |
+| Port # { data-sort-method="number" } | Connected Device                     | Status { data-sort-method="none" }                                                                             | Color / Type { data-sort-method="none" } | Notes { data-sort-method="none" } |
 | :----------------------------------: | :----------------------------------- | :------------------------------------------------------------------------------------------------------------- | :--------------------------------------- | :-------------------------------- |
 |                  1                   | :symbols-ethernet-port:&nbsp;_Empty_ | ![status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | -                                        | -                                 |
 |                  2                   | :symbols-ethernet-port:&nbsp;_Empty_ | ![status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | -                                        | -                                 |

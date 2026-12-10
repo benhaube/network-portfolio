@@ -89,6 +89,12 @@ An extremely simple yet fast and modern VPN that utilizes state-of-the-art crypt
 
 ## :symbols-settings:&ensp;Configuration
 
+The local network has two WireGuard servers on separate hardware to maintain a redundant, high-availability setup; ensuring remote access remains functional at all times as long as the WAN connection is active. The main WireGuard server operates directly on the network's main Asus router, and the backup server runs on the ZimaOS NAS.
+
+### :symbols-router:&ensp;Asus Router
+
+The [Asuswrt-Merlin](https://www.asuswrt-merlin.net/) firmware on the Asus RT-BE92U wireless router has a built-in WireGuard server. To enable the server and configure clients you simply need to log into the router's Web UI and navigate to the VPN server configuration page.
+
 1.  Log into the [ASUS Router's Web UI](https://asusrouter.internal:8443){ external-link } and navigate to the **"Advanced VPN Server Content"** page.
 
     ![ASUS Router navigation to VPN settings](../assets/screenshots/asus_router_advanced_vpn_server_content.png){ .on-glb width=500 }
@@ -100,3 +106,88 @@ An extremely simple yet fast and modern VPN that utilizes state-of-the-art crypt
 3.  Select **"Advanced Settings"** in the drop-down menu to configure DNS, IPv6 NAT, persistent keepalive, and change the server's pre-shared key.
 
     ![ASUS Router WireGuard "Advanced" settings](../assets/screenshots/asus_router_wireguard_advanced.png){ .on-glb width=500 }
+
+### :symbols-server-nas:&ensp;ZimaOS NAS
+
+![release badge](https://img.shields.io/github/v/release/chicohaager/zimaos-wireguard-sysext?label=Release&color=881C20){ style='vertical-align: middle;' }
+
+The ZimaOS kernel has WireGuard _(`CONFIG_WIREGUARD=m`)_, but not the tools to use it. The **WireGuard Tools for ZimaOS** module adds them. To install and configure the WireGuard server on the ZimaOS NAS, you need to access the server via [SSH](ssh.md) to install the module. The module adds a Web UI for easy configuration, and a tile shortcut to the ZimaOS server dashboard.
+
+[WireGuard for ZimaOS&ensp;:brands-github:](https://github.com/chicohaager/zimaos-wireguard-sysext){ .md-button }
+
+#### Install
+
+1.  Download the latest release version of the module's `*.raw` package:
+
+    ``` bash
+    cd /tmp
+    curl -fsSLO https://github.com/chicohaager/zimaos-wireguard-sysext/releases/latest/download/wireguard-amd64.raw
+    curl -fsSLO https://github.com/chicohaager/zimaos-wireguard-sysext/releases/latest/download/wireguard-amd64.raw.sha256
+    ```
+
+2.  Verify the package's integrity by comparing the checksum:
+
+    ``` bash
+    sha256sum -c wireguard-amd64.raw.sha256
+    ```
+
+3.  Rename the package to `wireguard.raw`:
+
+    ``` bash
+    mv wireguard-amd64.raw wireguard.raw # (1)! 
+    ```
+
+    1. The `zpkg` package manager takes the module name from the file name.
+
+4.  Install the package and reload the Systemd daemons:
+
+    ``` bash
+    sudo zpkg install /tmp/wireguard.raw
+    sudo systemctl daemon-reload
+    ```
+
+#### CLI Usage
+
+The **WireGuard Tools for ZimaOS** module can be configured either from the Web UI or in the CLI while accessing the server via [SSH](ssh.md).
+
+1.  Create the data directory:
+
+    ``` bash
+    sudo mkdir -p /DATA/AppData/wireguard
+    ```
+
+2.  Create and edit the server configuration file in the `nano` text editor as the root user:
+
+    ``` bash
+    sudo nano /DATA/AppData/wireguard/wg0.conf # (1)!
+    ```
+
+    1. A normal `wg-quick` config; the file name is the interface name.
+
+3.  Start the WireGuard interface now and on every boot:
+
+    ``` bash
+    sudo wireguard-zima enable wg0 # (1)!
+    ```
+
+    1. Replace `enable` with `disable` to disable the interface and keep it from restarting on every boot.
+
+4.  Check the status of the WireGuard interface with the following command:
+
+    ``` bash
+    wireguard-zima status wg0
+    ```
+
+!!! tip
+
+    You can generate a new key pair using the following command:
+
+    ``` bash
+    wg genkey | tee privatekey | wg pubkey > publickey
+    ```
+
+    To apply changes to the peer list without dropping the tunnel you can reload the service with the following command:
+
+    ``` bash
+    systemctl reload wireguard@wg0
+    ```

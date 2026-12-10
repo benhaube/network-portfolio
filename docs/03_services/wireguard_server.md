@@ -56,8 +56,12 @@ An extremely simple yet fast and modern VPN that utilizes state-of-the-art crypt
 
 -   [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
 { .no-bullets }
-    - Local Network&ensp;:symbols-move-right:&ensp;"ASUS Router"
-    - Local Network&ensp;:symbols-move-right:&ensp;"ZimaOS NAS (admin)"
+    -   _Web UI login credentials:_
+        - Local Network&ensp;:symbols-move-right:&ensp;"ASUS Router"
+        - Local Network&ensp;:symbols-move-right:&ensp;"ZimaOS NAS (admin)"
+    -   _Server info & client `*.conf` files:_
+        - Local Network&ensp;:symbols-move-right:&ensp;"WireGuard Server (Asus Router)"
+        - Local Network&ensp;:symbols-move-right:&ensp;"WireGuard Server (ZimaOS NAS)"
 
 **Client Profiles**
 

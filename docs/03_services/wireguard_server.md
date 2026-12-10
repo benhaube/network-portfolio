@@ -191,3 +191,148 @@ The **WireGuard Tools for ZimaOS** module can be configured either from the Web 
     ``` bash
     systemctl reload wireguard@wg0
     ```
+
+### :symbols-square-activity:&ensp;Monitoring
+
+The WireGuard servers are monitored for their up / down status with [Uptime Kuma](uptime_kuma.md) using a **push** monitor. Instead of polling the server from the outside, the separate server reports its own health on a schedule. We run a simple cron job or systemd timer on the server every minute that checks if the interface is up.
+
+#### Asus Router
+
+1.  Create the script that checks the status of the WireGuard interface:
+
+    ``` sh
+    nano /jffs/scripts/wg-heartbeat.sh
+    ```
+
+    ``` sh { .mono-title title="/jffs/scripts/wg-heartbeat.sh" hl_lines="4" }
+    #!/bin/sh
+
+    WG_IFACE="wgs1"
+    TOKEN=your-token
+    PUSH_URL="https://your-uptime-kuma.domain/api/push/$TOKEN"
+
+    if ip link show "$WG_IFACE" 2>/dev/null | grep -q "UP"; then
+        curl -fsS -m 10 "${PUSH_URL}?status=up&msg=OK&ping=" >/dev/null
+    else
+        curl -fsS -m 10 "${PUSH_URL}?status=down&msg=${WG_IFACE}+down&ping=" >/dev/null
+    fi
+    ```
+
+2.  Make the script executable:
+
+    ``` sh
+    chmod +x /jffs/scripts/wg-heartbeat.sh
+    ```
+
+3.  Test run the script manually from the SSH prompt to confirm the Uptime Kuma Push monitor immediately logs a green `OK` heartbeat:
+
+    ``` sh
+    /jffs/scripts/wg-heartbeat.sh
+    ```
+
+4.  Create the cron job using the `cru` command:
+
+    ``` sh
+    cru a wg_heartbeat "* * * * * /jffs/scripts/wg-heartbeat.sh"
+    ```
+
+    ??? note
+
+        Standard `crontab` edits are wiped on reboot in Asuswrt-Merlin. To make the cron job survive reboots, you must register it using `cru` in `/jffs/scripts/services-start`.
+
+    Verification:
+
+    :   Run the command, `cru l`, to confirm the `wg_heartbeat` entry is listed, then watch Uptime Kuma for 2–3 minutes to verify steady heartbeats.
+        ``` shell-session { title="Example Output" }
+        Admin@RT-BE92U-FAF0:/tmp/home/root# cru l
+        45 */6 * * * /jffs/addons/amtm/routerdate cron #amtm_RouterDate#
+        5 0 * * * /jffs/scripts/scribe LogRotate #scribeLogRotate#
+        ---
+        ---
+        * * * * * /jffs/scripts/wg-heartbeat.sh #wg_heartbeat#
+        ```
+
+#### ZimaOS NAS
+
+1.  Create the script that checks the status of the WireGuard interface:
+
+    ``` bash
+    sudo nano /opt/scripts/wg-heartbeat.sh
+    ```
+
+    ``` bash { .mono-title title="/opt/scripts/wg-heartbeat.sh" hl_lines="5" }
+    #!/usr/bin/env bash
+    set -euo pipefail
+
+    WG_IFACE="wg0"
+    TOKEN=your-token
+    PUSH_URL="https://uptime.rac3r4life.online/api/push/$TOKEN"
+
+    if ip link show "$WG_IFACE" 2>/dev/null | grep -qE "state (UP|UNKNOWN)"; then
+        curl -fsS -m 10 "${PUSH_URL}?status=up&msg=OK&ping=" >/dev/null
+    else
+        curl -fsS -m 10 "${PUSH_URL}?status=down&msg=${WG_IFACE}+down&ping=" >/dev/null
+    fi
+    ```
+
+2.  Make the script executable and only readable by the `root` user:
+
+    ``` bash
+    sudo chmod 711 /opt/scripts/wg-heartbeat.sh
+    ```
+
+3.  Test run the script manually from the SSH prompt to confirm the Uptime Kuma Push monitor immediately logs a green `OK` heartbeat:
+
+    ``` bash
+    sudo /opt/scripts/wg-heartbeat.sh
+    ```
+
+4.  Create the Systemd `wg-heartbeat.timer` unit file:
+
+    ``` bash
+    sudo nano /etc/systemd/system/wg-heartbeat.timer
+    ```
+
+    ``` systemd { .mono-title title="/etc/systemd/system/wg-heartbeat.timer" }
+    [Unit]
+    Description=Run WireGuard Heartbeat every minute
+
+    [Timer]
+    OnBootSec=30s
+    OnUnitActiveSec=60s
+    AccuracySec=5s
+
+    [Install]
+    WantedBy=timers.target
+    ```
+
+5.  Create the Systemd `wg-heartbeat.service` unit file:
+
+    ``` bash
+    sudo nano /etc/systemd/system/wg-heartbeat.service
+    ```
+
+    ``` systemd { .mono-title title="/etc/systemd/system/wg-heartbeat.service" }
+    [Unit]
+    Description=WireGuard Uptime Kuma Heartbeat
+    After=network-online.target
+    Wants=network-online.target
+
+    [Service]
+    Type=oneshot
+    ExecStart=/opt/scripts/wg-heartbeat.sh
+    ```
+
+6.  Enable and start the timer:
+
+    ``` bash
+    sudo systemctl daemon-reload
+    sudo systemctl enable --now wg-heartbeat.timer
+    ```
+
+    Verification:
+
+    :   Run the following command to confirm the next trigger is scheduled, and watch Uptime Kuma for 2–3 minutes to verify steady green heartbeats. To test failure alerting, temporarily bring the interface down or stop the timer and confirm Uptime Kuma fires a Down alert after the interval expires.
+        ``` bash
+        systemctl list-timers wg-heartbeat.timer
+        ```

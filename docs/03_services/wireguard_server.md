@@ -32,7 +32,7 @@ _A Simple, Modern VPN_
 
 An extremely simple yet fast and modern VPN that utilizes state-of-the-art cryptography.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/114/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/114/uptime)&ensp;![release badge](https://img.shields.io/github/v/release/chicohaager/zimaos-wireguard-sysext?label=Release&color=881C20)
+![status badge](https://uptime.rac3r4life.online/api/badge/211/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/211/uptime)&ensp;![release badge](https://img.shields.io/github/v/release/chicohaager/zimaos-wireguard-sysext?label=Release&color=881C20)
 
 **Port(s)**
 
@@ -79,7 +79,7 @@ An extremely simple yet fast and modern VPN that utilizes state-of-the-art crypt
 | Host Device                                                            | Method                          | Container Name | Image | Status { data-sort-method="none" }                                                                               | Port(s) |
 | :--------------------------------------------------------------------- | :------------------------------ | :------------- | :---- | :--------------------------------------------------------------------------------------------------------------- | :------ |
 | [:symbols-router:&nbsp;ASUS RT-BE92U](../02_hardware/asus_rt-be92u.md) | :symbols-tux:&nbsp;Native Linux | `-`            | `-`   | ![status badge](https://uptime.rac3r4life.online/api/badge/114/status?label=){ style='vertical-align: middle;' } | `41820` |
-| [:symbols-server-nas:&nbsp;ZimaOS NAS](../02_hardware/zimaos_nas.md)   | :symbols-tux:&nbsp;Native Linux | `-`            | `-`   | ![status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' }   | `51820` |
+| [:symbols-server-nas:&nbsp;ZimaOS NAS](../02_hardware/zimaos_nas.md)   | :symbols-tux:&nbsp;Native Linux | `-`            | `-`   | ![status badge](https://uptime.rac3r4life.online/api/badge/210/status?label=){ style='vertical-align: middle;' } | `51820` |
 
 ---
 

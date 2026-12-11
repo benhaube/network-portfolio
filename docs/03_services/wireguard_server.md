@@ -93,7 +93,11 @@ The local network has two WireGuard servers on separate hardware to maintain a r
 
 ### :symbols-router:&ensp;Asus Router
 
-The [Asuswrt-Merlin](https://www.asuswrt-merlin.net/) firmware on the Asus RT-BE92U wireless router has a built-in WireGuard server. To enable the server and configure clients you simply need to log into the router's Web UI and navigate to the VPN server configuration page.
+![release badge](https://img.shields.io/github/v/tag/Asuswrt-Merlin/asuswrt-merlin.ng?sort=semver&label=Release&color=1982FF){ style='vertical-align: middle;' }
+
+The [Asuswrt-Merlin](https://www.asuswrt-merlin.net/){ external-link } firmware on the Asus RT-BE92U wireless router has a built-in WireGuard server. To enable the server and configure clients you simply need to log into the router's Web UI and navigate to the VPN server configuration page.
+
+[Asuswrt-Merlin.ng&ensp;:brands-github:](https://github.com/Asuswrt-Merlin/asuswrt-merlin.ng){ .md-button }
 
 1.  Log into the [ASUS Router's Web UI](https://asusrouter.internal:8443){ external-link } and navigate to the **"Advanced VPN Server Content"** page.
 
@@ -113,7 +117,7 @@ The [Asuswrt-Merlin](https://www.asuswrt-merlin.net/) firmware on the Asus RT-BE
 
 The ZimaOS kernel has WireGuard _(`CONFIG_WIREGUARD=m`)_, but not the tools to use it. The **WireGuard Tools for ZimaOS** module adds them. To install and configure the WireGuard server on the ZimaOS NAS, you need to access the server via [SSH](ssh.md) to install the module. The module adds a Web UI for easy configuration, and a tile shortcut to the ZimaOS server dashboard.
 
-[WireGuard for ZimaOS&ensp;:brands-github:](https://github.com/chicohaager/zimaos-wireguard-sysext){ .md-button }
+[WireGuard Tools&ensp;:brands-github:](https://github.com/chicohaager/zimaos-wireguard-sysext){ .md-button }
 
 #### Install
 
@@ -208,8 +212,8 @@ The WireGuard servers are monitored for their up / down status with [Uptime Kuma
     #!/bin/sh
 
     WG_IFACE="wgs1"
-    TOKEN=your-token
-    PUSH_URL="https://your-uptime-kuma.domain/api/push/$TOKEN"
+    TOKEN=ping-token # (1)!
+    PUSH_URL="https://your-uptime-kuma.domain/api/push/$TOKEN"  
 
     if ip link show "$WG_IFACE" 2>/dev/null | grep -q "UP"; then
         curl -fsS -m 10 "${PUSH_URL}?status=up&msg=OK&ping=" >/dev/null
@@ -217,6 +221,8 @@ The WireGuard servers are monitored for their up / down status with [Uptime Kuma
         curl -fsS -m 10 "${PUSH_URL}?status=down&msg=${WG_IFACE}+down&ping=" >/dev/null
     fi
     ```
+
+    1. The ping token is listed inside the Push monitor on the [Uptime Kuma](uptime_kuma.md) dashboard.
 
 2.  Make the script executable:
 
@@ -265,7 +271,7 @@ The WireGuard servers are monitored for their up / down status with [Uptime Kuma
     set -euo pipefail
 
     WG_IFACE="wg0"
-    TOKEN=your-token
+    TOKEN=ping-token # (1)!
     PUSH_URL="https://uptime.rac3r4life.online/api/push/$TOKEN"
 
     if ip link show "$WG_IFACE" 2>/dev/null | grep -qE "state (UP|UNKNOWN)"; then
@@ -274,6 +280,8 @@ The WireGuard servers are monitored for their up / down status with [Uptime Kuma
         curl -fsS -m 10 "${PUSH_URL}?status=down&msg=${WG_IFACE}+down&ping=" >/dev/null
     fi
     ```
+
+    1. The ping token is listed inside the Push monitor on the [Uptime Kuma](uptime_kuma.md) dashboard.
 
 2.  Make the script executable and only readable by the `root` user:
 

@@ -30,7 +30,7 @@ _Model UM106X_
 
 A rack-mounted 2.5 gigabit switch in the living room with a 10 Gb/s SFP+ uplink to the router, distributing Ethernet connections to the devices in the 10-inch server rack with extra ports available for future network expansion.
 
-![Model No. UM106X](https://img.shields.io/badge/Model_No.-UM106X-02D591)
+![model number badge](https://img.shields.io/badge/Model_No.-UM106X-02D591)
 
 **Power Source**
 

@@ -30,7 +30,7 @@ _Modified Creality K1C_
 
 The Creality K1C 3D-printer located in the office upstairs, and connected to the local network through 2.4 GHz Wi-Fi _(SSID: `Home`)_. Affectionately, named 'Kacey' as a play on the model name, K1C.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/169/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/169/uptime)&ensp;![Firmware version 1.3.3.46](https://img.shields.io/badge/Firmware-v1.3.3.46-12A34C)
+![status badge](https://uptime.rac3r4life.online/api/badge/169/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/169/uptime)&ensp;![firmware version badge](https://img.shields.io/badge/Firmware-v1.3.3.46-12A34C)
 
 !!! links
 

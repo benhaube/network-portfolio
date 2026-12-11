@@ -31,7 +31,7 @@ _High-Performance Desktop PC_
 
 Ben's main workstation PC located at his desk in the office upstairs. Connected to the local network through the [TP-Link Switch](tp-link_switch.md#physical-overview){ data-preview }.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/160/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/160/uptime)&ensp;![Fedora release version](https://img.shields.io/fedora/v/fedora-release/f45?label=Fedora&color=51A2DA)
+![status badge](https://uptime.rac3r4life.online/api/badge/160/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/160/uptime)&ensp;![fedora version badge](https://img.shields.io/fedora/v/fedora-release/f45?logo=fedora&logoColor=51A2DA&label=Fedora&color=51A2DA)
 
 **Hostname**
 

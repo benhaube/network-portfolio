@@ -28,7 +28,7 @@ _Samsung Galaxy S25+_
 
 Rob's main mobile device. A Samsung Galaxy S25+ connected to the Trusted Wi-Fi network _(SSID: `Home`)_.
 
-![Android v17](https://img.shields.io/badge/Android-v17-3DDC84)
+![android version badge](https://img.shields.io/badge/Android-v17-3DDC84?logo=data%3Aimage%2Fsvg%2Bxml%3Bcharset%3Dutf-8%2C%253Csvg%2520xmlns%253D%2522http%253A%252F%252Fwww.w3.org%252F2000%252Fsvg%2522%2520viewBox%253D%25220%25200%252024%252024%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522%25233DDC84%2522%2520stroke-width%253D%25222%2522%2520stroke-linecap%253D%2522round%2522%2520stroke-linejoin%253D%2522round%2522%2520class%253D%2522lucide%2520lucide-android-icon%2520lucide-android%2522%253E%253Cpath%2520d%253D%2522M16%252010h.01%2522%252F%253E%253Cpath%2520d%253D%2522m18%25205%25202-3%2522%252F%253E%253Cpath%2520d%253D%2522M21%252014C21%25200%25203%25200%25203%252014z%2522%252F%253E%253Cpath%2520d%253D%2522M3%252014v7a1%25201%252045%2520001%25201h16a1%25201%2520135%2520001-1v-7%2522%252F%253E%253Cpath%2520d%253D%2522M6%25205%25204%25202%2522%252F%253E%253Cpath%2520d%253D%2522M8%252010h.01%2522%252F%253E%253C%252Fsvg%253E)
 
 **Hostname**
 

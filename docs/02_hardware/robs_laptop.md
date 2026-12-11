@@ -30,7 +30,7 @@ _ASUS TUF Gaming A16_
 
 Rob's laptop PC, an ASUS TUF Gaming laptop, used for work and gaming. A mobile device primarily connected to the Trusted Wi-Fi network _(SSID: `Home`)_. However, sometimes it has a 2.5 Gb/s Ethernet connection through the rack-mounted [Ugreen Switch](ugreen_switch.md#physical-overview){ data-preview }.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/209/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/209/uptime)&ensp;![Windows 11](https://img.shields.io/badge/Windows-11_Pro-0078d4)
+![status badge](https://uptime.rac3r4life.online/api/badge/209/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/209/uptime)&ensp;![windows version badge](https://img.shields.io/badge/Windows-11_Pro-0078d4?logo=data%3Aimage%2Fsvg%2Bxml%3Bcharset%3Dutf-8%2C%253Csvg%2520fill%253D%2522%25230078d4%2522%2520version%253D%25221.1%2522%2520viewBox%253D%25220%25200%252024%252024%2522%2520xmlns%253D%2522http%253A%252F%252Fwww.w3.org%252F2000%252Fsvg%2522%253E%253Cpath%2520d%253D%2522m2%25202h9.4736v9.4736h-9.4736v-9.4736m9.4736%252020h-9.4736v-9.4736h9.4736v9.4736m10.526-20v9.4736h-9.4736v-9.4736h9.4736m0%252020h-9.4736v-9.4736h9.4736z%2522%252F%253E%253C%252Fsvg%253E&logoColor=0078d4)
 
 **Hostname**
 

@@ -726,8 +726,10 @@ Use Module Manager for ZimaOS to hide or restore built-in apps _(e.g., Photos, P
 2. Verify the sha256 checksum.
 
     ``` bash
-    sha256sum -c modmanager-amd64.raw.sha256  # must print: 'modmanager-amd64.raw: OK'
+    sha256sum -c modmanager-amd64.raw.sha256 # (1)!
     ```
+
+    1. Must print: `modmanager-amd64.raw: OK`
 
 3. Rename the `.raw` file.
 
@@ -851,8 +853,10 @@ WireGuard Tools _(`wg`, `wg-quick`)_ for ZimaOS is a Systemd-sysext module with 
 2. Verify the sha256 checksum.
 
     ``` bash
-    sha256sum -c wireguard-amd64.raw.sha256  # must print: 'wireguard-amd64.raw: OK'
+    sha256sum -c wireguard-amd64.raw.sha256 # (1)! 
     ```
+
+    1. Must print: `wireguard-amd64.raw: OK`
 
 3. Rename the `.raw` file.
 
@@ -887,8 +891,10 @@ Admin Tools for ZimaOS is a Systemd-sysext module with a dashboard tile that ins
 2. Verify the sha256 checksum.
 
     ``` bash
-    sha256sum -c admintools-amd64.raw.sha256  # must print: 'admintools-amd64.raw: OK'
+    sha256sum -c admintools-amd64.raw.sha256 # (1)! 
     ```
+
+    1. Must print: `admintools-amd64.raw: OK`
 
 3. Rename the `.raw` file.
 

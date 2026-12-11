@@ -1,0 +1,40 @@
+name: Build and Deploy Site
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "docs/**"
+      - "includes/**"
+      - "overrides/**"
+      - "zensical.toml"
+      - ".gitea/workflows/deploy.yaml"
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build the Site
+        run: |
+          echo "Building site..."
+          apt-get update && apt-get install -y libcairo2-dev libfreetype6-dev libffi-dev libjpeg-dev libpng-dev libz-dev pngquant
+          python -m venv .venv/
+          source .venv/bin/activate
+          pip install --upgrade --force-reinstall zensical mkdocs-awesome-nav mkdocs-glightbox
+          zensical build
+
+      - name: Deploy Site via Rsync over SSH
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          SERVER_USER: ${{ secrets.SERVER_USER }}
+          SERVER_IP: ${{ secrets.SERVER_IP }}
+        run: |
+          mkdir -p ~/.ssh
+          chmod 700 ~/.ssh
+          echo "$SSH_PRIVATE_KEY" > ~/.ssh/id_rsa
+          chmod 600 ~/.ssh/id_rsa
+          rsync -av --delete -e "ssh -o StrictHostKeyChecking=no -i ~/.ssh/id_rsa" site/ $SERVER_USER@$SERVER_IP:/media/nvme0n1p1/AppData/Network-Portfolio/site/

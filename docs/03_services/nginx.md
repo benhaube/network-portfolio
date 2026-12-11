@@ -151,45 +151,7 @@ The local [Gitea](gitea.md#overview){ data-preview } server hosting the Network 
     - This workflow triggers when you push to the `main` branch, builds the site, then uses SSH to execute the `rsync` command copying it into the site directory.
 
     ``` yaml { .mono-title title=".gitea/workflows/deploy.yaml" }
-    name: Build and Deploy Site
-
-    on:
-      push:
-        branches:
-          - main
-        paths:
-          - 'docs/**'
-          - 'includes/**'
-          - 'overrides/**'
-          - 'zensical.toml'
-          - '.gitea/workflows/deploy.yaml'
-
-    jobs:
-      deploy:
-        runs-on: ubuntu-latest
-        steps:
-          - name: Checkout repository
-            uses: actions/checkout@v4
-
-          - name: Build the Site
-            run: |
-              echo "Building site..."
-              python -m venv .venv/
-              source .venv/bin/activate
-              pip install --upgrade --force-reinstall zensical mkdocs-awesome-nav mkdocs-glightbox
-              zensical build
-
-          - name: Deploy Site via Rsync over SSH
-            env:
-              SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
-              SERVER_USER: ${{ secrets.SERVER_USER }}
-              SERVER_IP: ${{ secrets.SERVER_IP }}
-            run: |
-              mkdir -p ~/.ssh
-              chmod 700 ~/.ssh
-              echo "$SSH_PRIVATE_KEY" > ~/.ssh/id_rsa
-              chmod 600 ~/.ssh/id_rsa
-              rsync -av --delete -e "ssh -o StrictHostKeyChecking=no -i ~/.ssh/id_rsa" site/ $SERVER_USER@$SERVER_IP:/media/nvme0n1p1/AppData/Network-Portfolio/site/
+    --8<-- "network-docs_deploy.yaml"
     ```
 
 2.  Once you commit and push this `deploy.yaml` file to your Gitea repository, the pipeline will immediately kick off. You can monitor the build logs natively inside Gitea under the **"Actions"** tab of your repo.

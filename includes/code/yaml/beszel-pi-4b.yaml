@@ -39,6 +39,7 @@ services:
     restart: unless-stopped
     network_mode: host
     volumes:
+      - /etc/os-release:etc/os-release:ro
       - /var/run/docker.sock:/var/run/docker.sock:ro
       - /var/run/dbus/system_bus_socket:/var/run/dbus/system_bus_socket:ro
       - ./beszel_agent_data:/var/lib/beszel-agent

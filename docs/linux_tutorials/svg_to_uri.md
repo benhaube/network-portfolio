@@ -33,11 +33,11 @@ _For HTML and CSS_
 
 To complete this tutorial you will need the following packages:
 
-- `nodejs` _(Javascript runtime)_
+- ![nodejs release badge](https://img.shields.io/github/v/tag/nodejs/node?sort=semver&logo=nodedotjs&logoColor=5FA04E&label=nodejs&color=5FA04E){ style='vertical-align: middle;' }&ensp;_(Javascript runtime)_
 { .no-bullets }
-- `wl-copy` _(On Wayland-based systems)_
+- ![wl-copy release badge](https://img.shields.io/github/v/tag/bugaevc/wl-clipboard?sort=semver&logo=wayland&logoColor=FFBC00&label=wl-copy&color=FFBC00){ style='vertical-align: middle;' }&ensp;_(On Wayland-based systems)_
 { .no-bullets }
-- `xclip` _(On Xorg-based systems)_
+- ![xclip release badge](https://img.shields.io/github/v/tag/astrand/xclip?sort=semver&logo=xdotorg&logoColor=F28834&label=xclip&color=F28834){ style='vertical-align: middle;' }&ensp;_(On Xorg-based systems)_
 { .no-bullets }
 
 ## :symbols-terminal:&ensp;The Command

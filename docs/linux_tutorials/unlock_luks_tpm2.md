@@ -265,8 +265,11 @@ The boot unlocking happens in the early boot stage **(initramfs / initrd)**, so 
 
         1. Or `sudo update-initramfs -u -k <version>` if you have an **Ubuntu / Debian** system.
 
-    :symbols-file-terminal:&ensp;**Update PCRs Script** 
-    :    If you are using a system that uses `dracut` to rebuild the `initramfs` you can automate this process with a Bash script I have written.<br>
-         It is available to download in this **GitHub** repo:
+    :symbols-file-terminal:&ensp;**Update PCRs Script**
 
-        [Update PCRs Script&ensp;:brands-github:](https://github.com/benhaube/Update-LUKS-PCRs-script){ .md-button }
+    - ![GitHub Release](https://img.shields.io/github/v/release/benhaube/Update-LUKS-PCRs-script?label=Release){ style="vertical-align: middle;" }
+    { .no-bullets }
+    - If you are using a system that uses `dracut` to rebuild the `initramfs` you can automate this process with a Bash script I have written. It is available to download in this **GitHub** repo:
+    { .no-bullets }     
+    - [Update PCRs Script&ensp;:brands-github:](https://github.com/benhaube/Update-LUKS-PCRs-script){ .md-button }
+    { .no-bullets }

@@ -29,14 +29,18 @@ In order to send email notifications from a headless server we need to install t
 
 1.  For **Debian / Ubuntu** based systems, execute:
 
+    ![msmtp package version](https://img.shields.io/debian/v/msmtp/stable?label=msmtp&color=A81D33){ style='vertical-align: middle;' }
+
     ``` bash linenums="1"
-    sudo apt install msmtp msmtp-mta
+    sudo apt install msmtp
     ```
 
 2.  For **Fedora / RHEL** based systems, execute:
 
+    ![msmtp package version](https://img.shields.io/fedora/v/msmtp/koji?label=msmtp&color=51A2DA){ style='vertical-align: middle;' }
+
     ``` bash linenums="1"
-    sudo dnf install msmtp msmtp-mta
+    sudo dnf install msmtp
     ```
 
 ## :symbols-key-round:&ensp;Configure Your Email Credentials
@@ -185,7 +189,11 @@ Finally, it is time to create the shell script. The shell script is vital. It is
 
 ## :symbols-badge-alert:&ensp;Bonus
 
+![gotify release badge](https://img.shields.io/github/v/tag/gotify/server?sort=semver&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSIjNzJDN0VDIiB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZlcnNpb249IjEuMSIgdmlld0JveD0iMCAwIDYuMzMgNi4zMyIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cGF0aCBkPSJtNS4zOS44MzRjLS41NjkgMC0yLjMuMjg5LTIuNjQuMzQ2LTIuMy4zODktMi4zNi40ODItMi40My42MjMtLjA1OS4xMDEtLjExNS4xOTYuMTI4IDEuNDMuMTEuNTU5LjI4IDEuMzEuNDI5IDEuNzQuMDg5Ny4yNjIuMTczLjQyNS4zMzQuNDkuMDM5Ni4wMTU5LjA4MjkuMDI0OS4xMzMuMDI3Ny4wMDc0LjAwMDQwNC4wMTU1LjAwMDYyNi4wMjQyLjAwMDYyNi42MjEgMCA0LjMzLS45NDYgNC4zNy0uOTU2LjA2ODEtLjAxNzkuMTkyLS4wNzQxLjI1OS0uMjQ5LjA4NTktLjIyNy4wOTQ1LS44MTEuMDI1OC0xLjczLS4xMDEtMS4zNi0uMjAxLTEuNTEtLjIzMy0xLjU2LS4wOTc5LS4xNS0uMjcxLS4xNTktLjMyOC0uMTYyLS4wMTk3LS4wMDExLS4wNDE2LS4wMDE3LS4wNjU4LS4wMDE3bC0uMDA1NC0uMDAxMnptLS4xOTYuMzUzYy0uNDQ0LjU2NC0uODkzIDEuMTItMS4yMiAxLjUyLS4xMTQuMTM1LS4yMTEuMjQ4LS4yOS4zMzctLjA3OTcuMDg5OS0uMTQyLjE1Ni0uMTgyLjE5NGwtLjAwMTQuMDAxNS0uMDAyMS0uMDAwNjI2Yy0uMDQ3Ni0uMDE0NC0uMTItLjA0MTYtLjIxMy0uMDgwNGgtLjAwMDIxMmMtLjExLS4wNDY1LS4yNTQtLjEwOS0uNDI0LS4xODktLjUzNi0uMjQ5LTEuMzQtLjY0NS0yLjExLTEuMDUuMDIxMy0uMDA2LjA0NDYtLjAxMjMuMDY5Ny0uMDE4OC4wNzE3LS4wMTg2LjE5My0uMDQzNC4yOTItLjA2NTYuODI4LS4xOTcgMi42My0uNTAzIDMuNjgtLjYxNS4xNS0uMDE3LjI5My0uMDMyNi40LS4wNHptLjM0OC4yNjJjLjAxMTYuMDc0Ni4wMjMzLjE2MS4wMzUyLjI1OC4wMzU2LjI4OS4wNzA3LjY2MS4wOTUxIDEuMDMuMDI0NS4zNjguMDM4NS43MzMuMDMxNyAxLjAxLS4wMDIyLjA5MDUtLjAwNjguMTcyLS4wMTM4LjIzOS0uMDAzMi0uMDAyNS0uMDA2NS0uMDA1MS0uMDA5OS0uMDA3OC0uMDU1Ni0uMDQzOC0uMTM1LS4xMDYtLjIzLS4xOC0uMTkxLS4xNDctLjQ0Ni0uMzQ0LS43MDctLjUzOGgtLjAwMDIyNmMtLjE0OS0uMTA5LS4yODUtLjIwOS0uNDA4LS4yOTZsLS4wMDAyMTMtLjAwMDIxMi0uMDAzMy0uMDAyMy4wMDI3LS4wMDMxYy4zMDgtLjM2Ny43MTQtLjg3IDEuMjEtMS41MXptLTQuOS45MDdjLjA3MDYuMDM2Mi4xNTcuMDgwNS4yNTYuMTMxLjI3LjEzNy42MjguMzE4Ljk4OC40OTVoLjAwMDIxMmMuMjU2LjEyNS40ODIuMjM0LjY3NC4zMjVsLjAwNDMuMDAyMS0uMDAzMS4wMDM1LjAwMDQzNS0uMDAwMTkxYy0uMzUxLjM5LS43OTguOTMxLTEuMzUgMS42LS4wMjgyLS4wNzcxLS4wNTgyLS4xNzEtLjA4OTItLjI3Ny0uMDg1OC0uMjkzLS4xNzgtLjY3Ny0uMjYyLTEuMDYtLjA4MzgtLjM4NC0uMTU3LS43NzMtLjIwNC0xLjA3LS4wMDc5LS4wNTAzLS4wMTUyLS4wOTgtLjAyMTQtLjE0M3ptMy40MS45MzYuMDAyOS4wMDIxYy4zNjQuMjU0Ljg0LjYwOSAxLjI5Ljk3LS4zOTkuMS0xLjE0LjI4Mi0xLjg4LjQ1NC0uNTEyLjExOS0xLjAyLjIzMy0xLjQyLjMxMi0uMTY0LjAzMjYtLjMxLjA1OS0uNDI3LjA3NzEuNDkxLS41OTguOTg2LTEuMTggMS4zNS0xLjZsLjAwMTktLjAwMjEuMDAyNS4wMDFjLjI4LjEyMS40NS4xODEuNTUzLjE4OGguMDAwMjEyYy4wMDUzLjAwMDI4Ni4wMTAyLjAwMDQwMy4wMTUxLjAwMDQwMy4wMzQ2IDAgLjA1OTQtLjAwNzcuMDgxMS0uMDE1LjAxNDQtLjAwNDguMDQ3OC0uMDE3Ni4xMDktLjA2OTIuMDYxMi0uMDUxNy4xNTYtLjE0NC4zMS0uMzE2bC4wMDIxLS4wMDI1eiIvPgo8L3N2Zz4K&logoColor=72C7EC&label=Gotify%20Server&color=72C7EC){ style='vertical-align: middle;' }
+
 If you have a [Gotify](../03_services/gotify.md) instance, you can use it to send instantaneous push notifications when a new SSH session is established using the same method. However, since Gotify uses a dead-simple REST API, literally anything that can execute a standard `curl` command or send an HTTP `POST` request can trigger a push notification. That means there are no extra configurations or packages required. Just a simple Bash script using the tools built into every Linux distribution.
+
+[Gotify Server&ensp;:brands-github:](https://github.com/gotify/server){ .md-button }
 
 1.  Open your Gotify Web-UI dashboard, create a new App named "SSH", and take note of the App token. We will paste the App token into the Bash script.
 2.  Create the shell script:

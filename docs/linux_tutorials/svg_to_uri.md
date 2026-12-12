@@ -119,7 +119,7 @@ Now you can pipe any SVG directly into your new command.
     cat icon.svg | sed 's/<svg/<svg fill="%2310B981" width="48" height="48"/g' | svg2uri
     ```
 
-#### Bonus!
+#### Copy to Clipboard
 
 If you want to skip highlighting and copying the terminal output altogether, you can pipe the final output directly to your system's clipboard.
 
@@ -148,3 +148,53 @@ Once you have your generated string, you can drop it directly into your code:
   background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D...");
 }
 ```
+
+## :symbols-badge-alert:&ensp;Bonus!
+
+In addition to the function that converts an SVG's XML text into a URI, I have also written a function that will convert it into a `base64` string. Much like a URI, you can use the `base64` converted string in HTML, CSS, and URLs with the benefit of a shorter converted string.
+
+### Add to Shell Profile
+
+1.  Open your terminal profile configuration _(usually `~/.bashrc` if you are using Bash, or `~/.zshrc` if you are using Zsh)_ in your preferred editor:
+
+    ``` bash linenums="1"
+    nano ~/.bashrc
+    ```
+
+2.  Scroll to the bottom of the file and paste this block:
+
+    ``` bash linenums="1"
+    svg2b64() {
+      printf 'data:image/svg+xml;base64,%s\n' "$(base64 -w 0 "$@")"
+    }
+    ```
+
+3.  Save and close the `~/.bashrc` file:
+
+    ++ctrl+o++&ensp;to save
+
+    ++ctrl+x++&ensp;to close
+
+4.  Reload the Bash configuration:
+
+    ``` bash linenums="1"
+    source ~/.bashrc
+    ```
+
+#### Usage
+
+1.  Unlike the other function, you do not need to use the `cat` command and pipe the output into the function.
+
+    ``` bash
+    svg2b64 icon.svg
+    ```
+
+2.  You can still copy the output directly to the clipboard by piping it into `wl-copy` or `xclip`.
+
+    ``` bash
+    svg2b64 icon.svg | wl-copy # (1)!
+    svg2b64 icon.svg | xclip # (2)!
+    ```
+
+    1. For Wayland _(The default on most modern Linux distributions)_
+    2. For X11 _(A legacy display server used mostly on older Linux installs)_

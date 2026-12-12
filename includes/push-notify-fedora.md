@@ -1,5 +1,7 @@
 ### :symbols-message-square-dot:&ensp;Push Notifications
 
+![release badge](https://img.shields.io/github/v/tag/benhaube/gotify-dunst?label=Release&color=72C7EC&link=https%3A%2F%2Fgithub.com%2Fbenhaube%2Fgotify-dunst%2Freleases%2Flatest){ style='vertical-align: middle;' }
+
 To receive push notifications from the self-hosted [Gotify](../03_services/gotify.md) server there is a lightweight, Python powered Systemd service available that uses the [Dunst](https://dunst-project.org/){external-link} notification daemon to integrate with the KDE Plasma desktop environment. No native RPM package exists, so we need to clone the GitHub code repository an and build it from source.
 
 [Gotify-Dunst&ensp;:brands-github:](https://github.com/benhaube/gotify-dunst){ .md-button }

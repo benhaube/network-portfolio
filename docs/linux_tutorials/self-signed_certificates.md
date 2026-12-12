@@ -37,14 +37,14 @@ The first step is to install the OpenSSL package, providing the tools necessary 
 
 1.  Install the `openssl` package with the following commands:
 
-    **Debian / Ubuntu**
+    **Debian / Ubuntu**&emsp;![Debian package version](https://img.shields.io/debian/v/openssl/stable?label=openssl&color=A81D33){ style='vertical-align: middle;' }
 
     ``` bash linenums="1"
     sudo apt update
     sudo apt install openssl
     ```
 
-    **Fedora / RHEL**
+    **Fedora / RHEL**&emsp;![Fedora package version](https://img.shields.io/fedora/v/openssl/koji?label=openssl&color=51A2DA){ style='vertical-align: middle;' }
 
     ``` bash linenums="1"
     sudo yum install openssl

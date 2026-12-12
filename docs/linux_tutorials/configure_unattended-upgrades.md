@@ -39,6 +39,10 @@ _Using Unattended-Upgrades_
     :symbols-package-search:&ensp;**Minimal & Server Installs:**
     : A full Debian install will probably have this package installed by default, however, server and minimal installs may not, and will require installing the package with the command above.
 
+### Required Package
+
+![unattended-upgrades version badge](https://img.shields.io/debian/v/unattended-upgrades/stable?label=unattended-upgrades&color=A81D33){ style='vertical-align: middle;' }
+
 1.  Update the package index:
 
     ``` bash linenums="1"
@@ -51,7 +55,9 @@ _Using Unattended-Upgrades_
     sudo apt install unattended-upgrades
     ```
 
-### Install Optional Packages
+### Optional Packages
+
+![apt-config-auto-update version badge](https://img.shields.io/debian/v/apt-config-auto-update/stable?label=apt-config-auto-update&color=A81D33){ style='vertical-align: middle;' }&ensp;![powermgmt-base version badge](https://img.shields.io/debian/v/powermgmt-base/stable?label=powermgmt-base&color=A81D33){ style='vertical-align: middle;' }
 
 There are two optional packages you can install to extend the functionality of `unattended-upgrades`.
 

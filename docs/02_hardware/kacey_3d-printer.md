@@ -30,7 +30,7 @@ _Modified Creality K1C_
 
 The Creality K1C 3D-printer located in the office upstairs, and connected to the local network through 2.4 GHz Wi-Fi _(SSID: `Home`)_. Affectionately, named 'Kacey' as a play on the model name, K1C.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/169/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/169/uptime)&ensp;![firmware version badge](https://img.shields.io/badge/Firmware-v1.3.3.46-12A34C)
+![status badge](https://uptime.rac3r4life.online/api/badge/169/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/169/uptime)&ensp;![firmware version badge](https://img.shields.io/badge/Firmware-v1.3.3.46-12A34C?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMxMkEzNEMiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ibHVjaWRlIGx1Y2lkZS1jcHUgcHJldmlldy1pY29uIj48cGF0aCBkPSJNMTIgMjB2MiIvPjxwYXRoIGQ9Ik0xMiAydjIiLz48cGF0aCBkPSJNMTcgMjB2MiIvPjxwYXRoIGQ9Ik0xNyAydjIiLz48cGF0aCBkPSJNMiAxMmgyIi8+PHBhdGggZD0iTTIgMTdoMiIvPjxwYXRoIGQ9Ik0yIDdoMiIvPjxwYXRoIGQ9Ik0yMCAxMmgyIi8+PHBhdGggZD0iTTIwIDE3aDIiLz48cGF0aCBkPSJNMjAgN2gyIi8+PHBhdGggZD0iTTcgMjB2MiIvPjxwYXRoIGQ9Ik03IDJ2MiIvPjxyZWN0IHg9IjQiIHk9IjQiIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgcng9IjIiLz48cmVjdCB4PSI4IiB5PSI4IiB3aWR0aD0iOCIgaGVpZ2h0PSI4IiByeD0iMSIvPjwvc3ZnPgo=)
 
 !!! links
 
@@ -217,6 +217,8 @@ In some cases date and time are not correct and defined by default to `Sun Mar 1
 
 ### :symbols-cpu:&ensp;Downgrade Firmware
 
+![firmware version badge](https://img.shields.io/badge/Firmware-v1.3.3.46-12A34C){ style='vertical-align: middle;' }
+
 If you updated your **K1 / K1C / K1 Max** and can’t downgrade because the printer says “version is new” or fails via UI, follow these steps to bypass the security check.
 
 [Creality Firmware&ensp;:brands-creality:](https://www.crealitycloud.com/downloads/firmware/flagship-series/k1c){ .md-button }
@@ -252,6 +254,8 @@ If you updated your **K1 / K1C / K1 Max** and can’t downgrade because the prin
 4.  **Wait:** Once you see `ota: stopped success`, the printer will reboot into the downgraded firmware.
 
 ### :symbols-file-terminal:&ensp;Creality Helper Script
+
+![release badge](https://img.shields.io/github/v/tag/Guilouz/Creality-Helper-Script?sort=semver&label=Release){ style='vertical-align: middle;' }
 
 The Helper Script allows you to install the latest official builds and many useful features. It is completely automated and necessary changes are made automatically when installing a feature and restored after uninstallation. When the script is updated, installed files are automatically updated as well.
 

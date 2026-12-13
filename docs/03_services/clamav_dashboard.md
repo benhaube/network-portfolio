@@ -30,7 +30,7 @@ _Anti-Virus for ZimaOS_
 
 Anti-virus security dashboard for ZimaOS with automatic disk discovery, scan progress, history and confirmed quarantine actions.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/82/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/82/uptime)&ensp;![release badge](https://img.shields.io/docker/v/clamav/clamav/1.5_base?label=Release&color=%23E03C3B)
+![status badge](https://uptime.rac3r4life.online/api/badge/82/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/82/uptime){ style='vertical-align: middle;' }&ensp;![release badge](https://img.shields.io/docker/v/clamav/clamav/1.5_base?label=Release&color=%23E03C3B){ style='vertical-align: middle;' }
 
 **Port(s)**
 

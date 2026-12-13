@@ -30,7 +30,7 @@ _Obsidian LiveSync_
 
 Seamless multi-primary syncing database with an intuitive HTTP / JSON API, designed for reliability.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/88/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/88/uptime)&ensp;![release badge](https://img.shields.io/docker/v/_/couchdb/latest?label=Release&color=e42528)
+![status badge](https://uptime.rac3r4life.online/api/badge/88/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/88/uptime){ style='vertical-align: middle;' }&ensp;![release badge](https://img.shields.io/docker/v/_/couchdb/latest?label=Release&color=e42528){ style='vertical-align: middle;' }
 
 **Port(s)**
 

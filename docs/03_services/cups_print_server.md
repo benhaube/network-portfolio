@@ -28,7 +28,7 @@ _Open Print Server_
 
 A standards-based, open-source printing system for Linux and other Unix-like operating systems.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/101/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/101/uptime)&ensp;![release badge](https://img.shields.io/debian/v/cups/stable?label=Release&color=0B6FAF)
+![status badge](https://uptime.rac3r4life.online/api/badge/101/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/101/uptime){ style='vertical-align: middle;' }&ensp;![release badge](https://img.shields.io/debian/v/cups/stable?label=Release&color=0B6FAF){ style='vertical-align: middle;' }
 
 **Port(s)**
 

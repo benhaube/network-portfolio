@@ -31,7 +31,7 @@ _Secure Shell_
 
 Provides secure encrypted communications between two untrusted hosts over an insecure network.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/18/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/18/uptime)&ensp;![release badge](https://img.shields.io/debian/v/openssh/stable?label=Release&color=F56464)
+![status badge](https://uptime.rac3r4life.online/api/badge/18/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/18/uptime){ style='vertical-align: middle;' }&ensp;![release badge](https://img.shields.io/debian/v/openssh/stable?label=Release&color=F56464){ style='vertical-align: middle;' }
 
 **Port(s)**
 

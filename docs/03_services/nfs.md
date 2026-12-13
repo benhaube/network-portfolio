@@ -32,7 +32,7 @@ _Network File System_
 
 Allows remote hosts to mount file systems over a network and interact with those file systems as though they are mounted locally. This enables system administrators to consolidate resources onto centralized servers on the network.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/128/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/128/uptime)&ensp;![release badge](https://img.shields.io/badge/Release-v4.1-0091EC)
+![status badge](https://uptime.rac3r4life.online/api/badge/128/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/128/uptime){ style='vertical-align: middle;' }&ensp;![release badge](https://img.shields.io/badge/Release-v4.1-0091EC){ style='vertical-align: middle;' }
 
 **Port(s)**
 

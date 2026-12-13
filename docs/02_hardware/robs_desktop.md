@@ -30,7 +30,7 @@ _High-Performance Desktop PC_
 
 Rob's main workstation PC located at his desk in the office upstairs. Connected to the local network through the [TP-Link Switch](tp-link_switch.md#physical-overview){ data-preview }.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/206/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/206/uptime)&ensp;![windows version badge](https://img.shields.io/badge/Windows-11_Pro-0078d4?logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMDA3OGQ0IiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJtMiAyaDkuNDczNnY5LjQ3MzZoLTkuNDczNnYtOS40NzM2bTkuNDczNiAyMGgtOS40NzM2di05LjQ3MzZoOS40NzM2djkuNDczNm0xMC41MjYtMjB2OS40NzM2aC05LjQ3MzZ2LTkuNDczNmg5LjQ3MzZtMCAyMGgtOS40NzM2di05LjQ3MzZoOS40NzM2eiIvPjwvc3ZnPgo=)
+![status badge](https://uptime.rac3r4life.online/api/badge/206/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/206/uptime){ style='vertical-align: middle;' }&ensp;![windows version badge](https://img.shields.io/badge/Windows-11_Pro-0078d4?logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMDA3OGQ0IiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJtMiAyaDkuNDczNnY5LjQ3MzZoLTkuNDczNnYtOS40NzM2bTkuNDczNiAyMGgtOS40NzM2di05LjQ3MzZoOS40NzM2djkuNDczNm0xMC41MjYtMjB2OS40NzM2aC05LjQ3MzZ2LTkuNDczNmg5LjQ3MzZtMCAyMGgtOS40NzM2di05LjQ3MzZoOS40NzM2eiIvPjwvc3ZnPgo=){ style='vertical-align: middle;' }
 
 **Hostname**
 

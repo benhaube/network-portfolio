@@ -29,7 +29,7 @@ _Push Notifications_
 
 A simple server for sending and receiving messages in real-time per WebSocket. _(Includes a sleek Web-UI)_
 
-![status badge](https://uptime.rac3r4life.online/api/badge/85/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/85/uptime)&ensp;![cert expire badge](https://uptime.rac3r4life.online/api/badge/142/cert-exp)&ensp;![release badge](https://img.shields.io/github/v/release/gotify/server?label=Release&color=%2372C7EC)
+![status badge](https://uptime.rac3r4life.online/api/badge/85/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/85/uptime){ style='vertical-align: middle;' }&ensp;![cert expire badge](https://uptime.rac3r4life.online/api/badge/142/cert-exp){ style='vertical-align: middle;' }&ensp;![release badge](https://img.shields.io/github/v/release/gotify/server?label=Release&color=%2372C7EC){ style='vertical-align: middle;' }
 
 **Port(s)**
 

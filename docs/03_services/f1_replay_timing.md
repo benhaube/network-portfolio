@@ -27,7 +27,7 @@ _All of the Data_
 
 Visualization of real-time track data and telemetry synced to F1 live and replays.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/80/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/80/uptime)&ensp;![release badge](https://img.shields.io/github/v/release/adn8naiagent/F1ReplayTiming?label=Release&color=%23e10600)
+![status badge](https://uptime.rac3r4life.online/api/badge/80/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/80/uptime){ style='vertical-align: middle;' }&ensp;![release badge](https://img.shields.io/github/v/release/adn8naiagent/F1ReplayTiming?label=Release&color=%23e10600){ style='vertical-align: middle;' }
 
 **Port(s)**
 

@@ -30,7 +30,7 @@ _ASUS TUF Gaming A16_
 
 Rob's laptop PC, an ASUS TUF Gaming laptop, used for work and gaming. A mobile device primarily connected to the Trusted Wi-Fi network _(SSID: `Home`)_. However, sometimes it has a 2.5 Gb/s Ethernet connection through the rack-mounted [Ugreen Switch](ugreen_switch.md#physical-overview){ data-preview }.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/209/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/209/uptime)&ensp;![windows version badge](https://img.shields.io/badge/Windows-11_Pro-0078d4?logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMDA3OGQ0IiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJtMiAyaDkuNDczNnY5LjQ3MzZoLTkuNDczNnYtOS40NzM2bTkuNDczNiAyMGgtOS40NzM2di05LjQ3MzZoOS40NzM2djkuNDczNm0xMC41MjYtMjB2OS40NzM2aC05LjQ3MzZ2LTkuNDczNmg5LjQ3MzZtMCAyMGgtOS40NzM2di05LjQ3MzZoOS40NzM2eiIvPjwvc3ZnPgo=)
+![status badge](https://uptime.rac3r4life.online/api/badge/209/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/209/uptime){ style='vertical-align: middle;' }&ensp;![windows version badge](https://img.shields.io/badge/Windows-11_Pro-0078d4?logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjMDA3OGQ0IiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJtMiAyaDkuNDczNnY5LjQ3MzZoLTkuNDczNnYtOS40NzM2bTkuNDczNiAyMGgtOS40NzM2di05LjQ3MzZoOS40NzM2djkuNDczNm0xMC41MjYtMjB2OS40NzM2aC05LjQ3MzZ2LTkuNDczNmg5LjQ3MzZtMCAyMGgtOS40NzM2di05LjQ3MzZoOS40NzM2eiIvPjwvc3ZnPgo=){ style='vertical-align: middle;' }
 
 **Hostname**
 

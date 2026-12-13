@@ -28,7 +28,7 @@ _Private Cloud_
 
 Self-hosted cloud storage and collaboration platform.
 
-![release badge](https://img.shields.io/github/v/release/nextcloud/server?label=Release&color=%230091EB)
+![release badge](https://img.shields.io/github/v/release/nextcloud/server?label=Release&color=%230091EB){ style='vertical-align: middle;' }
 
 **Port(s)**
 

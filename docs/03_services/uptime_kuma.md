@@ -30,7 +30,7 @@ _A Fancy Monitoring Tool_
 
 A fancy self-hosted service monitoring tool.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/177/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/177/uptime)&ensp;![cert expire badge](https://uptime.rac3r4life.online/api/badge/139/cert-exp)&ensp;![release badge](https://img.shields.io/github/v/release/louislam/uptime-kuma?label=Release&color=%235BDB8A)
+![status badge](https://uptime.rac3r4life.online/api/badge/177/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/177/uptime){ style='vertical-align: middle;' }&ensp;![cert expire badge](https://uptime.rac3r4life.online/api/badge/139/cert-exp){ style='vertical-align: middle;' }&ensp;![release badge](https://img.shields.io/github/v/release/louislam/uptime-kuma?label=Release&color=%235BDB8A){ style='vertical-align: middle;' }
 
 **Port(s)**
 

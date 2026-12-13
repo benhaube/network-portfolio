@@ -32,7 +32,7 @@ _Search You Run Yourself_
 
 A self-hosted search engine aggregator with a comprehensive plugin / extension system.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/81/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/81/uptime)&ensp;![release badge](https://img.shields.io/github/v/release/degoog-org/degoog?label=Release&color=%234580E4)
+![status badge](https://uptime.rac3r4life.online/api/badge/81/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/81/uptime){ style='vertical-align: middle;' }&ensp;![release badge](https://img.shields.io/github/v/release/degoog-org/degoog?label=Release&color=%234580E4){ style='vertical-align: middle;' }
 
 **Port(s)**
 

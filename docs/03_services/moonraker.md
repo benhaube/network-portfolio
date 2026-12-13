@@ -29,7 +29,7 @@ _The Klipper Web API_
 
 Moonraker is a Python 3 based web server that exposes APIs with which client applications may use to interact with the 3D printing firmware, [Klipper](https://www.klipper3d.org/){ external-link }.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/174/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/174/uptime)&ensp;![release badge](https://img.shields.io/github/v/tag/Arksine/moonraker?label=Release)
+![status badge](https://uptime.rac3r4life.online/api/badge/174/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/174/uptime){ style='vertical-align: middle;' }&ensp;![release badge](https://img.shields.io/github/v/tag/Arksine/moonraker?label=Release){ style='vertical-align: middle;' }
 
 **Port(s)**
 

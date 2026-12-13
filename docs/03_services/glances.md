@@ -30,7 +30,7 @@ _An Eye on Your System_
 
 Glances an Eye on your system. A `top` / `htop` alternative for GNU / Linux, BSD, Mac OS and Windows operating systems.  
 
-![status badge](https://uptime.rac3r4life.online/api/badge/46/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/46/uptime)&ensp;![release badge](https://img.shields.io/github/v/release/nicolargo/glances?label=Release&color=%2357cb6a)
+![status badge](https://uptime.rac3r4life.online/api/badge/46/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/46/uptime){ style='vertical-align: middle;' }&ensp;![release badge](https://img.shields.io/github/v/release/nicolargo/glances?label=Release&color=%2357cb6a){ style='vertical-align: middle;' }
 
 **Port(s)**
 

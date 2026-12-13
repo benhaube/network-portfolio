@@ -170,7 +170,7 @@ zensical build
 
 Install Zensical Studio in VSCode and open your **Zensical** or **MkDocs** project. Zensical Studio automatically detects `zensical.toml` or `mkdocs.yml` and activates Python Markdown support for your documentation files.
 
-1.  Open the command palette (<kbd>Ctrl</kbd> + <kbd>⇧ Shift</kbd> + <kbd>P</kbd>) and paste (<kbd>Ctrl</kbd> + <kbd>V</kbd>) the following command:
+1.  Open the command palette (<kbd>⌃ Ctrl</kbd> + <kbd>⇧ Shift</kbd> + <kbd>P</kbd>) and paste (<kbd>⌃ Ctrl</kbd> + <kbd>V</kbd>) the following command:
 
     ```
     ext install zensical.zensical-studio

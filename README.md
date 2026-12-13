@@ -81,6 +81,41 @@ pip install zensical
 pip install mkdocs-awesome-nav mkdocs-glightbox
 ```
 
+### Install Plugin Dependencies
+
+The built-in optimize plugin optimizes PNG and JPG/JPEG images to save storage and bandwidth. It requires extra packages from your distribution's package manager to function, namely, **Cairo** and **pngquant**. Use the following commands to install the dependencies on your Debian / Ubuntu or Fedora / RHEL PC. See the [Image Processing](https://squidfunk.github.io/mkdocs-material/plugins/requirements/image-processing/) documentation for instructions if you are using **Windows** or **MacOS**.
+
+> [!note]
+> GitHub / Gitea Actions _(Ubuntu)_ does not require installing the Cairo packages, but does require installing pngquant.
+
+#### Cairo Graphics
+
+Debian / Ubuntu:
+
+``` bash
+sudo apt install libcairo2-dev libfreetype6-dev libffi-dev libjpeg-dev libpng-dev libz-dev
+```
+
+Fedora / RHEL:
+
+``` bash
+sudo dnf install cairo-devel freetype-devel libffi-devel libjpeg-devel libpng-devel zlib-devel
+```
+
+#### pngquant
+
+Debian / Ubuntu:
+
+``` bash
+sudo apt install pngquant
+```
+
+Fedora / RHEL:
+
+``` bash
+sudo dnf install pngquant
+```
+
 ### How to Upgrade
 
 Run the following commands to upgrade Zensical and the required plugins to the latest version.

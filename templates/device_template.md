@@ -27,25 +27,28 @@ _Subtitle_
 
 Device description goes here.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/#/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/#/uptime)S
+![status badge](https://uptime.rac3r4life.online/api/badge/#/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/#/uptime){ style='vertical-align: middle;' }
 
 **Hostname**
 
-:    `hostname`
+- `hostname`
+{ .no-bullets }
 
 **OS / Firmware**
 
-:    :os-icon:&nbsp;Operating System
+- :os-icon:&nbsp;Operating System
+{ .no-bullets }
 
 **Credentials**
 
-:    [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
-
+-   [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
+{ .no-bullets }
     - Folder&ensp;:symbols-move-right:&ensp;"Credential Entry"
 
 ### :symbols-brick-wall-shield:&ensp;Device Security
 
-:    Hardware / Software security features _(e.g., TPM2)_
+- Hardware / Software security features _(e.g., TPM2)_
+{ .no-bullets }
 
 ### :symbols-map-pin:&ensp;Location
 

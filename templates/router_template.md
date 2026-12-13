@@ -28,24 +28,27 @@ _Subtitle_
 
 Router description goes here.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/#/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/#/uptime)&ensp;![cert expire badge](https://uptime.rac3r4life.online/api/badge/#/cert-exp)
+![status badge](https://uptime.rac3r4life.online/api/badge/#/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/#/uptime){ style='vertical-align: middle;' }&ensp;![cert expire badge](https://uptime.rac3r4life.online/api/badge/#/cert-exp){ style='vertical-align: middle;' }
 
 **Hostname**
 
-:    `hostname`
+- `hostname`
+{ .no-bullets }
 
 **FQDN**
 
-:    `*.internal`
+- `*.internal`
+{ .no-bullets }
 
 **OS / Firmware**
 
-:    :symbols-router:&nbsp;Router_OS
+- :symbols-router:&nbsp;Router_OS
+{ .no-bullets }
 
 **Credentials**
 
-:    [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
-
+-   [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
+{ .no-bullets }
     - Folder&ensp;:symbols-move-right:&ensp;"Credential Entry"
 
 ### :symbols-map-pin:&ensp;Location

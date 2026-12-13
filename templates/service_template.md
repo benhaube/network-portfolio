@@ -29,20 +29,22 @@ _Subtitle_
 
 Insert description of service here
 
-![status badge](https://uptime.rac3r4life.online/api/badge/#/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/#/uptime)&ensp;![cert expire badge](https://uptime.rac3r4life.online/api/badge/#/cert-exp)&ensp;![release badge](https://img.shields.io/github/v/release/{user}/{repo}?label=Release&color=%23{color})
+![status badge](https://uptime.rac3r4life.online/api/badge/#/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/#/uptime){ style='vertical-align: middle;' }&ensp;![cert expire badge](https://uptime.rac3r4life.online/api/badge/#/cert-exp){ style='vertical-align: middle;' }&ensp;![release badge](https://img.shields.io/github/v/release/{user}/{repo}?label=Release&color=%23{color}){ style='vertical-align: middle;' }
 
 **Port(s)**
 
-:    `1234`
+- `1234`
+{ .no-bullets }
 
-**URL / Access** 
+**URL / Access**
 
-:    <https://example.com>
+- <https://example.com>
+{ .no-bullets }
 
-**Credentials** 
+**Credentials**
 
-:    [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
-
+-   [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
+{ .no-bullets }
     - Folder&ensp;:symbols-move-right:&ensp;"Credential Entry"
 
 ## :symbols-package-search:&ensp;Deployment Details

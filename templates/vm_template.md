@@ -27,28 +27,32 @@ _Subtitle_
 
 Description of virtual machine goes here.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/#/status)&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/#/uptime)
+![status badge](https://uptime.rac3r4life.online/api/badge/#/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/#/uptime){ style='vertical-align: middle;' }
 
 **Hostname**
 
-:    `hostname`
+- `hostname`
+{ .no-bullets }
 
 **Hypervisor**
 
-:    (e.g., KVM / QEMU)
+- (e.g., KVM / QEMU)
+{ .no-bullets }
 
 **Operating System**
 
-:    [:os-icon:&nbsp;Operating System](https://example.com)
+- [:os-icon:&nbsp;Operating System](https://example.com)
+{ .no-bullets }
 
 **Host Node**
 
-:    [:device-icon: Device_Template](device_template.md)
+- [:device-icon: Device_Template](device_template.md)
+{ .no-bullets }
 
 **Credentials**
 
-:    [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
-
+-   [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
+{ .no-bullets }
     - Folder&ensp;:symbols-move-right:&ensp;"Credential Entry"
 
 ### :symbols-square-activity:&ensp;Resource Allocation

@@ -30,7 +30,8 @@ Description of switch goes here.
 
 **Power Source**
 
-:    :symbols-plug:&ensp;(e.g., Wall wart 12V / 1A)
+- :symbols-plug:&ensp;(e.g., Wall wart 12V / 1A)
+{ .no-bullets }
 
 **Specs**
 

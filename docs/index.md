@@ -285,12 +285,6 @@ hide:
 
         [My Bash Aliases&ensp;:symbols-square-terminal:](linux_tutorials/my_bash_aliases.md){ .md-button }
 
-    :symbols-file-terminal:&ensp;**Update PCRs Script**
-
-    :    In this GitHub repository I have written a Bash script, `update-pcrs`, that automates the process of clearing and registering new PCRs and regenerating the initramfs after a firmware or kernel upgrade. The script is full-featured with flags for using custom PCRs _(defaults to 0+4+7+11)_, usage help, checking the version, and defining the device path.
-
-        [Update PCRs&ensp;:brands-github:](https://github.com/benhaube/Update-LUKS-PCRs-script){ .md-button }
-
 [:symbols-rotate-cw-clock:&ensp;Automatic Updates for Debian Servers](linux_tutorials/configure_unattended-upgrades.md)
 : How to install and configure the `unattended-upgrades` package on your Debian server to enable automatic updates. This tutorial will help you configure Systemd timers, custom origin settings, email notifications, automatic reboot scheduling, and dedicated logging to monitor all upgrade activity.
 
@@ -308,6 +302,9 @@ hide:
 
 [:symbols-file-badge:&ensp;Self-Signed Certificates](linux_tutorials/self-signed_certificates.md)
 : How to generate self-signed SSL certificates for use in testing, development, and internal web servers.
+
+[:brands-freecad:&ensp;Setup FreeCAD Thumbnails](linux_tutorials/freecad_thumbnails.md)
+: A step-by-step tutorial showing how to set up file thumbnails for FreeCAD project files. This method works for both GNOME's Nautilus and KDE Plasma's Dolphin file managers.
 
 [:symbols-message-square-dot:&ensp;Setup SSH Login Notification](linux_tutorials/setup_ssh_login_notification.md) 
 : How to set up an email and push notification delivered to your inbox every time a new SSH session is established; utilizing a Bash script, `msmtp` and `pam_exec.so`, and a Gotify server.

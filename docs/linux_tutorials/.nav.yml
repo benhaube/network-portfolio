@@ -11,5 +11,4 @@ nav:
   - self-signed_certificates.md
   - freecad_thumbnails.md
   - setup_ssh_login_notification.md
-  - "*"
   - tags.md

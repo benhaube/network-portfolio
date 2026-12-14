@@ -7,5 +7,9 @@ nav:
   - unlock_luks_tpm2.md
   - define_bash_aliases.md
   - my_bash_aliases.md
+  - immich_slideshow_for_nest_hub.md
+  - self-signed_certificates.md
+  - freecad_thumbnails.md
+  - setup_ssh_login_notification.md
   - "*"
   - tags.md

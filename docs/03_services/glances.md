@@ -135,6 +135,14 @@ In addition to the Docker images, Glances is available on PyPI using a native Py
     /bin
     ```
 
+    ??? tip
+
+        You can add a shortcut for the formatted `$PATH` output to your `~/.bashrc` by creating the alias, `showpath`. The formatted output is much easier to read than simply using the command, `#!bash echo $PATH`
+
+        ``` bash
+        alias showpath='echo $PATH | tr ":" "\n"'
+        ```
+
 5.  Enable shell tab completion for the Bash shell:
 
     ``` bash

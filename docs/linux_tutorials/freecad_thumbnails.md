@@ -8,6 +8,7 @@ tags:
   - Development
   - Linux
   - PC
+  - Shell
   - Software
   - Tools
 hide:
@@ -89,3 +90,39 @@ We can still get thumbnail generation for `.FCStd` files by downloading the scri
     ``` bash
     rm -rf ~/.cache/thumbnails/*
     ```
+
+!!! tip
+
+    **FreeCAD Thumbnailer Setup Script**
+    { #freecad-thumbnailer-setup-script }
+
+    ![release badge](https://img.shields.io/github/v/tag/benhaube/freecad-thumbnailer-setup-script?label=Release&color=FF585E){ style='vertical-align: middle;' }
+
+    I have written a Bash script that automates the process in this tutorial. You can download the script in my [GitHub](https://github.com/benhaube/freecad-thumbnailer-setup-script){ external-link } repository. The script will download the `freecad-thumbnailer` file from the FreeCAD repository, download the application icon for files without a thumbnail, create the `freecad.thumbnailer` configuration file, then move them into their appropriate directories. Fully automating the setup process, and cleaning up the temporary directory it creates.
+
+    [Setup Script&ensp;:brands-github:](https://github.com/benhaube/freecad-thumbnailer-setup-script/releases/latest){ .md-button }
+
+    **Download & Run Script**
+    { #download-run-script }
+
+    1. Download the latest version of the script from "Releases" in the web browser or with one of the commands below:
+
+        ``` bash
+        # Using the 'curl' command:
+        curl -fsSLO https://github.com/benhaube/freecad-thumbnailer-setup-script/releases/latest/download/freecad-thumbnailer-setup.sh
+
+        # Using the 'wget' command:
+        wget https://github.com/benhaube/freecad-thumbnailer-setup-script/releases/latest/download/freecad-thumbnailer-setup.sh
+        ```
+
+    2. Make the script executable:
+
+        ``` bash
+        chmod +x freecad-thumbnailer-setup.sh
+        ```
+
+    3. Run the script as the superuser:
+
+        ``` bash
+        sudo ./freecad-thumbnailer-setup.sh
+        ```

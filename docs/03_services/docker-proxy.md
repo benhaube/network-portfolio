@@ -29,7 +29,7 @@ _Proxy Over Docker Socket_
 
 This is a security-enhanced proxy for the Docker Socket. Giving access to your Docker socket could mean giving root access to your host, or even to your whole swarm, but some services require hooking into that socket to react to events, etc. Using this proxy lets you block anything you consider those services should not do.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/183/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/183/uptime){ style='vertical-align: middle;' }&ensp;![release badge](https://img.shields.io/github/v/release/Tecnativa/docker-socket-proxy?label=Release&color=2396ED){ style='vertical-align: middle;' }
+![status badge](https://uptime.rac3r4life.online/api/badge/183/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/183/uptime){ style='vertical-align: middle;' }&ensp;![release badge](https://img.shields.io/docker/v/tecnativa/docker-socket-proxy?label=Release&color=2396ED){ style='vertical-align: middle;' }
 
 **Port(s)**
 

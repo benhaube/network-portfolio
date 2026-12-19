@@ -1,0 +1,24 @@
+x-arcane:
+  icon: apprise
+  urls:
+    - https://appriseit.com
+    - https://github.com/caronc/apprise
+    - http://storage-server.internal:8100
+
+services:
+  apprise:
+    container_name: apprise
+    image: caronc/apprise:latest
+    ports:
+      - "8100:8000"
+    volumes:
+      - ./config:/config
+      - ./attach:/attach
+    env_file:
+      - .env
+    environment:
+      APPRISE_STATEFUL_MODE: simple
+      APPRISE_AUTH_REQUIRED: "yes"
+      APPRISE_USER: admin
+      APPRISE_WORKER_COUNT: 1
+      APPRISE_DEFAULT_FORMAT: "text"

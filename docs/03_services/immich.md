@@ -127,7 +127,7 @@ High performance self-hosted photo and video management solution. An alternative
 
 This feature allows you to use a GPU to accelerate transcoding and machine learning tasks, such as Smart Search and Facial Recognition, to reduce CPU load. Note that hardware transcoding produces significantly larger videos than software transcoding with similar settings, typically with lower quality. Using slow presets and preferring more efficient codecs can narrow this gap. As this is a new feature, it is still experimental and may not work on all systems.
 
-[Transcoding&ensp;:services-circle-fading-play:](https://docs.immich.app/features/hardware-transcoding/){ .md-button }&emsp;[Machine Learning&ensp;:services-cpu-ai:](https://docs.immich.app/features/ml-hardware-acceleration){ .md-button }
+[Transcoding&ensp;:symbols-circle-fading-play:](https://docs.immich.app/features/hardware-transcoding/){ .md-button }&emsp;[Machine Learning&ensp;:services-cpu-ai:](https://docs.immich.app/features/ml-hardware-acceleration){ .md-button }
 
 #### Transcoding
 

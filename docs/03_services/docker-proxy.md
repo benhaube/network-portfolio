@@ -1,5 +1,5 @@
 ---
-icon: services/docker-proxy
+icon: brands/docker
 title: Docker Proxy
 subtitle: Proxy Over Docker Socket
 description: Proxy over your Docker socket to restrict which requests it accepts.

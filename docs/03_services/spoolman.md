@@ -70,7 +70,7 @@ Spoolman is a self-hosted web service designed to help you efficiently manage yo
 --8<-- "spoolman.yml"
 ```
 
-### :symbols-file-type-corner:&ensp;Environment Variables File
+### :symbols-file-type-corner:&ensp;Environment Variables
 
 ``` properties { .mono-title title="../AppData/dockge/stacks/spoolman/.env" }
 --8<-- "spoolman.env"

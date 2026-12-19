@@ -124,7 +124,7 @@ Healthchecks is a cron job monitoring service. It listens for HTTP requests and 
 --8<-- "healthchecks-compose.yml"
 ```
 
-### :symbols-file-type-corner:&ensp;Environment Variables File
+### :symbols-file-type-corner:&ensp;Environment Variables
 
 ``` properties { .mono-title title="/opt/stacks/healthchecks/.env" }
 --8<-- "healthchecks.env"

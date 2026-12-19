@@ -135,7 +135,7 @@ If this is a fresh Authentik installation, generate a PostgreSQL password and an
 --8<-- "code/yaml/authentik.yaml"
 ```
 
-### :symbols-file-type-corner:&ensp;Environment Variables File
+### :symbols-file-type-corner:&ensp;Environment Variables
 
 ``` properties { .mono-title title="../AppData/dockge/stacks/authentik/.env" hl_lines="3 4 14 15" }
 --8<-- "code/config/authentik.env"

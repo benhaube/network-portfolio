@@ -74,7 +74,7 @@ Visualization of real-time track data and telemetry synced to F1 live and replay
 --8<-- "f1-replay-timing.yaml"
 ```
 
-### :symbols-file-type-corner:&ensp;Environment Variables File
+### :symbols-file-type-corner:&ensp;Environment Variables
 
 ``` properties { .mono-title title="../AppData/dockge/stacks/f1-replay-timing/.env" linenums="1" }
 --8<-- "f1-replay-timing.env"

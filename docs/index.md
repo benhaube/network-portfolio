@@ -116,6 +116,9 @@ hide:
 
         [Services Tags&ensp;:symbols-tags:](03_services/tags.md){ .md-button }
 
+[:services-apprise:&ensp;Apprise](03_services/apprise.md)
+: Apprise provides one consistent notification interface for your apps, automation, and infrastructure. Generate an Apprise URL, send it through the API or core library, and deliver notifications to a large number of supported services.
+
 [:services-arcane:&ensp;Arcane](03_services/arcane.md)
 : Modern Docker management, designed for everyone. A comprehensive set of tools to handle every aspect of your container infrastructure.
 

@@ -125,9 +125,11 @@ High performance self-hosted photo and video management solution. An alternative
 
 ### :symbols-gpu:&ensp;Hardware Acceleration
 
-This feature allows you to use a GPU to accelerate transcoding and reduce CPU load. Note that hardware transcoding produces significantly larger videos than software transcoding with similar settings, typically with lower quality. Using slow presets and preferring more efficient codecs can narrow this gap. As this is a new feature, it is still experimental and may not work on all systems.
+This feature allows you to use a GPU to accelerate transcoding and machine learning tasks, such as Smart Search and Facial Recognition, to reduce CPU load. Note that hardware transcoding produces significantly larger videos than software transcoding with similar settings, typically with lower quality. Using slow presets and preferring more efficient codecs can narrow this gap. As this is a new feature, it is still experimental and may not work on all systems.
 
-[Hardware Transcoding&ensp;:services-immich:](https://docs.immich.app/features/hardware-transcoding/){ .md-button }
+[Transcoding&ensp;:services-immich:](https://docs.immich.app/features/hardware-transcoding/){ .md-button }&emsp;[Machine Learning&ensp;:services-immich:](https://docs.immich.app/features/ml-hardware-acceleration){ .md-button }
+
+#### Transcoding
 
 ``` yaml { .mono-title title="../AppData/dockge/stacks/immich/hwaccel.transcoding.yml" }
 --8<-- "immich.hwaccel.transcoding.yml"
@@ -144,6 +146,8 @@ This feature allows you to use a GPU to accelerate transcoding and reduce CPU lo
 4.  Only required to enable OpenCL-accelerated HDR :symbols-move-right: SDR tonemapping.
 5.  Only required to enable OpenCL-accelerated HDR :symbols-move-right: SDR tonemapping.
 6.  Use this for `VAAPI` if you're running Immich in WSL2.
+
+#### Machine Learning
 
 ``` yaml { .mono-title title="../AppData/dockge/stacks/immich/hwaccel.ml.yml" }
 --8<-- "immich.hwaccel.ml.yml"

@@ -113,7 +113,7 @@ High performance self-hosted photo and video management solution. An alternative
 5.  Uncomment the `DB_STORAGE_TYPE: 'HDD'` variable if your database isn't stored on SSDs.
 6.  Do not edit the next line. If you want to change the database storage location on your system, edit the value of `DB_DATA_LOCATION` in the `.env` file.
 
-#### Environment Variables
+### :symbols-file-type-corner:&ensp;Environment Variables
 
 ``` properties { .mono-title title="../AppData/dockge/stacks/immich/.env" }
 --8<-- "immich.env"
@@ -123,7 +123,11 @@ High performance self-hosted photo and video management solution. An alternative
 2. Connection secret for postgres. You should change it to a random password. Please use only the characters, `A-Za-z0-9`, without special characters or spaces.
 3. The values below this line do not need to be changed.
 
-#### Hardware Acceleration Configuration
+### :symbols-gpu:&ensp;Hardware Acceleration
+
+This feature allows you to use a GPU to accelerate transcoding and reduce CPU load. Note that hardware transcoding produces significantly larger videos than software transcoding with similar settings, typically with lower quality. Using slow presets and preferring more efficient codecs can narrow this gap. As this is a new feature, it is still experimental and may not work on all systems.
+
+[Hardware Transcoding&ensp;:services-immich:](https://docs.immich.app/features/hardware-transcoding/){ .md-button }
 
 ``` yaml { .mono-title title="../AppData/dockge/stacks/immich/hwaccel.transcoding.yml" }
 --8<-- "immich.hwaccel.transcoding.yml"

@@ -152,7 +152,7 @@ hide:
 [:services-degoog:&ensp;Degoog](03_services/degoog.md)
 : A self-hosted search engine aggregator with a comprehensive plugin / extension system.
 
-[:services-docker-proxy:&ensp;Docker Proxy](03_services/docker-proxy.md)
+[:brands-docker:&ensp;Docker Proxy](03_services/docker-proxy.md)
 : This is a security-enhanced proxy for the Docker Socket. Giving access to your Docker socket could mean giving root access to your host, or even to your whole swarm, but some services require hooking into that socket to react to events, etc. Using this proxy lets you block anything you consider those services should not do.
 
 [:services-dockge:&ensp;Dockge](03_services/dockge.md) 

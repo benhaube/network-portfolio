@@ -4,22 +4,19 @@
     </a>
 </p>
 
-<h1 align="center" color="#4CAE4F">
-  Network Documentation & Portfolio
-</h1>
-
-</p>
-
 <p align="center">
     <a href="https://github.com/benhaube/network-portfolio/blob/main/LICENSE">
         <img alt="repository license badge" src="https://img.shields.io/github/license/benhaube/network-portfolio?label=License&logo=data%3Aimage%2Fsvg%2Bxml%3Bcharset%3Dutf-8%2C%253Csvg%2520xmlns%253D%2522http%253A%252F%252Fwww.w3.org%252F2000%252Fsvg%2522%2520width%253D%252224%2522%2520height%253D%252224%2522%2520viewBox%253D%25220%25200%252024%252024%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522%25234cae4f%2522%2520stroke-width%253D%25222%2522%2520stroke-linecap%253D%2522round%2522%2520stroke-linejoin%253D%2522round%2522%2520class%253D%2522lucide%2520lucide-scale%2520preview-icon%2522%253E%253Cpath%2520d%253D%2522M12%25203v18%2522%252F%253E%253Cpath%2520d%253D%2522m19%25208%25203%25208a5%25205%25200%25200%25201-6%25200zV7%2522%252F%253E%253Cpath%2520d%253D%2522M3%25207h1a17%252017%25200%25200%25200%25208-2%252017%252017%25200%25200%25200%25208%25202h1%2522%252F%253E%253Cpath%2520d%253D%2522m5%25208%25203%25208a5%25205%25200%25200%25201-6%25200zV7%2522%252F%253E%253Cpath%2520d%253D%2522M7%252021h10%2522%252F%253E%253C%252Fsvg%253E&logoColor=%234cae4f&color=%234cae4f" style="vertical-align: middle">
     </a>
+    &nbsp;
     <a href="https://github.com/benhaube/network-portfolio/commits/main/">
         <img alt="monthly commits badge" src="https://img.shields.io/github/commit-activity/m/benhaube/network-portfolio?label=Commit%20Activity&logo=data%3Aimage%2Fsvg%2Bxml%3Bcharset%3Dutf-8%2C%253Csvg%2520class%253D%2522lucide%2520lucide-git-commit%2522%2520xmlns%253D%2522http%253A%252F%252Fwww.w3.org%252F2000%252Fsvg%2522%2520viewBox%253D%25220%25200%252024%252024%2522%2520fill%253D%2522none%2522%2520stroke%253D%2522%25230091eb%2522%2520stroke-width%253D%25222%2522%2520stroke-linecap%253D%2522round%2522%2520stroke-linejoin%253D%2522round%2522%253E%253Ccircle%2520cx%253D%252212%2522%2520cy%253D%252212%2522%2520r%253D%25223%2522%2520%252F%253E%253Cline%2520x1%253D%25223%2522%2520x2%253D%25229%2522%2520y1%253D%252212%2522%2520y2%253D%252212%2522%2520%252F%253E%253Cline%2520x1%253D%252215%2522%2520x2%253D%252221%2522%2520y1%253D%252212%2522%2520y2%253D%252212%2522%2520%252F%253E%253C%252Fsvg%253E&color=0091eb" style="vertical-align: middle">
     </a>
+    &nbsp;
     <a href="https://github.com/zensical/zensical/releases/latest">
         <img alt="zensical release badge" src="https://img.shields.io/github/v/release/zensical/zensical?logo=zensical&logoColor=FF9100&label=Zensical&color=FF9100" style="vertical-align: middle">
     </a>
+    &nbsp;
     <a href="https://github.com/lucide-icons/lucide/releases/latest">
         <img alt="lucide icons release badge" src="https://img.shields.io/github/v/release/lucide-icons/lucide?logo=lucide&logoColor=f56565&label=Lucide%20Icons&color=f56565" style="vertical-align: middle">
     </a>
@@ -34,6 +31,10 @@
   ·
   <a href="#-special-thanks">Special Thanks</a>
 </p>
+
+<h1 align="center" style="color: #4CAE4F">
+  Network Documentation & Portfolio
+</h1>
 
 This is my personal, self-hosted professional portfolio and network documentation website built with [Zensical](https://github.com/zensical/zensical). The website is hosted on my own server and exposed to the internet with a Cloudflare Tunnel. This repository is a mirror of the main repository on my self-hosted [Gitea](https://about.gitea.com/products/gitea/) server which has a CI/CD workflow that automatically builds and deploys the site when changes to the source files are pushed.
 

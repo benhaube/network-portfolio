@@ -20,7 +20,7 @@ hide:
 
 _Wireless Router_
 
-[Asuswrt-Merlin Wiki&ensp;:symbols-book-open-text:](https://github.com/RMerl/asuswrt-merlin.ng/wiki){ .md-button .md-button--primary }&emsp;[Router Settings&ensp;:symbols-sliders-horizontal:](https://asusrouter.internal:8443/Main_Login.asp){ .md-button .md-button--primary }&emsp;[User Manual&ensp;:symbols-notebook-text:](../assets/manuals/RT-BE92U_Manual.pdf){ .md-button .md-button--primary }
+[Asuswrt-Merlin Wiki&ensp;:symbols-book-open-text:](https://github.com/Asuswrt-Merlin/asuswrt-merlin.ng/wiki){ .md-button .md-button--primary }&emsp;[Router Settings&ensp;:symbols-sliders-horizontal:](https://asusrouter.internal:8443/Main_Login.asp){ .md-button .md-button--primary }&emsp;[User Manual&ensp;:symbols-notebook-text:](../assets/manuals/RT-BE92U_Manual.pdf){ .md-button .md-button--primary }
 
 ---
 
@@ -148,7 +148,7 @@ The main wireless router and firewall for the local network. Located next to the
 
 ### :symbols-rotate-cw-clock:&ensp;Update Process
 
-**Asuswrt-Merlin** firmware updates happen automatically with the [MerlinAU](https://github.com/ExtremeFiretop/MerlinAutoUpdate-Router){ external-link } tool. Email notifications are enabled for [AMTM](https://github.com/RMerl/asuswrt-merlin.ng/wiki/AMTM){ external-link } and script updates, and notification emails are sent to, [admin@haube-pereira.com](mailto:admin@haube-pereira.com){ mailto-link }. To update Entware packages use the command, `opkg update`, or update with **AMTM** script.
+**Asuswrt-Merlin** firmware updates happen automatically with the [MerlinAU](https://github.com/ExtremeFiretop/MerlinAutoUpdate-Router){ external-link } tool. Email notifications are enabled for [AMTM](https://github.com/Asuswrt-Merlin/asuswrt-merlin.ng/wiki/AMTM){ external-link } and script updates, and notification emails are sent to, [admin@haube-pereira.com](mailto:admin@haube-pereira.com){ mailto-link }. To update Entware packages use the command, `opkg update`, or update with **AMTM** script.
 
 ### :symbols-cloud-upload:&ensp;Backup Policy
 

@@ -1,33 +1,27 @@
-# ----------------
-# Project Settings
-# ----------------
+# ------------------------ #
+# Project General Settings #
+# ------------------------ #
 
 [project]
 dev_addr = "localhost:8000"
 docs_dir = "docs"
 site_name = "Network Documentation & Portfolio"
-site_description = "My personal, self-hosted network documentation, professional portfolio, and blog website. Designed to showcase my knowledge and capabilities in IT and network security, and to make managing my homelab easier."
+site_description = """
+    My personal, self-hosted network documentation, professional portfolio, 
+    and blog website. Designed to showcase my knowledge and capabilities in 
+    IT and network security, and to make managing my homelab easier.
+"""
 site_author = "Benjamin Haube"
 site_url = "https://portfolio.rac3r4life.online/"
-
-# Disable directory URLs
 use_directory_urls = false
-
-# Set the copyright message & create cookies settings link
 copyright = """
     Copyright &copy; 2026 Benjamin Haube –
     <a href="#__consent">Change cookie settings</a>
 """
-
-# Git Repo URL & Docs directory
 repo_url = "https://github.com/benhaube/network-portfolio"
 repo_name = "benhaube/network-portfolio"
 edit_uri = "edit/main/docs/"
-
-# Watch directories outside of '/docs'
 watch = ["includes"]
-
-# Define extra CSS / Javascript files
 extra_css = ["assets/stylesheets/extra.css"]
 extra_javascript = [
   "assets/javascripts/open-in-new-tab.js",
@@ -41,14 +35,12 @@ extra_javascript = [
 ]
 
 [project.extra]
-# Disable "Made with Zensical" message in site footer
 generator = false
 
-# --------------
-# Theme Settings
-# --------------
+# ---------------------- #
+# Project Theme Settings #
+# ---------------------- #
 
-# Create social media links for the site footer
 [[project.extra.social]]
 icon = "brands/gitlab"
 link = "https://gitlab.com/benhaube"
@@ -79,7 +71,6 @@ icon = "brands/bluesky"
 link = "https://bsky.app/profile/rac3r4life.me"
 name = "@rac3r4life.me — Bluesky"
 
-# Modify cookie consent form options & message
 [project.extra.consent]
 title = "Cookie Consent"
 description = """
@@ -94,13 +85,11 @@ actions = [
   "manage",
 ]
 
-# Set page status tooltip text
 [project.extra.status]
 new = "Recently added"
 deprecated = "Deprecated"
 inactive = "Inactive"
 
-# Page tag definitions
 [project.extra.tags]
 "Container Host" = "container-host"
 "File Share" = "file-share"
@@ -160,15 +149,10 @@ VPN = "vpn"
 Windows = "windows"
 
 [project.theme]
-# Change this to "classic" to use the traditional Material for MkDocs look.
-# variant = "classic"
-
 custom_dir = "overrides"
 favicon = "assets/favicon.svg"
 logo = "assets/favicon.svg"
 language = "en"
-
-# Enable Zensical theme features
 features = [
   "announce.dismiss",
   "content.action.edit",
@@ -198,7 +182,6 @@ features = [
   "toc.integrate",
 ]
 
-# Set the theme icons
 [project.theme.icon]
 edit = "lucide/file-pen"
 view = "lucide/file-code-corner"
@@ -209,7 +192,6 @@ search = "lucide/search"
 share = "lucide/share-2"
 annotation = "lucide/circle-chevron-right"
 
-# Page tag icons
 [project.theme.icon.tag]
 3D-printer = "symbols/printer-3d-nozzle"
 active = "lucide/circle-check"
@@ -223,7 +205,7 @@ deprecated = "lucide/trash-2"
 desk = "symbols/desk-lamp"
 desktop = "lucide/pc-case"
 development = "lucide/git-fork"
-diagram = "symbols/diagram-flow-horizontal"
+diagram = "lucide/diagram-flow-horizontal"
 dns = "lucide/globe-code"
 domain = "lucide/globe-code"
 download = "lucide/download"
@@ -269,15 +251,14 @@ vpn = "lucide/waypoints"
 web-host = "lucide/globe"
 windows = "brands/microsoft"
 
-# ------------------------------------
-# Configure Python Markdown extensions
-# ------------------------------------
+# ------------------------------------ #
+# Configure Python Markdown extensions #
+# ------------------------------------ #
 
 [project.theme.font]
 text = "Noto Sans"
 code = "Noto Sans Mono"
 
-# Palette toggle for automatic mode
 [[project.theme.palette]]
 media = "(prefers-color-scheme)"
 toggle.icon = "lucide/sun-moon"
@@ -285,7 +266,6 @@ toggle.name = "Switch to light mode"
 primary = "green"
 accent = "light blue"
 
-# Palette toggle for light mode
 [[project.theme.palette]]
 media = "(prefers-color-scheme: light)"
 scheme = "default"
@@ -294,7 +274,6 @@ toggle.name = "Switch to dark mode"
 primary = "green"
 accent = "light blue"
 
-# Palette toggle for dark mode
 [[project.theme.palette]]
 media = "(prefers-color-scheme: dark)"
 scheme = "slate"
@@ -379,9 +358,9 @@ clickable_checkbox = true
 auto = false
 auto_themed = true
 
-# ----------------------------------
-# Configure supported MkDocs Plugins
-# ----------------------------------
+# ---------------------------------- #
+# Configure supported MkDocs Plugins #
+# ---------------------------------- #
 
 [project.plugins.awesome-nav]
 enabled = true

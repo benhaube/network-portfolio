@@ -32,7 +32,7 @@
   <a href="#-special-thanks">Special Thanks</a>
 </p>
 
-<h1 align="center" style="color: #4CAE4F">
+<h1 align="center">
   Network Documentation & Portfolio
 </h1>
 

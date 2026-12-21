@@ -15,7 +15,7 @@
 <p align="center">
   <a href="#clone-the-repo">Clone the Repository</a>
   ·
-  <a href="#build-with-python">Build Using Python</a>
+  <a href="#build-with-python">Build With Python</a>
   ·
   <a href="#zensical-studio-for-vscode">Zensical Studio</a>
   ·

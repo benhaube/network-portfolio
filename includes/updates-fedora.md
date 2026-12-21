@@ -2,7 +2,7 @@
 
 #### Automatic Updates
 
-Automatic offline updates for OS packages and firmware are enabled through the KDE Plasma desktop environment, and will be applied weekly. When OS updates need to reboot the system, a notification will appear in the system tray. Flatpak applications will also update automatically through KDE Discover, and they do not require a system reboot. To perform manual updates for the OS packages, firmware, and Flatpak applications you can use the CLI.
+Automatic weekly updates for OS packages, firmware, and Flatpak applications are enabled through the KDE Plasma desktop environment _(Discover)_. When RPM package and firmware updates need to reboot the system, a notification will appear in the system tray. Flatpak applications will also update automatically through KDE Discover, and they do not require a system reboot. To perform manual updates for the RPM packages, firmware, and Flatpak applications you can use the CLI.
 
 #### Manual Updates
 

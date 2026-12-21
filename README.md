@@ -40,9 +40,18 @@ This is my personal, self-hosted professional portfolio and network documentatio
 
 You can build your own network documentation website with the configuration, directory structure, custom icon libraries, and page templates provided in this code repository. Just fork the repo and replace the `*.md` files with your own created using the provided templates. The `zensical.toml` configuration file and customized CSS can be used for any Zensical project regardless of the page content. **Note:**&ensp;You will need to change the `.nav.yml` files to reflect the names of your own markdown files.
 
-![Screenshot of Index page](readme-assets/index.png)
-
-![Screenshot of ASUS RT-BE92U documentation page](readme-assets/asus_rt-be92u.png)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="readme-assets/index-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="readme-assets/index-light.png">
+    <img alt="Screenshot of Index page" src="readme-assets/index-light.png" width="49%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="readme-assets/asus-router-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="readme-assets/asus-router-light.png">
+    <img alt="Screenshot of Asus Router page" src="readme-assets/asus-router-light.png" width="49%">
+  </picture>
+</p>
 
 ## Clone the Repo
 

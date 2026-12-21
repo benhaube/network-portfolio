@@ -1,7 +1,7 @@
-<svg class="lucide lucide-image-play-icon lucide-image-play" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" version="1.1" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg">
-  <rect width="26" height="26" rx="4.5" ry="4.5" fill="#005282" stroke-linecap="square" stroke-width="3"/>
-  <path d="m15.5 15.5a1 1 0 011.52-.859l5 3a1 1 0 010 1.72l-5 3a1 1 0 01-1.52-.86z" stroke="#4cae4f"/>
-  <path d="m6.51 21.5 5-5" stroke="#4cae4f"/>
-  <circle cx="9.51" cy="9.51" r="2" stroke="#4cae4f"/>
-  <path d="m21.5 12.7v-7.17a2 2 0 00-2-2h-14a2 2 0 00-2 2v14a2 2 0 002 2h6" stroke="#0091eb"/>
+<svg class="lucide lucide-image-play-icon lucide-image-play" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" version="1.1" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
+  <rect width="28" height="28" rx="4.85" ry="4.85" fill="#005282"/>
+  <path d="m16.5 16.5a1 1 0 011.52-.859l5 3a1 1 0 010 1.72l-5 3a1 1 0 01-1.52-.86z" stroke="#4cae4f"/>
+  <path d="m7.52 22.5 5-5" stroke="#4cae4f"/>
+  <circle cx="10.5" cy="10.5" r="2" stroke="#4cae4f"/>
+  <path d="m22.5 13.7v-7.17a2 2 0 00-2-2h-14a2 2 0 00-2 2v14a2 2 0 002 2h6" stroke="#0091eb"/>
 </svg>

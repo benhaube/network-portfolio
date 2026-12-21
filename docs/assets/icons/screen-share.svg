@@ -1,8 +1,8 @@
-<svg class="lucide lucide-screen-share-icon lucide-screen-share" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" version="1.1" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg">
-  <rect width="26" height="26" rx="4.5" ry="4.5" fill="#306182"/>
-  <path d="m14 4h-9a2 2 0 00-2 2v10a2 2 0 002 2h16a2 2 0 002-2v-3" stroke="#51a2da"/>
-  <path d="m9 22h8" stroke="#51a2da"/>
-  <path d="m13 18v4" stroke="#51a2da"/>
-  <path d="m18 9 5-5" stroke="#fff"/>
-  <path d="m18 4h5v5" stroke="#fff"/>
+<svg class="lucide lucide-screen-share-icon lucide-screen-share" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" version="1.1" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
+  <rect width="28" height="28" rx="4.85" ry="4.85" fill="#306182"/>
+  <path d="m15 5h-9a2 2 0 00-2 2v10a2 2 0 002 2h16a2 2 0 002-2v-3" stroke="#51a2da"/>
+  <path d="m10 23h8" stroke="#51a2da"/>
+  <path d="m14 19v4" stroke="#51a2da"/>
+  <path d="m19 10 5-5" stroke="#fff"/>
+  <path d="m19 5h5v5" stroke="#fff"/>
 </svg>

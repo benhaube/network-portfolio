@@ -1,9 +1,9 @@
-<svg class="lucide lucide-router" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" version="1.1" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg">
-  <rect width="26" height="26" rx="4.5" ry="4.5" fill="#004866"/>
-  <path d="m16 11v4" stroke="#d8e1e5"/>
-  <rect x="3" y="15" width="20" height="8" rx="2" fill="#005a80" stroke="#0090c9"/>
-  <path d="m7.01 19h-.01" stroke="#d8e1e5"/>
-  <path d="m11 19h-.01" stroke="#d8e1e5"/>
-  <path d="m18.8 8.17a4 4 0 00-5.66 0" stroke="#d8e1e5"/>
-  <path d="m21.7 5.34a8 8 0 00-11.3 0" stroke="#d8e1e5"/>
+<svg class="lucide lucide-router" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" version="1.1" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
+  <rect width="28" height="28" rx="4.85" ry="4.85" fill="#004866"/>
+  <path d="m17 12v4" stroke="#d8e1e5"/>
+  <rect x="4" y="16" width="20" height="8" rx="2" fill="#005a80" stroke="#0090c9"/>
+  <path d="m8.01 20h-.01" stroke="#d8e1e5"/>
+  <path d="m12 20h-.01" stroke="#d8e1e5"/>
+  <path d="m19.8 9.16a4 4 0 00-5.66 0" stroke="#d8e1e5"/>
+  <path d="m22.7 6.34a8 8 0 00-11.3 0" stroke="#d8e1e5"/>
 </svg>

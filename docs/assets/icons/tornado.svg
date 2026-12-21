@@ -1,8 +1,8 @@
-<svg class="lucide lucide-tornado-icon lucide-tornado" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" version="1.1" viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg">
-  <rect width="26" height="26" rx="4.5" ry="4.5" fill="#005282" stroke-linecap="square" stroke-width="3"/>
-  <path d="m22 5h-18" stroke="#0091eb"/>
-  <path d="m19 9h-12" stroke="#4cae4f"/>
-  <path d="m20 13h-10" stroke="#0091eb"/>
-  <path d="m17 17h-6" stroke="#4cae4f"/>
-  <path d="m12 21h-2" stroke="#0091eb"/>
+<svg class="lucide lucide-tornado-icon lucide-tornado" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" version="1.1" viewBox="0 0 28 28" xmlns="http://www.w3.org/2000/svg">
+  <rect width="28" height="28" rx="4.85" ry="4.85" fill="#005282"/>
+  <path d="m23 6h-18" stroke="#0091eb"/>
+  <path d="m20 10h-12" stroke="#4cae4f"/>
+  <path d="m21 14h-10" stroke="#0091eb"/>
+  <path d="m18 18h-6" stroke="#4cae4f"/>
+  <path d="m13 22h-2" stroke="#0091eb"/>
 </svg>

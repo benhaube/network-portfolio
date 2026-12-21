@@ -89,7 +89,7 @@ Any time one of these abbreviations is used on a page, a hover tooltip is genera
 *[HSI]: Host Security ID
 *[HSL]: Hue, Saturation, Lightness
 *[HTML]: Hyper Text Markup Language
-*[HTML5]: Hyper Text Markup Language 5
+*[HTML5]: Hyper Text Markup Language version 5
 *[HTTP]: Hypertext Transfer Protocol
 *[HTTPS]: Hypertext Transfer Protocol Secure
 *[HVAC]: Heating, Ventilating, and Air Conditioning

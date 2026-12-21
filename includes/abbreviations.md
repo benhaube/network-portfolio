@@ -1,9 +1,19 @@
+<!-- 
+# ----------------------- #
+# Site Abbreviations List #
+# ----------------------- #
+
+This file contains the universal list of abbreviations for the site.
+Any time one of these abbreviations is used on a page, a hover tooltip is generated.
+-->
+
 *[2FA]: Two Factor Authentication
 *[ABS]: Acrylonitrile Butadiene Styrene
 *[ACPI]: Advanced Configuration and Power Interface
 *[ADB]: Android Debugging Bridge
 *[API]: Application Programming Interface
 *[APIs]: Application Programming Interfaces
+*[APT]: Advanced Package Tool
 *[ARP]: Address Resolution Protocol
 *[ASA]: Acrylonitrile Styrene Acrylate
 *[ASCII]: American Standard Code for Information Interchange
@@ -33,6 +43,7 @@
 *[DDR3]: Double Data Rate 3
 *[DDR4]: Double Data Rate 4
 *[DDR5]: Double Data Rate 5
+*[DEB]: Debian Package Format
 *[DHCP]: Dynamic Host Connection Protocol
 *[DMA]: Direct Memory Access
 *[DNF]: Dandified YUM
@@ -178,6 +189,7 @@
 *[RHEL]: Red Hat Enterprise Linux
 *[ROM]: Read-Only Memory
 *[RPC]: Remote Procedure Call
+*[RPM]: RPM Package Manager
 *[RTO]: Recovery Time Objective
 *[SAML]: Security Assertion Markup Language
 *[SAN]: Storage Area Network

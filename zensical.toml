@@ -49,7 +49,7 @@ name = "benhaube — Gitlab"
 
 [[project.extra.social]]
 icon = "brands/github"
-link = "https://github.com/benhaube/network-portfolio"
+link = "https://github.com/benhaube"
 name = "benhaube — GitHub"
 
 [[project.extra.social]]

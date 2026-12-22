@@ -18,7 +18,7 @@ hide:
   - toc
 ---
 
-![Lucide 'laptop-minimal' icon](../assets/icons/laptop-minimal.svg){ width=200 }
+![Lucide 'laptop-minimal' icon](../assets/icons/fedora-laptop.svg){ width=200 }
 
 # Ben's Laptop
 

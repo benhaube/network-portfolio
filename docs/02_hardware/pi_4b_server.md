@@ -20,7 +20,7 @@ hide:
   - toc
 ---
 
-![Lucide 'server' icon](../assets/icons/server.svg){ width=200 }
+![Lucide 'server' icon](../assets/icons/pi-server.svg){ width=200 }
 
 # Pi 4B Server
 

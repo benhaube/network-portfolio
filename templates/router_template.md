@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/router
 title: Title
 subtitle: Subtitle
@@ -22,13 +25,21 @@ _Subtitle_
 
 ---
 
+<!--  
+Use a transparent PNG device hero image to
+display beside the Device Overview. 
+The `.no-shadow` CSS selector removes the 
+'box-shadow' that is applied to all other 
+`.jpg`/`.jpeg` and `.png` images.
+-->
+
 ![Router image](../assets/images/router.png){ width=400 align=right .no-shadow }
 
 ## :symbols-info:&ensp;Device Overview
 
 Router description goes here.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/#/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/#/uptime){ style='vertical-align: middle;' }&ensp;![cert expire badge](https://uptime.rac3r4life.online/api/badge/#/cert-exp){ style='vertical-align: middle;' }
+![status badge](https://uptime.rac3r4life.online/api/badge/1/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/1/uptime){ style='vertical-align: middle;' }&ensp;![cert expire badge](https://uptime.rac3r4life.online/api/badge/1/cert-exp){ style='vertical-align: middle;' }
 
 **Hostname**
 
@@ -62,13 +73,13 @@ Router description goes here.
 
 | Interface { data-sort-method="number" } | Status { data-sort-method="none" }                                                                            | IP Address { data-sort-method="dotsep" } | MAC Address         | Connected To { data-sort-method="none" } |
 | :-------------------------------------- | :------------------------------------------------------------------------------------------------------------ | :--------------------------------------- | :------------------ | :--------------------------------------- |
-| `wan0`                                  | ![wan0 status](https://uptime.rac3r4life.online/api/badge/#/status?label=){ style='vertical-align: middle;' } | `x.x.x.x`                                | `XX:XX:XX:XX:XX:XX` | -                                        |
+| `wan0`                                  | ![wan0 status](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | `x.x.x.x`                                | `XX:XX:XX:XX:XX:XX` | -                                        |
 
 #### :symbols-network:&ensp;Virtual Local Networks
 
 | VLAN { data-sort-method="number" } | Status { data-sort-method="none" }                                                                              | DNS Server(s) { data-sort-method="dotsep" } | Gateway { data-sort-method="dotsep" } | Subnet { data-sort-method="dotsep" } | Subnet Mask { data-sort-method="dotsep" } | Broadcast { data-sort-method="dotsep" } | DHCP Range { data-sort-method="none" } |
 | :--------------------------------- | :-------------------------------------------------------------------------------------------------------------- | :------------------------------------------ | :------------------------------------ | :----------------------------------- | :---------------------------------------- | :-------------------------------------- | :------------------------------------- |
-| VLAN50                             | ![VLAN50 status](https://uptime.rac3r4life.online/api/badge/#/status?label=){ style='vertical-align: middle;' } | `x.x.x.x` `x.x.x.x`                         | `x.x.x.1`                             | `x.x.x.x/xx`                         | `255.x.x.x`                               | `x.x.x.255`                             | `.x` to `.xxx`                         |
+| VLAN50                             | ![VLAN50 status](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | `x.x.x.x` `x.x.x.x`                         | `x.x.x.1`                             | `x.x.x.x/xx`                         | `255.x.x.x`                               | `x.x.x.255`                             | `.x` to `.xxx`                         |
 
 #### :symbols-wifi-lock:&ensp;Wi-Fi Networks
 
@@ -107,13 +118,13 @@ Router description goes here.
 
 | Service                                                  | Port(s) { data-sort-method="number" } | Status { data-sort-method="none" }                                                                             | Role / Notes { data-sort-method="none" } |
 | :------------------------------------------------------- | :-----------------------------------: | :------------------------------------------------------------------------------------------------------------- | :--------------------------------------- |
-| [:service-icon:&nbsp;Service](../03_Services/Service.md) |                `XXXX`                 | ![status badge](https://uptime.rac3r4life.online/api/badge/#/status?label=){ style='vertical-align: middle;' } | -                                        |
+| [:service-icon:&nbsp;Service](../03_Services/Service.md) |                `XXXX`                 | ![status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | -                                        |
 
 #### :symbols-container:&ensp;Container
 
 | Service                                                  | Port(s) { data-sort-method="number" } | Status { data-sort-method="none" }                                                                             | Role / Notes { data-sort-method="none" } |
 | :------------------------------------------------------- | :-----------------------------------: | :------------------------------------------------------------------------------------------------------------- | :--------------------------------------- |
-| [:service-icon:&nbsp;Service](../03_Services/Service.md) |                `XXXX`                 | ![status badge](https://uptime.rac3r4life.online/api/badge/#/status?label=){ style='vertical-align: middle;' } | -                                        |
+| [:service-icon:&nbsp;Service](../03_Services/Service.md) |                `XXXX`                 | ![status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | -                                        |
 
 ---
 

@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/ethernet-port
 title: Title
 subtitle: Subtitle
@@ -21,6 +24,14 @@ _Subtitle_
 [Manual&ensp;:symbols-notebook-text:](../path/to/file){ .md-button .md-button--primary }
 
 ---
+
+<!--  
+Use a transparent PNG device hero image to
+display beside the Device Overview. 
+The `.no-shadow` CSS selector removes the 
+'box-shadow' that is applied to all other 
+`.jpg`/`.jpeg` and `.png` images.
+-->
 
 ![Switch image](../assets/images/switch.png){ width=400 align=right .no-shadow }
 

@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/monitor-smartphone
 title: Title
 subtitle: Subtitle
@@ -21,13 +24,21 @@ _Subtitle_
 
 ---
 
+<!--  
+Use a transparent PNG device hero image to
+display beside the Device Overview. 
+The `.no-shadow` CSS selector removes the 
+'box-shadow' that is applied to all other 
+`.jpg`/`.jpeg` and `.png` images.
+-->
+
 ![Device image](../assets/images/device.png){ width=400 align=right .no-shadow }
 
 ## :symbols-info:&ensp;Device Overview
 
 Device description goes here.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/#/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/#/uptime){ style='vertical-align: middle;' }
+![status badge](https://uptime.rac3r4life.online/api/badge/1/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/1/uptime){ style='vertical-align: middle;' }
 
 **Hostname**
 
@@ -65,7 +76,7 @@ Device description goes here.
 
 | Interface | Status { data-sort-method="none" }                                                                              | IP Address { data-sort-method="dotsep" } | MAC Address         | Connected To                  |
 | :-------- | :-------------------------------------------------------------------------------------------------------------- | :--------------------------------------- | :------------------ | :---------------------------- |
-| enp7s0    | ![enp7s0 status](https://uptime.rac3r4life.online/api/badge/#/status?label=){ style='vertical-align: middle;' } | `x.x.x.x`                                | `XX:XX:XX:XX:XX:XX` | :symbols-ethernet-port:&nbsp; |
+| enp7s0    | ![enp7s0 status](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | `x.x.x.x`                                | `XX:XX:XX:XX:XX:XX` | :symbols-ethernet-port:&nbsp; |
 
 | Interface | VLAN   | FQDN               | DNS Servers { data-sort-method="none" } | Gateway { data-sort-method="dotsep" } |
 | :-------- | :----- | :----------------- | :-------------------------------------- | :------------------------------------ |
@@ -91,19 +102,19 @@ Device description goes here.
 
 | OS                                       | Virtual NIC             | Virtual Disk Image | Status { data-sort-method="none" }                                                                             | Role / Notes { data-sort-method="none" } |
 | :--------------------------------------- | :---------------------- | :----------------- | :------------------------------------------------------------------------------------------------------------- | :--------------------------------------- |
-| :os-icon:&nbsp;[OS](https://example.com) | Virtual Network _(NAT)_ | `disk-image.qcow2` | ![status badge](https://uptime.rac3r4life.online/api/badge/#/status?label=){ style='vertical-align: middle;' } | -                                        |
+| :os-icon:&nbsp;[OS](https://example.com) | Virtual Network _(NAT)_ | `disk-image.qcow2` | ![status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | -                                        |
 
 #### :symbols-tux:&ensp;Native Linux
 
 | Service                                                   | Port(s) { data-sort-method="number" } | Status { data-sort-method="none" }                                                                             | Role / Notes { data-sort-method="none" } |
 | :-------------------------------------------------------- | :-----------------------------------: | :------------------------------------------------------------------------------------------------------------- | :--------------------------------------- |
-| :services-icon:&nbsp;[Service](../03_Services/Service.md) |                `XXXX`                 | ![status badge](https://uptime.rac3r4life.online/api/badge/#/status?label=){ style='vertical-align: middle;' } | -                                        |
+| :services-icon:&nbsp;[Service](../03_Services/Service.md) |                `XXXX`                 | ![status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | -                                        |
 
 #### :symbols-container:&ensp;Docker
 
 | Service                                                   | Port(s) { data-sort-method="number" } | Status { data-sort-method="none" }                                                                             | Role / Notes { data-sort-method="none" } |
 | :-------------------------------------------------------- | :-----------------------------------: | :------------------------------------------------------------------------------------------------------------- | :--------------------------------------- |
-| :services-icon:&nbsp;[Service](../03_Services/Service.md) |                `XXXX`                 | ![status badge](https://uptime.rac3r4life.online/api/badge/#/status?label=){ style='vertical-align: middle;' } | -                                        |
+| :services-icon:&nbsp;[Service](../03_Services/Service.md) |                `XXXX`                 | ![status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | -                                        |
 
 ---
 

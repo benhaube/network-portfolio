@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/cloud
 title: Title
 subtitle: Subtitle
@@ -23,13 +26,19 @@ _Subtitle_
 
 ---
 
+<!-- 
+All service screenshots are 1610x1120,
+then resized to 60% of their original
+size (966x672) to optimize storage and bandwidth. 
+--->
+
 ![Service screenshot](../assets/screenshots/screenshot.png){ width=400 align=right .on-glb }
 
 ## :symbols-info:&ensp;Overview
 
 Insert description of service here
 
-![status badge](https://uptime.rac3r4life.online/api/badge/#/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/#/uptime){ style='vertical-align: middle;' }&ensp;![cert expire badge](https://uptime.rac3r4life.online/api/badge/#/cert-exp){ style='vertical-align: middle;' }&ensp;![release badge](https://img.shields.io/github/v/release/{user}/{repo}?label=Release&color=%23{color}){ style='vertical-align: middle;' }
+![status badge](https://uptime.rac3r4life.online/api/badge/1/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/1/uptime){ style='vertical-align: middle;' }&ensp;![cert expire badge](https://uptime.rac3r4life.online/api/badge/1/cert-exp){ style='vertical-align: middle;' }&ensp;![release badge](https://img.shields.io/github/v/tag/{user}/{repo}?label=Release&color=%23{color}){ style='vertical-align: middle;' }
 
 **Port(s)**
 
@@ -51,8 +60,8 @@ Insert description of service here
 
 | Host Device                                      | Method                                    | Container Name   | Image            | Status { data-sort-method="none" }                                                                             | Port(s) |
 | :----------------------------------------------- | :---------------------------------------- | :--------------- | :--------------- | :------------------------------------------------------------------------------------------------------------- | :------ |
-| [:devices-icon:&nbsp;Device](device_template.md) | :symbols-container:&nbsp;Docker Container | `container-name` | `image_name:tag` | ![status badge](https://uptime.rac3r4life.online/api/badge/#/status?label=){ style='vertical-align: middle;' } | `1234`  |
-| [:devices-icon:&nbsp;Device](device_template.md) | :symbols-tux:&nbsp;Native Linux           | `N/A`            | `N/A`            | ![status badge](https://uptime.rac3r4life.online/api/badge/#/status?label=){ style='vertical-align: middle;' } | `1234`  |
+| [:devices-icon:&nbsp;Device](device_template.md) | :symbols-container:&nbsp;Docker Container | `container-name` | `image_name:tag` | ![status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | `1234`  |
+| [:devices-icon:&nbsp;Device](device_template.md) | :symbols-tux:&nbsp;Native Linux           | `N/A`            | `N/A`            | ![status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | `1234`  |
 
 ---
 

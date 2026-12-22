@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/stacks
 title: Title
 subtitle: Subtitle
@@ -27,7 +30,7 @@ _Subtitle_
 
 Description of virtual machine goes here.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/#/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/#/uptime){ style='vertical-align: middle;' }
+![status badge](https://uptime.rac3r4life.online/api/badge/1/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/1/uptime){ style='vertical-align: middle;' }
 
 **Hostname**
 
@@ -63,9 +66,9 @@ Description of virtual machine goes here.
 
 ### :symbols-network:&ensp;Network Configuration
 
-| Interface | Status { data-sort-method="none" }                                                                                | IP Address { data-sort-method="dotsep" } | MAC Address         | Notes { data-sort-method="none" } |
-| :-------- | :---------------------------------------------------------------------------------------------------------------- | :--------------------------------------- | :------------------ | :-------------------------------- |
-| enp1s0    | ![enp1s0 status](https://uptime.rac3r4life.online/api/badge/119/status?label=){ style='vertical-align: middle;' } | `x.x.x.x`                                | `XX:XX:XX:XX:XX:XX` | -                                 |
+| Interface | Status { data-sort-method="none" }                                                                              | IP Address { data-sort-method="dotsep" } | MAC Address         | Notes { data-sort-method="none" } |
+| :-------- | :-------------------------------------------------------------------------------------------------------------- | :--------------------------------------- | :------------------ | :-------------------------------- |
+| enp1s0    | ![enp1s0 status](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | `x.x.x.x`                                | `XX:XX:XX:XX:XX:XX` | -                                 |
 
 | Interface | VLAN   | FQDN                | DNS Servers { data-sort-method="dotsep" } | Gateway { data-sort-method="dotsep" } |
 | :-------- | :----- | :------------------ | :---------------------------------------- | :------------------------------------ |
@@ -77,13 +80,13 @@ Description of virtual machine goes here.
 
 | Service                                                  | Port(s) { data-sort-method="number" } | Status { data-sort-method="none" }                                                                             | Role / Notes { data-sort-method="none" } |
 | :------------------------------------------------------- | :-----------------------------------: | :------------------------------------------------------------------------------------------------------------- | :--------------------------------------- |
-| [:service-icon:&nbsp;Service](../03_Services/Service.md) |                `XXXX`                 | ![status badge](https://uptime.rac3r4life.online/api/badge/#/status?label=){ style='vertical-align: middle;' } | -                                        |
+| [:service-icon:&nbsp;Service](../03_Services/Service.md) |                `XXXX`                 | ![status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | -                                        |
 
 #### :symbols-container:&ensp;Container
 
 | Service                                                  | Port(s) { data-sort-method="number" } | Status { data-sort-method="none" }                                                                             | Role / Notes { data-sort-method="none" } |
 | :------------------------------------------------------- | :-----------------------------------: | :------------------------------------------------------------------------------------------------------------- | :--------------------------------------- |
-| [:service-icon:&nbsp;Service](../03_Services/Service.md) |                `XXXX`                 | ![status badge](https://uptime.rac3r4life.online/api/badge/#/status?label=){ style='vertical-align: middle;' } | -                                        |
+| [:service-icon:&nbsp;Service](../03_Services/Service.md) |                `XXXX`                 | ![status badge](https://uptime.rac3r4life.online/api/badge/1/status?label=){ style='vertical-align: middle;' } | -                                        |
 
 ---
 

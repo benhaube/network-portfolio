@@ -47,6 +47,9 @@ Provides secure encrypted communications between two untrusted hosts over an ins
 { .no-bullets }
     - `192.168.50.1:22`
     - `asusrouter.internal:22`
+-   :symbols-router:&ensp;AiMesh Node
+    - `192.168.50.243:22`
+    - `aimesh-node.internal:22`
 -   :symbols-pc-case:&ensp;Ben's Desktop PC
 { .no-bullets }
     - `192.168.50.10:22`
@@ -79,18 +82,20 @@ Provides secure encrypted communications between two untrusted hosts over an ins
 
 -    [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
 { .no-bullets }
-    - SSH keys&ensp;:symbols-move-right:&ensp;"Asus Router"
-    - SSH keys&ensp;:symbols-move-right:&ensp;"Ben's Workstation"
-    - SSH keys&ensp;:symbols-move-right:&ensp;"Debian Server"
-    - SSH keys&ensp;:symbols-move-right:&ensp;"Pi 4B Server"
-    - SSH keys&ensp;:symbols-move-right:&ensp;"Pi Zero Server"
-    - SSH keys&ensp;:symbols-move-right:&ensp;"ZimaOS NAS"
+    - SSH Keys&ensp;:symbols-move-right:&ensp;"Asus Router"
+    - SSH Keys&ensp;:symbols-move-right:&ensp;"AiMesh Node"
+    - SSH Keys&ensp;:symbols-move-right:&ensp;"Ben's Workstation"
+    - SSH Keys&ensp;:symbols-move-right:&ensp;"Debian Server"
+    - SSH Keys&ensp;:symbols-move-right:&ensp;"Pi 4B Server"
+    - SSH Keys&ensp;:symbols-move-right:&ensp;"Pi Zero Server"
+    - SSH Keys&ensp;:symbols-move-right:&ensp;"ZimaOS NAS"
 
 ## :symbols-package-search:&ensp;Deployment Details
 
 | Host Device                                                                             | Method                          | Container Name | Image | Status { data-sort-method="none" }                                                                               | Port(s) |
 | :-------------------------------------------------------------------------------------- | :------------------------------ | :------------- | :---- | :--------------------------------------------------------------------------------------------------------------- | :------ |
 | [:symbols-router:&nbsp;ASUS RT-BE92U](../02_hardware/asus_rt-be92u.md)                  | :symbols-tux:&nbsp;Native Linux | `-`            | `-`   | ![status badge](https://uptime.rac3r4life.online/api/badge/17/status?label=){ style='vertical-align: middle;' }  | `22`    |
+| [:symbols-router:&nbsp;ASUS RT-AX55](../02_hardware/asus_rt-ax55.md)                    | :symbols-tux:&nbsp;Native Linux | `-`            | `-`   | ![status badge](https://uptime.rac3r4life.online/api/badge/214/status?label=){ style='vertical-align: middle;' } | `22`    |
 | [:symbols-pc-case:&nbsp;Ben's Desktop PC](../02_hardware/bens_desktop.md)               | :symbols-tux:&nbsp;Native Linux | `-`            | `-`   | ![status badge](https://uptime.rac3r4life.online/api/badge/194/status?label=){ style='vertical-align: middle;' } | `22`    |
 | [:symbols-layers:&nbsp;Debian Server](../02_hardware/debian_server.md)                  | :symbols-tux:&nbsp;Native Linux | `-`            | `-`   | ![status badge](https://uptime.rac3r4life.online/api/badge/36/status?label=){ style='vertical-align: middle;' }  | `22`    |
 | [:symbols-printer-3d-nozzle:&nbsp;Kacey 3D-Printer](../02_hardware/kacey_3d-printer.md) | :symbols-tux:&nbsp;Native Linux | `-`            | `-`   | ![status badge](https://uptime.rac3r4life.online/api/badge/173/status?label=){ style='vertical-align: middle;' } | `22`    |

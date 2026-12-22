@@ -55,7 +55,7 @@ A secondary router located on the stationary printer cart in the office upstairs
 -   [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
 { .no-bullets }
     - Local Network&ensp;:symbols-move-right:&ensp;"Asus Router"
-    - SSH keys&ensp;:symbols-move-right:&ensp;"Asus Router"
+    - SSH keys&ensp;:symbols-move-right:&ensp;"AiMesh Node"
 
 ### :symbols-map-pin:&ensp;Location
 
@@ -93,6 +93,14 @@ A secondary router located on the stationary printer cart in the office upstairs
 |               LAN 2                | :symbols-ethernet-port:&nbsp;_Empty_                                                      | -                                        | -                                 |
 |               LAN 3                | :symbols-ethernet-port:&nbsp;_Empty_                                                      | -                                        | -                                 |
 |               LAN 4                | :symbols-ethernet-port:&nbsp;_Empty_                                                      | -                                        | -                                 |
+
+## :symbols-cloud:&ensp;Services & Containers
+
+### :symbols-tux:&ensp;Native
+
+| Service                                                     | Port(s) { data-sort-method="number" } | Status { data-sort-method="none" }                                                                             | Role / Notes { data-sort-method="none" }                                           |
+| :---------------------------------------------------------- | :-----------------------------------: | :------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------- |
+| [:symbols-square-terminal:&nbsp;SSH](../03_services/ssh.md) |                 `22`                  | ![SSH status](https://uptime.rac3r4life.online/api/badge/214/status?label=){ style='vertical-align: middle;' } | Secure encrypted communication between two trusted hosts over an insecure network. |
 
 ---
 

@@ -1,3 +1,8 @@
+<!-- 
+Copyright (c) 2026 Benjamin Haube
+SPDX-License-Identifier: ISC
+-->
+
 ### :symbols-message-square-dot:&ensp;Push Notifications
 
 ![release badge](https://img.shields.io/github/v/tag/benhaube/gotify-dunst?label=Release&color=72C7EC&link=https%3A%2F%2Fgithub.com%2Fbenhaube%2Fgotify-dunst%2Freleases%2Flatest){ style='vertical-align: middle;' }

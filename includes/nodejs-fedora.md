@@ -1,3 +1,8 @@
+<!-- 
+Copyright (c) 2026 Benjamin Haube
+SPDX-License-Identifier: ISC
+-->
+
 ### :brands-node-js:&ensp;Setup Node.js
 
 ![Fedora package](https://img.shields.io/fedora/v/nodejs?label=Release&color=%2351A2DA){ style="vertical-align: middle;" }

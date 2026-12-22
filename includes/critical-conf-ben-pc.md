@@ -1,3 +1,8 @@
+<!-- 
+Copyright (c) 2026 Benjamin Haube
+SPDX-License-Identifier: ISC
+-->
+
 !!! config "Critical Configurations"
 
     **:symbols-refresh-cw-clock:&ensp;Chrony**

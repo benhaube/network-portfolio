@@ -1,3 +1,8 @@
+<!-- 
+Copyright (c) 2026 Benjamin Haube
+SPDX-License-Identifier: ISC
+-->
+
 ### :brands-antigravity:&ensp;Google Antigravity
 
 ![release badge](https://img.shields.io/github/v/release/google-antigravity/antigravity-cli?label=Release){ style="vertical-align: middle;" }

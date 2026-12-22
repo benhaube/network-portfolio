@@ -1,3 +1,8 @@
+<!-- 
+Copyright (c) 2026 Benjamin Haube
+SPDX-License-Identifier: ISC
+-->
+
 ### :brands-google-drive:&ensp;Google Drive Mount
 
 1.  Place the`rclone.conf` file in the `~/.config/rclone` directory.

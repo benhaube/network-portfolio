@@ -1,3 +1,8 @@
+<!-- 
+Copyright (c) 2026 Benjamin Haube
+SPDX-License-Identifier: ISC
+-->
+
 ### :symbols-ethernet-port-power:&ensp;Configure Wake on LAN
 
 This network utilizes the "magic packet" with WoL to power on clients and servers by sending a packet to the network interface. WoL is not enabled by default, so it is necessary to configure it manually on the systems you wish to have this capability. To enable WoL persistently using `nmcli`, you must modify the connection profile rather than the interface directly. Unlike `ethtool` _(which changes the setting only for the current session)_, `nmcli` saves the configuration to the connection profile file on the disk.

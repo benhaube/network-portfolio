@@ -1,3 +1,8 @@
+<!-- 
+Copyright (c) 2026 Benjamin Haube
+SPDX-License-Identifier: ISC
+-->
+
 !!! zima "Don't Forget!"
 
     **ZimaOS** does not have SSH enabled after a fresh install. For the [ZimaOS NAS](../02_hardware/zimaos_nas.md#device-overview){ data-preview } the SSH service needs to be enabled first through the [ZimaOS Web UI](http://storage-server.internal/){ external-link } in the developer options.

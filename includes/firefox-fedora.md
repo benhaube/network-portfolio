@@ -1,3 +1,8 @@
+<!-- 
+Copyright (c) 2026 Benjamin Haube
+SPDX-License-Identifier: ISC
+-->
+
 ### :brands-firefoxbrowser:&ensp;Mozilla Firefox
 
 ![release badge](https://img.shields.io/flathub/v/org.mozilla.firefox?label=Release&color=FF7139){ style="vertical-align: middle;" }

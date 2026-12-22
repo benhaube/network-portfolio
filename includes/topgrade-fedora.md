@@ -1,3 +1,8 @@
+<!-- 
+Copyright (c) 2026 Benjamin Haube
+SPDX-License-Identifier: ISC
+-->
+
 ### :symbols-rotate-cw-clock:&ensp;Topgrade
 
 ![release badge](https://img.shields.io/github/v/release/topgrade-rs/topgrade?label=Release){ style="vertical-align: middle;" }

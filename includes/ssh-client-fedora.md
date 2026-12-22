@@ -1,3 +1,8 @@
+<!-- 
+Copyright (c) 2026 Benjamin Haube
+SPDX-License-Identifier: ISC
+-->
+
 ### :symbols-square-terminal:&ensp;SSH Client
 
 #### Bitwarden Key Agent

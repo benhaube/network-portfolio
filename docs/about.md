@@ -68,13 +68,12 @@ When I’m not hardening my network or managing services, you can usually find m
 { .no-bullets }
 
 <br>
-
-<p align="center">
-    <img alt="GitHub followers" src="https://img.shields.io/github/followers/benhaube">
-    &ensp;
-    <img alt="Bluesky followers" src="https://img.shields.io/bluesky/followers/rac3r4life.me">
-    &ensp;
-    <img alt="Bluesky posts" src="https://img.shields.io/bluesky/posts/rac3r4life.me">
-    &ensp;
-    <img alt="Reddit user karma" src="https://img.shields.io/reddit/user-karma/combined/benhaube">
-</p>
+<a href="https://github.com/benhaube?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/benhaube"></a>
+&nbsp;
+<a href="https://github.com/benhaube?tab=repositories"><img alt="GitHub User's stars" src="https://img.shields.io/github/stars/benhaube"></a>
+&nbsp;
+<a href="https://bsky.app/profile/rac3r4life.me/followers"><img alt="Bluesky followers" src="https://img.shields.io/bluesky/followers/rac3r4life.me"></a>
+&nbsp;
+<a href="https://bsky.app/profile/rac3r4life.me"><img alt="Bluesky posts" src="https://img.shields.io/bluesky/posts/rac3r4life.me"></a>
+&nbsp;
+<a href="https://www.reddit.com/user/benhaube"><img alt="Reddit user karma" src="https://img.shields.io/reddit/user-karma/combined/benhaube"></a>

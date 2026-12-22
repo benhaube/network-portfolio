@@ -15,7 +15,7 @@ hide:
   - toc
 ---
 
-![Lucide 'smartphone' icon](../assets/icons/smartphone.svg){ width=200 }
+![Lucide 'smartphone' icon](../assets/icons/android-phone.svg){ width=200 }
 
 # Rob's Smartphone
 

@@ -17,7 +17,7 @@ hide:
   - toc
 ---
 
-![Lucide 'laptop-minimal' icon](../assets/icons/laptop-minimal.svg){ width=200 }
+![Lucide 'laptop-minimal' icon](../assets/icons/windows-laptop.svg){ width=200 }
 
 # Rob's Laptop
 

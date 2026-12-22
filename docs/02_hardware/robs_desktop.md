@@ -17,7 +17,7 @@ hide:
   - toc
 ---
 
-![Lucide 'monitor-pc' icon](../assets/icons/monitor-pc.svg){ width=200 }
+![Lucide 'monitor-pc' icon](../assets/icons/windows-pc.svg){ width=200 }
 
 # Rob's Workstation
 

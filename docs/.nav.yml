@@ -1,6 +1,9 @@
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 sort:
   type: alphabetical
-nav: 
+nav:
   - index.md
   - about.md
   - 01_infrastructure

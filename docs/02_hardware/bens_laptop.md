@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/laptop-minimal
 title: Ben's Laptop
 subtitle: ThinkPad X1 Yoga

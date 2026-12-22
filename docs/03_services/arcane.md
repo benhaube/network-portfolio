@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: services/arcane
 title: Arcane
 subtitle: Docker Management

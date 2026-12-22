@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/settings
 title: Manual Bed Leveling Mod
 subtitle: Fine Tune Your Bed Mesh

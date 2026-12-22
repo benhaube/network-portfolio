@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/server
 title: Pi 4B Server
 subtitle: Secondary DNS Server

@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/layers
 title: Debian Server
 subtitle: Primary DNS Server

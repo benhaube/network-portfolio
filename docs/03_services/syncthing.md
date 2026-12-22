@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: services/syncthing-alt
 title: Syncthing
 subtitle: File Synchronization

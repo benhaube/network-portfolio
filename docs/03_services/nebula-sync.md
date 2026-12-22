@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/refresh-cw-cog
 title: Nebula-Sync
 subtitle: Synchronize Pi-hole

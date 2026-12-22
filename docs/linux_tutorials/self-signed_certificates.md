@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/file-badge
 title: Self-Signed Certificates
 subtitle: SSL for Your Local Server

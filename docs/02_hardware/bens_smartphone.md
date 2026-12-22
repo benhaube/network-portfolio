@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/smartphone
 title: Ben's Smartphone
 subtitle: Google Pixel 9 Pro

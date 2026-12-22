@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/diagram-flow-horizontal
 title: Logical Diagram
 subtitle: Focusing on Servers and Services

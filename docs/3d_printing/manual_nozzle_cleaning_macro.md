@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/printer-3d-nozzle-brush
 title: Nozzle Cleaning Macro
 subtitle: Manually Clean Your Nozzle

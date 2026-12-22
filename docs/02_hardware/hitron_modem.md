@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/globe
 title: Hitron Modem
 subtitle: DOCSIS 3.1 Cable Modem

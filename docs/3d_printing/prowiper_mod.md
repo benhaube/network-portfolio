@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: brands/prowiper
 title: PROWIPER Mod
 subtitle: Improved Nozzle Brush Routine

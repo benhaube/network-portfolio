@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: services/pi-hole
 title: Pi-hole
 subtitle: A DNS Sinkhole

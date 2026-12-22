@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: services/openspeedtest
 title: OpenSpeedTest
 subtitle: Test Network Performance

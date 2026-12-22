@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/message-square-dot
 title: Setup SSH Login Notification
 subtitle: With Email SMTP and Gotify

@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/square-terminal
 title: ttydBridge
 subtitle: The Terminal on the Web

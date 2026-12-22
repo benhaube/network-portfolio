@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/ethernet-port
 title: Ugreen Switch
 subtitle: Model UM106X

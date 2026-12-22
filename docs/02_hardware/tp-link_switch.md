@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/ethernet-port
 title: TP-Link Switch
 subtitle: Model SG105

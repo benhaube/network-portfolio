@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/globe-code
 title: DNS Migration
 subtitle: From Pi-hole to Technitium

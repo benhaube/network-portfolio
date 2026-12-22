@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: services/caddy
 title: Caddy
 subtitle: Reverse-Proxy Server

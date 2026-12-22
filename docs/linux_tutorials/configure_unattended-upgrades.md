@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/rotate-cw-clock
 title: Auto Updates for Debian
 subtitle: Using Unattended-Upgrades

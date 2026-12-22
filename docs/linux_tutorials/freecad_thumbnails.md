@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: brands/freecad
 title: Setup FreeCAD Thumbnails
 subtitle: In the File Manager

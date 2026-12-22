@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: brands/f1
 title: F1 Replay Timing
 subtitle: All of the Data

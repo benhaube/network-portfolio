@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/image-play
 title: Project Migration
 subtitle: Immich Slideshow for Nest Hub

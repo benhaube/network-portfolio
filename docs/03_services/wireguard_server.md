@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: services/wireguard
 title: WireGuard
 subtitle: A Simple, Modern VPN

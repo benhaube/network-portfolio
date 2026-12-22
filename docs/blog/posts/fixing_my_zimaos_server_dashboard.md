@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 title: Fixing My ZimaOS Server Dashboard
 date: 
   created: 2026-04-25

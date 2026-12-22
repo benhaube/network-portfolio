@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/tags
 title: Hardware Tags
 subtitle: An Index of Relevant Tags

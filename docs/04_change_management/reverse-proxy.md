@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/chevrons-left-right-ellipsis
 title: Reverse Proxy
 subtitle: Domain Names for Local Services

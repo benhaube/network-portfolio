@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/svg
 title: Convert an SVG to Data URI
 subtitle: For HTML and CSS

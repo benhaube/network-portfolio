@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/tags
 title: Change Management Tags
 subtitle: An Index of Relevant Tags

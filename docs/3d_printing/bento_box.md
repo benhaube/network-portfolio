@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/air-vent
 title: Bento Box v2.1 Mod
 subtitle: Chamber Air Scrubber

@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/server-nas
 title: ZimaOS NAS
 subtitle: Rack-Mount ZimaBoard 2

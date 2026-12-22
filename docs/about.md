@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/user-question-mark
 title: About Me
 subtitle: From Engines to Infrastructure

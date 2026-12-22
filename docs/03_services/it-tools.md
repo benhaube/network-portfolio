@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: services/it-tools
 title: IT-Tools
 subtitle: Handy Tools for Devs

@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: services/uptime-kuma
 title: Uptime Kuma
 subtitle: A Fancy Monitoring Tool

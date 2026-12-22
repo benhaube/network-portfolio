@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/tornado
 title: Disaster Recovery Plan
 subtitle: Maintaining High Availability

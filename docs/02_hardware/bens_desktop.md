@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/pc-case
 title: Ben's Workstation
 subtitle: High-Performance Desktop PC

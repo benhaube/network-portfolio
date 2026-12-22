@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/ethernet-port-shield
 title: Network Security Policy
 subtitle: The Principle of Least Privilege

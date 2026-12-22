@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: services/youtube-dl
 title: yt-dlp Web-UI
 subtitle: Download Videos from YouTube

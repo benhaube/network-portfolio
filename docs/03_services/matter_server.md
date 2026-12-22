@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: brands/matter
 title: Matter Server
 subtitle: Based on Matter.js

@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/square-terminal
 title: Defining Bash Aliases
 subtitle: Increase Productivity
@@ -59,8 +62,8 @@ _Increase Productivity_
     nano ~/.bash_aliases
     ```
 
-4. Write your desired aliases into this file. 
-    - ++ctrl+o++&ensp;to save 
+4. Write your desired aliases into this file.
+    - ++ctrl+o++&ensp;to save
     { .no-bullets }
     - ++ctrl+x++&ensp;to exit
     { .no-bullets }
@@ -118,7 +121,7 @@ _Increase Productivity_
         **#!/bin/bash**
         : I prefer to put `#!/bin/bash` on the first line of the file. This is not strictly necessary, but it tells your text editor to use proper syntax highlighting for Bash if it is available. An alternative would be to give the file the `.sh` file extension. However, if you do not care about syntax highlighting in your text editor, then neither are necessary.
 
-5.  Paste or type in your desired aliases. 
+5.  Paste or type in your desired aliases.
     - ++ctrl+o++&ensp;to save
     { .no-bullets }
     - ++ctrl+x++&ensp;to exit

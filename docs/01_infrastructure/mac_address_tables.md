@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/hash
 title: MAC Address Tables
 subtitle: Hardware MAC Addresses

@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/hard-drive-lock
 title: Decrypt LUKS with TPM2
 subtitle: Speeding Up the Boot Process

@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: services/netalertx
 title: NetAlertX
 subtitle: Centralized Network Visibility

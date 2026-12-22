@@ -1,4 +1,7 @@
 ---
+# Copyright (c) 2026 Benjamin Haube
+# SPDX-License-Identifier: ISC
+
 icon: symbols/laptop-minimal
 title: Rob's Laptop
 subtitle: ASUS TUF Gaming A16

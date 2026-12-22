@@ -12,10 +12,16 @@ Host Pi-Server
     IdentityFile ~/.ssh/pi-server.pub
     IdentitiesOnly yes  # (3)!
 
-Host ASUS-Router
+Host Asus-Router
     HostName asusrouter.internal
     User Admin
     IdentityFile ~/.ssh/asusrouter.pub
+    IdentitiesOnly yes
+
+Host AiMesh-Node
+    HostName aimesh-node.internal
+    User Admin
+    IdentityFile ~/.ssh/aimesh-node.pub
     IdentitiesOnly yes
 
 Host ZimaOS-NAS
@@ -33,6 +39,8 @@ Host Debian-VM
 Host Creality-K1C
     HostName kacey.internal
     User root
+    IdentityFile ~/.ssh/k1c_rsa.pub
+    IdentitiesOnly yes
 
 Host Pi-Zero
     HostName pi-zero.internal
@@ -58,6 +66,7 @@ Host github.com GitHub
     User git
     IdentityFile ~/.ssh/github.pub
     IdentitiesOnly yes
+    
 # (4)!
 Host Workstation
     HostName bens-workstation.internal

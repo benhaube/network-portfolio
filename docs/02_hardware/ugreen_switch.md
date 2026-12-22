@@ -17,7 +17,7 @@ hide:
   - toc
 ---
 
-![Lucide 'ethernet-port' icon](../assets/icons/ethernet-port.svg){ width=200 }
+![Lucide 'ethernet-port' icon](../assets/icons/ugreen-switch.svg){ width=200 }
 
 # Ugreen Switch
 

@@ -1,3 +1,7 @@
+/* --------------------------------- *
+ | Copyright (c) 2026 Benjamin Haube |
+ | SPDX-License-Identifier: MIT      |
+ * --------------------------------- */
 {
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
   "logo": {
@@ -8,21 +12,21 @@
   },
   "display": {
     "bar": {
-      "width": 10  // (1)!
+      "width": 10 // (1)!
     },
     "percent": {
-      "type": 3,  // (2)!
-       "color": {
-         "green": "green",
-         "yellow": "light_yellow",
-         "red": "light_red"
+      "type": 3, // (2)!
+      "color": {
+        "green": "green",
+        "yellow": "light_yellow",
+        "red": "light_red"
       }
     },
     "key": {
-      "type": "icon",  // (3)!
-      "width": 5   // (4)!
+      "type": "icon", // (3)!
+      "width": 5 // (4)!
     },
-    "separator": " ↪",  // (5)!
+    "separator": " ↪", // (5)!
     "color": {
       "separator": "bright_cyan",
       "title": "white",
@@ -40,7 +44,7 @@
     {
       "key": " ",
       "type": "custom",
-      "format": "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+      "format": "---------------------------"
     },
     "loadavg",
     "processes",

@@ -1,22 +1,26 @@
+/* --------------------------------- *
+ | Copyright (c) 2026 Benjamin Haube |
+ | SPDX-License-Identifier: MIT      |
+ * --------------------------------- */
 {
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
   "display": {
     "bar": {
-      "width": 10  // (1)!
+      "width": 10 // (1)!
     },
     "percent": {
-      "type": 3,  // (2)!
-       "color": {
-         "green": "green",
-         "yellow": "light_yellow",
-         "red": "light_red"
+      "type": 3, // (2)!
+      "color": {
+        "green": "green",
+        "yellow": "light_yellow",
+        "red": "light_red"
       }
     },
     "key": {
-      "type": "icon",  // (3)!
-      "width": 5  // (4)!
+      "type": "icon", // (3)!
+      "width": 5 // (4)!
     },
-    "separator": " ↪",  // (5)!
+    "separator": " ↪", // (5)!
     "color": {
       "separator": "light_red",
       "title": "white",
@@ -31,10 +35,10 @@
       "format": "{month-name-short} {day-pretty}, {year}: {hour-pretty}:{minute-pretty}:{second-pretty} {timezone-name}",
       "outputColor": "bright_red"
     },
-    { 
+    {
       "key": " ",
       "type": "custom",
-      "format": "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+      "format": "---------------------------"
     },
     "loadavg",
     "processes",
@@ -51,11 +55,11 @@
       "type": "memory",
       "format": "{4}{3}: {1} / {2}"
     },
-    { 
+    {
       "type": "swap",
       "format": "{4}{3}: {1} / {2}"
     },
-    { 
+    {
       "type": "disk",
       "format": "{13}{3}: {1} / {2} - {10} - {9}"
     },
@@ -64,11 +68,11 @@
       "type": "wifi",
       "format": "{1} - {2}"
     },
-    { 
+    {
       "type": "wifi",
-      "format": "{11}{7}: {4} - {13}GHz Ch:{12} - {10} - Rx:{8} Tx:{9}"
+      "format": "{11}{7}: {4} - {14}GHz Ch:{12} - {10} - Rx:{8} Tx:{9}"
     },
-    { 
+    {
       "type": "localip",
       "key": "Ethernet IP",
       "namePrefix": "eth0",
@@ -90,11 +94,10 @@
       "type": "publicip",
       "timeout": 1000
     },
-    { 
+    {
       "type": "dns",
       "showType": "both"
     },
     "netio"
   ]
 }
-

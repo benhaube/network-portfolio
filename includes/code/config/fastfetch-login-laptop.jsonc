@@ -1,6 +1,10 @@
+/* --------------------------------- *
+ | Copyright (c) 2026 Benjamin Haube |
+ | SPDX-License-Identifier: MIT      |
+ * --------------------------------- */
 {
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
-    "logo": {
+  "logo": {
     "color": {
       "1": "cyan",
       "2": "white"
@@ -8,21 +12,21 @@
   },
   "display": {
     "bar": {
-      "width": 10  // (1)!
+      "width": 10 // (1)!
     },
     "percent": {
-      "type": 3,  // (2)!
-       "color": {
-         "green": "green",
-         "yellow": "light_yellow",
-         "red": "light_red"
+      "type": 3, // (2)!
+      "color": {
+        "green": "green",
+        "yellow": "light_yellow",
+        "red": "light_red"
       }
     },
     "key": {
-      "type": "icon",  // (3)!
-      "width": 5  // (4)!
+      "type": "icon", // (3)!
+      "width": 5 // (4)!
     },
-    "separator": " ↪",  // (5)!
+    "separator": " ↪", // (5)!
     "color": {
       "separator": "bright_cyan",
       "title": "white",
@@ -40,7 +44,7 @@
     {
       "key": " ",
       "type": "custom",
-      "format": "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+      "format": "---------------------------"
     },
     "loadavg",
     "processes",
@@ -54,7 +58,7 @@
     "packages",
     "break",
     {
-      "type":"poweradapter",
+      "type": "poweradapter",
       "format": "{5} - Watts: {1}"
     },
     {
@@ -80,7 +84,7 @@
     },
     {
       "type": "wifi",
-      "format": "{11}{7}: {4} - {13}GHz Ch:{12} - {10} - Rx:{8} Tx:{9}"
+      "format": "{11}{7}: {4} - {14}GHz Ch:{12} - {10} - Rx:{8} Tx:{9}"
     },
     {
       "type": "localip",

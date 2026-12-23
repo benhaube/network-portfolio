@@ -598,28 +598,32 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 
 #### Install
 
-1.  Download the `fastfetch-install.sh` script from my [GitHub](https://github.com/benhaube/fastfetch-login-preset){ external-link } repository to the `/tmp` directory.
+1.  Download the `fastfetch-install.sh` script from my [GitHub](https://github.com/benhaube/fastfetch-login-preset){ external-link } repository to the `/tmp` directory:
 
     ``` bash linenums="1"
     cd /tmp
     curl -fsSLO https://raw.githubusercontent.com/benhaube/fastfetch-login-preset/refs/heads/master/fastfetch-install.sh
     ```
 
-2.  Move the install script into the `/opt/scripts` directory, and give it permission to execute.
+2.  Move the install script into the `/opt/scripts` directory, and give it permission to execute:
 
     ``` bash
     sudo mv fastfetch-install.sh /opt/scripts && sudo chown root:root /opt/scripts/fastfetch-install.sh && sudo chmod 755 /opt/scripts/fastfetch-install.sh
     ```
 
-3.  Run the `fastfetch-install.sh` shell script to install the latest version of fastfetch into the `/opt/bin` directory.
+3.  Run the `fastfetch-install.sh` shell script to install the latest version of fastfetch into the `/opt/bin` directory:
 
     ``` bash
-    sudo bash /opt/scripts/fastfetch-install.sh
+    sudo ./opt/scripts/fastfetch-install.sh
     ```
 
 #### Auto Update
 
 1. Create the Systemd service unit file:
+
+    ``` bash
+    sudo nano /etc/systemd/system/fastfetch-update.service
+    ```
 
     ``` systemd { .mono-title title="/etc/systemd/system/fastfetch-update.service" }
     [Unit]
@@ -634,6 +638,10 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
     ```
 
 2.  Create the Systemd timer unit file:
+
+    ``` bash
+    sudo nano /etc/systemd/system/fastfetch-update.timer
+    ```
 
     ``` systemd { .mono-title title="/etc/systemd/system/fastfetch-update.timer" }
     [Unit]
@@ -666,7 +674,7 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 2. Create the `/logos` directory:
 
     ``` bash
-    sudo mkdir /opt/share/fastfetch/logos
+    sudo mkdir -p /opt/share/fastfetch/logos
     ```
 
 3. Copy the ASCII art logo file, `zimaos.txt` to the logos directory:

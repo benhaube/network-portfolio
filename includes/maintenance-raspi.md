@@ -189,26 +189,90 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 
 #### Install & Configure
 
-1.  Install Fastfetch:
+1.  Install the JSON parsing library dependency:
 
     ``` bash linenums="1"
     sudo apt update
-    sudo apt install fastfetch
+    sudo apt install libyyjson0
     ```
 
-2.  Copy the `login.jsonc` preset file into the presets directory:
+2.  Download the `fastfetch-install.sh` script from my [GitHub](https://github.com/benhaube/fastfetch-login-preset){ external-link } repository:
+
+    ``` bash linenums="1"
+    curl -fsSLO https://raw.githubusercontent.com/benhaube/fastfetch-login-preset/refs/heads/master/fastfetch-install.sh
+    ```
+
+3.  Move the install script into the `/opt/scripts` directory, and give it permission to execute:
+
+    ``` bash
+    sudo mv fastfetch-install.sh /opt/scripts && sudo chown root:root /opt/scripts/fastfetch-install.sh && sudo chmod 755 /opt/scripts/fastfetch-install.sh
+    ```
+
+4.  Run the `fastfetch-install.sh` shell script to install the latest version of fastfetch into the `/usr/bin` directory:
+
+    ``` bash
+    sudo ./opt/scripts/fastfetch-install.sh --dir /usr
+    ```
+
+5.  Copy the `login.jsonc` preset file into the presets directory:
 
     ``` bash linenums="1"
     sudo cp login.jsonc /usr/share/fastfetch/presets
     ```
 
-3.  Add the `fastfetch` command to the `~/.bashrc` file:
+6.  Add the `fastfetch` command to the `~/.bashrc` file:
 
     ``` bash linenums="1"
     echo "" && fastfetch -c login  # (1)!
     ```
 
     1. The `#!bash echo ""` command inserts a blank line above the Fastfetch printout. The symbols `&&` tell Bash to run the first command then the second command in order.
+
+#### Auto Update
+
+1.  Create the Systemd service unit file:
+
+    ``` bash
+    sudo nano /etc/systemd/system/fastfetch-update.service
+    ```
+
+    ``` systemd { .mono-title title="/etc/systemd/system/fastfetch-update.service" }
+    [Unit]
+    Description=Weekly Fastfetch update script
+
+    [Service]
+    Type=oneshot
+    ExecStart=/opt/scripts/fastfetch-install.sh --dir /usr
+
+    [Install]
+    WantedBy=multi-user.target
+    ```
+
+2.  Create the Systemd timer unit file:
+
+    ``` bash
+    sudo nano /etc/systemd/system/fastfetch-update.timer
+    ```
+
+    ``` systemd { .mono-title title="/etc/systemd/system/fastfetch-update.timer" }
+    [Unit]
+    Description=Run weekly Fastfetch update script
+
+    [Timer]
+    OnCalendar=Sun 06:00:00
+    Persistent=true
+    RandomizedDelaySec=5m
+
+    [Install]
+    WantedBy=timers.target
+    ```
+
+3.  Reload Systemd daemons and enable timer unit:
+
+    ``` bash
+    sudo systemctl daemon-reload
+    sudo systemctl enable --now fastfetch-update.timer
+    ```
 
 #### Fastfetch Preset File
 

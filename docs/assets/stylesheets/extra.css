@@ -1,26 +1,26 @@
 /* ----------------------------------------------------------------------------- *
- * ISC License                                                                   *
- *                                                                               *
- * Copyright (c) 2026 Benjamin Haube                                             *
- *                                                                               *
- * Permission to use, copy, modify, and/or distribute this software for any      *
- * purpose with or without fee is hereby granted, provided that the above        *
- * copyright notice and this permission notice appear in all copies.             *
- *                                                                               *
- * THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH *
- * REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY   *
- * AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,  *
- * INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM   *
- * LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR *
- * OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR        *
- * PERFORMANCE OF THIS SOFTWARE.                                                 *
+ | ISC License                                                                   |
+ |                                                                               |
+ | Copyright (c) 2026 Benjamin Haube                                             |
+ |                                                                               |
+ | Permission to use, copy, modify, and/or distribute this software for any      |
+ | purpose with or without fee is hereby granted, provided that the above        |
+ | copyright notice and this permission notice appear in all copies.             |
+ |                                                                               |
+ | THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH |
+ | REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY   |
+ | AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,  |
+ | INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM   |
+ | LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR |
+ | OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR        |
+ | PERFORMANCE OF THIS SOFTWARE.                                                 |
  * ----------------------------------------------------------------------------- */
 
 /* --------------------- *
- * General Customization *
+ | General Customization |
  * --------------------- */
 
-/* Built-in Site Icons (can't be changed in `mkdocs.yml`) */
+/* Built-in Site Icons (can't be changed in `zensical.toml`) */
 :root {
   --md-toc-icon: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-text-align-start" viewBox="0 0 24 24"><path d="M21 5H3m12 7H3m14 7H3"/></svg>');
   --md-tasklist-icon: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg>');
@@ -60,7 +60,7 @@
 }
 
 /* ------------- *
- * Typeset Style *
+ | Typeset Style |
  * ------------- */
 
 /* Highlighted text background */
@@ -99,7 +99,7 @@
 }
 
 /* ------------------ *
- * External Link Icon *
+ | External Link Icon |
  * ------------------ */
 
 .md-typeset [external-link] {
@@ -129,7 +129,7 @@
 }
 
 /* ---------------- *
- * Mailto Link Icon *
+ | Mailto Link Icon |
  * ---------------- */
 
 .md-typeset [mailto-link] {
@@ -159,7 +159,7 @@
 }
 
 /* --------------- *
- * Tooltip Styling *
+ | Tooltip Styling |
  * --------------- */
 
 /* Code annotation popup */
@@ -175,7 +175,7 @@
 }
 
 /* ----------- *
- * Image Style *
+ | Image Style |
  * ----------- */
 
 /* Image border radius (excluding `.svg`) */
@@ -202,7 +202,7 @@ img[src$=".gif" i] {
 }
 
 /* ----------- *
- * Table Style *
+ | Table Style |
  * ----------- */
 
 /* Table border radius */
@@ -211,7 +211,7 @@ img[src$=".gif" i] {
 }
 
 /* ---------------- *
- * Grid Cards Style *
+ | Grid Cards Style |
  * ---------------- */
 
 /* Card border radius */
@@ -222,7 +222,7 @@ img[src$=".gif" i] {
 }
 
 /* ----------------- *
- * Responsive Design *
+ | Responsive Design |
  * ----------------- */
 
 /* Make buttons use the full screen width on mobile screens */
@@ -252,7 +252,7 @@ img[src$=".gif" i] {
 }
 
 /* ---------------------- *
- * Glightbox Plugin Style *
+ | Glightbox Plugin Style |
  * ---------------------- */
 
 /* Overlay background */
@@ -262,7 +262,7 @@ img[src$=".gif" i] {
 }
 
 /* --------------- *
- * Icon Animations *
+ | Icon Animations |
  * --------------- */
 
 /* Spin animation */
@@ -296,7 +296,7 @@ img[src$=".gif" i] {
 }
 
 /* ---------------- *
- * Admonition style *
+ | Admonition style |
  * ---------------- */
 
 /* Expanded border radius */
@@ -323,7 +323,7 @@ img[src$=".gif" i] {
 }
 
 /* -------------------- *
- * Built-In Admonitions *
+ | Built-In Admonitions |
  * -------------------- */   
 
 /* Admonition: 'Note' */
@@ -473,7 +473,7 @@ img[src$=".gif" i] {
 }
 
 /* ------------------ *
- * Custom Admonitions *
+ | Custom Admonitions |
  * ------------------ */
 
 /* Custom admonition icons */
@@ -674,7 +674,7 @@ img[src$=".gif" i] {
 }
 
 /* ---------------- *
- * Code Block Style *
+ | Code Block Style |
  * ---------------- */
 
 /* Prevent a highlighted line from drawing beneath the button box */
@@ -730,7 +730,7 @@ img[src$=".gif" i] {
 }
 
 /* --------------------- *
- * Material Theme Colors *
+ | Material Theme Colors |
  * --------------------- */
 
 /* Light theme (default) */
@@ -789,7 +789,7 @@ img[src$=".gif" i] {
 }
 
 /* ------------------------- *
- * Mermaid.js Diagram Colors *
+ | Mermaid.js Diagram Colors |
  * ------------------------- */
 
 /* Light theme (default) variables */
@@ -875,7 +875,7 @@ img[src$=".gif" i] {
 }
 
 /* ----------------- *
- * Page Status Icons *
+ | Page Status Icons |
  * ----------------- */
 
 /* Define page status icons */

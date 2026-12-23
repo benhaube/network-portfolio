@@ -34,7 +34,7 @@ _ThinkPad X1 Yoga_
 
 Ben's main laptop PC, a ThinkPad X1 Yoga, used primarily for getting work done on-the-go. A mobile device connected to the Trusted Wi-Fi network _(SSID: `Home`)_.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/161/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/161/uptime){ style='vertical-align: middle;' }&ensp;![fedora version badge](https://img.shields.io/fedora/v/fedora-release/f45?logo=fedora&logoColor=51A2DA&label=Fedora&color=51A2DA){ style='vertical-align: middle;' }
+![status badge](https://uptime.rac3r4life.online/api/badge/161/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/161/uptime){ style='vertical-align: middle;' }&ensp;![fedora version badge](https://img.shields.io/fedora/v/fedora-release/f45?logo=fedora&logoColor=51A2DA&label=Fedora%20Linux&color=51A2DA){ style='vertical-align: middle;' }
 
 **Hostname**
 

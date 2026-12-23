@@ -5,7 +5,7 @@ SPDX-License-Identifier: ISC
 
 ### :symbols-rotate-cw-clock:&ensp;Topgrade
 
-![release badge](https://img.shields.io/github/v/release/topgrade-rs/topgrade?label=Release){ style="vertical-align: middle;" }
+![release badge](https://img.shields.io/github/v/tag/topgrade-rs/topgrade?sort=semver&label=topgrade){ style="vertical-align: middle;" }
 
 Keeping your system up-to-date usually involves invoking multiple package managers. This results in big, non-portable shell one-liners saved in your shell. To remedy this, Topgrade detects which tools you use and runs the appropriate commands to update them.
 

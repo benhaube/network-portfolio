@@ -5,7 +5,7 @@ SPDX-License-Identifier: ISC
 
 ### :brands-antigravity:&ensp;Google Antigravity
 
-![release badge](https://img.shields.io/github/v/release/google-antigravity/antigravity-cli?label=Release){ style="vertical-align: middle;" }
+![release badge](https://img.shields.io/github/v/tag/google-antigravity/antigravity-cli?sort=semver&label=Antigravity-CLI){ style="vertical-align: middle;" }
 
 Google publishes official Linux binaries for both Antigravity apps as standalone archives without native package repositories. This repository packages them into standard RPM and DEB packages and provides an interactive installer for the complete suite. Unlike basic community scripts that download Google tarballs and manually unpack them into `/opt` without package manager integration.
 

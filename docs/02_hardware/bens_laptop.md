@@ -265,7 +265,7 @@ The Starship terminal prompt is a cross-platform, cross-shell application that r
 ![Fastfetch login preset on Ben's Desktop PC](../assets/screenshots/fastfetch-bens-laptop-light.png#only-light){ .on-glb width=400 align=right }
 ![Fastfetch login preset on Ben's Desktop PC](../assets/screenshots/fastfetch-bens-laptop-dark.png#only-dark){ .on-glb width=400 align=right }
 
-![release badge](https://img.shields.io/fedora/v/fastfetch?label=Release&color=0172B1){ style="vertical-align: middle;" }
+![fastfetch release badge](https://img.shields.io/fedora/v/fastfetch?label=Fastfetch&color=0172B1){ style="vertical-align: middle;" }&ensp;![login preset release badge](https://img.shields.io/github/v/tag/benhaube/fastfetch-login-preset?sort=semver&label=Login%20Preset&color=0172B1){ style="vertical-align: middle;" }
 
 The Fastfetch Login Preset prints a customized Fastfetch output that shows relevant information every time a new terminal session is started. All variants of the preset are hosted in a code repository on GitHub.
 

@@ -590,7 +590,7 @@ The Starship terminal prompt is a cross-platform, cross-shell application that r
 ![Fastfetch Login Preset on ZimaOS NAS](../assets/screenshots/fastfetch-zimaos-nas-light.png#only-light){ width=320 align=right .on-glb }
 ![Fastfetch Login Preset on ZimaOS NAS](../assets/screenshots/fastfetch-zimaos-nas-dark.png#only-dark){ width=320 align=right .on-glb }
 
-![release badge](https://img.shields.io/github/v/tag/fastfetch-cli/fastfetch?sort=semver&label=Release&color=0172B1){ style="vertical-align: middle;" }
+![fastfetch release badge](https://img.shields.io/github/v/tag/fastfetch-cli/fastfetch?sort=semver&label=Fastfetch&color=0172B1){ style="vertical-align: middle;" }&ensp;![login preset release badge](https://img.shields.io/github/v/tag/benhaube/fastfetch-login-preset?sort=semver&label=Login%20Preset&color=0172B1){ style="vertical-align: middle;" }
 
 The Fastfetch Login Preset prints a customized Fastfetch output that shows relevant information every time a new terminal session is started. All variants of the preset are hosted in a code repository on GitHub. Including a custom ASCII art version of the ZimaOS logo.
 

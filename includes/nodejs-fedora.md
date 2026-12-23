@@ -5,7 +5,7 @@ SPDX-License-Identifier: ISC
 
 ### :brands-node-js:&ensp;Setup Node.js
 
-![Fedora package](https://img.shields.io/fedora/v/nodejs?label=Release&color=%2351A2DA){ style="vertical-align: middle;" }
+![Fedora package](https://img.shields.io/fedora/v/nodejs?label=nodejs&color=%2351A2DA){ style="vertical-align: middle;" }
 
 [Node.js](https://nodejs.org/en){ external-link } is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts. Starting from Fedora 24, `npm` is a part of the Node.js package and does not need to be installed separately.
 

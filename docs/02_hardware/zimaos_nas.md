@@ -608,7 +608,7 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 2.  Move the install script into the `/opt/scripts` directory, and give it permission to execute.
 
     ``` bash
-    sudo mv fastfetch-install.sh /opt/scripts && sudo chown root:root /opt/scripts/fastfetch-install.sh && sudo chmod 711 /opt/scripts/fastfetch-install.sh
+    sudo mv fastfetch-install.sh /opt/scripts && sudo chown root:root /opt/scripts/fastfetch-install.sh && sudo chmod 755 /opt/scripts/fastfetch-install.sh
     ```
 
 3.  Run the `fastfetch-install.sh` shell script to install the latest version of fastfetch into the `/opt/bin` directory.

@@ -5,6 +5,8 @@ SPDX-License-Identifier: ISC
 
 ### :symbols-rotate-cw-clock:&ensp;Update Process
 
+![dnf5 release badge](https://img.shields.io/fedora/v/dnf5/koji?label=dnf5){ style='vertical-align: middle;' }&ensp;![Fedora package (with branch)](https://img.shields.io/fedora/v/flatpak/koji?label=flatpak){ style='vertical-align: middle;' }
+
 #### Automatic Updates
 
 Automatic weekly updates for RPM packages, firmware, and Flatpak applications are enabled through the KDE Plasma desktop environment _(Discover)_. When RPM package and firmware updates need to reboot the system, a notification will appear in the system tray. Flatpak applications will also update automatically through KDE Discover, and they do not require a system reboot. To perform manual updates for the RPM packages, firmware, and Flatpak applications you can use the CLI.
@@ -32,6 +34,8 @@ flatpak update -y
 ```
 
 #### DNF Btrfs Snapshots
+
+![snapper release badge](https://img.shields.io/fedora/v/snapper/koji?label=snapper){ style='vertical-align: middle;' }&ensp;![btrfs-assistant release badge](https://img.shields.io/fedora/v/btrfs-assistant/koji?label=btrfs-assistant){ style='vertical-align: middle;' }&ensp;![libdnf5-plugin-actions release badge](https://img.shields.io/fedora/v/libdnf5-plugin-actions/koji?label=libdnf5-plugin-actions){ style='vertical-align: middle;' }
 
 Fedora uses the Btrfs filesystem by default, and one of the great features of Btrfs is snapshots. Snapshots make it very easy to roll back a bad update that causes breakages, however, they are not configured by default. Additional packages and configurations are required to get them working.
 

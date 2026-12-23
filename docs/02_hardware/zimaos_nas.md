@@ -602,7 +602,7 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 
     ``` bash linenums="1"
     cd /tmp
-    curl -fsSL https://raw.githubusercontent.com/benhaube/fastfetch-login-preset/refs/heads/master/fastfetch-install.sh -o fastfetch-install.sh
+    curl -fsSLO https://raw.githubusercontent.com/benhaube/fastfetch-login-preset/refs/heads/master/fastfetch-install.sh
     ```
 
 2.  Move the install script into the `/opt/scripts` directory, and give it permission to execute.
@@ -681,7 +681,7 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
     echo "" && fastfetch -c login # (1)!
     ```
 
-    1. The `#!bash echo ""` command inserts a blank line between the prompt and the Fastfetch printout.
+    1. The `#!bash echo ""` command inserts a blank line above the Fastfetch printout. The symbols `&&` tell Bash to run the first command then the second command in order.
 
 #### Config Files
 

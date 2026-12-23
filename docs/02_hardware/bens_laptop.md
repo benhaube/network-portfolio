@@ -292,7 +292,7 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
     echo "" && fastfetch -c login # (1)!
     ```
 
-    1. The `#!bash echo ""` command inserts a blank line between the prompt and the Fastfetch printout.
+    1. The `#!bash echo ""` command inserts a blank line above the Fastfetch printout. The symbols `&&` tell Bash to run the first command then the second command in order.
 
 #### Fastfetch Preset File
 

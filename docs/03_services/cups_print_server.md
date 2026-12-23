@@ -68,14 +68,14 @@ A standards-based, open-source printing system for Linux and other Unix-like ope
 
 1.  Install the `cups` package and its dependencies:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo apt update
     sudo apt install cups
     ```
 
 2.  Start / Enable the `cups` Systemd service:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo systemctl enable cups
     sudo systemctl start cups
     ```
@@ -83,12 +83,12 @@ A standards-based, open-source printing system for Linux and other Unix-like ope
 3.  Make a backup of the original configuration file, and replace the working config file with the one on this page.
 4.  Restart the `cups` Systemd service:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo systemctl restart cups
     ```
 
 ### :symbols-file-cog: Config File
 
-``` apacheconf { .mono-title title="/etc/cups/cupsd.conf" linenums="1" }
+``` apacheconf { .mono-title title="/etc/cups/cupsd.conf" }
 --8<-- "cupsd.conf"
 ```

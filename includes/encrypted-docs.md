@@ -8,6 +8,6 @@ SPDX-License-Identifier: ISC
 1.  Open `kdewallet`, create a folder named `Passwords`, create an entry called `gocryptfspass`, and type in the password.
 2.  Place the `.desktop` file in the `~/.config/autostart` directory.
 
-    ``` desktop { .mono-title title="~/.config/autostart/mount-gocryptfs.desktop" linenums="1" }
+    ``` desktop { .mono-title title="~/.config/autostart/mount-gocryptfs.desktop" }
     --8<-- "mount-gocryptfs.desktop"
     ```

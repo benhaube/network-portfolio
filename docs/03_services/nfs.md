@@ -73,27 +73,27 @@ Allows remote hosts to mount file systems over a network and interact with those
 
 #### Enable Service
 
-``` bash linenums="1"
+``` bash 
 sudo systemctl enable nfs-server
 sudo systemctl start nfs-server
 ```
 
 #### Exports Entry
 
-``` linuxconfig { .mono-title title="/etc/exports" linenums="1" }
+``` linuxconfig { .mono-title title="/etc/exports" }
 --8<-- "exports"
 ```
 
 1.  Open the `/etc/exports` configuration file in a text editor and add the two lines shown above:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo nano /etc/exports/
     ```
 
 2.  Save and close the file.
 3.  Run one of the following commands to apply the configuration:
 
-    ``` bash linenums="1"
+    ``` bash 
     exportfs -a
     # or 
     systemctl restart nfs-server
@@ -103,11 +103,11 @@ sudo systemctl start nfs-server
 
 1.  Run this command to check the status of `nfs-server.service`:
 
-    ``` bash linenums="1"
+    ``` bash 
     systemctl status nfs-server
     ```
 
-    ``` shell-session title="Expected Output" linenums="1"
+    ``` shell-session title="Expected Output" 
     ● nfs-server.service - NFS server and services
           Loaded: loaded (/usr/lib/systemd/system/nfs-server.service; enabled; preset: disabled)
          Drop-In: /run/systemd/generator/nfs-server.service.d
@@ -127,21 +127,21 @@ sudo systemctl start nfs-server
 
 1.  Systemd `.mount` unit files:
 
-    ``` systemd { .mono-title title="/etc/systemd/system/mnt-storage_server-NVMe.mount" linenums="1" }
+    ``` systemd { .mono-title title="/etc/systemd/system/mnt-storage_server-NVMe.mount" }
     --8<-- "mnt-storage_server-NVMe.mount"
     ```
 
-    ``` systemd { .mono-title title="/etc/systemd/system/mnt-storage_server-Quick_Storage.mount" linenums="1" }
+    ``` systemd { .mono-title title="/etc/systemd/system/mnt-storage_server-Quick_Storage.mount" }
     --8<-- "mnt-storage_server-Quick_Storage.mount"
     ```
 
 2.  Systemd `.automount` unit files:
 
-    ``` systemd { .mono-title title="/etc/systemd/system/mnt-storage_server-NVMe.automount" linenums="1" }
+    ``` systemd { .mono-title title="/etc/systemd/system/mnt-storage_server-NVMe.automount" }
     --8<-- "mnt-storage_server-NVMe.automount"
     ```
 
-    ``` systemd { .mono-title title="/etc/systemd/system/mnt-storage_server-Quick_Storage.automount" linenums="1" }
+    ``` systemd { .mono-title title="/etc/systemd/system/mnt-storage_server-Quick_Storage.automount" }
     --8<-- "mnt-storage_server-Quick_Storage.automount"
     ```
 
@@ -149,7 +149,7 @@ sudo systemctl start nfs-server
 
 1.  Run the Systemd daemon-reload command to apply the configuration files.
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo systemctl daemon-reload
     ```
 

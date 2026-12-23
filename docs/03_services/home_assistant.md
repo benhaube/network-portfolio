@@ -80,6 +80,6 @@ Open-source home automation that puts local control and privacy first. Powered b
 
 ### :symbols-file-code-corner:&ensp;Docker Compose File
 
-``` yaml { .mono-title title="/opt/stacks/home-assistant/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="/opt/stacks/home-assistant/compose.yaml" }
 --8<-- "home-assistant.yml"
 ```

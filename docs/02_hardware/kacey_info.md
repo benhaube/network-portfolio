@@ -120,7 +120,7 @@ _Detailed Configuration Info_
 
 ## :symbols-code-xml:&ensp;Machine G-code
 
-``` gcode title="Machine Start" linenums="1"
+``` gcode title="Machine Start" 
 SET_PRINT_STATS_INFO TOTAL_LAYER=[total_layer_count]
 M140 S0
 M104 S0
@@ -129,30 +129,30 @@ M106 P2 S0
 START_PRINT EXTRUDER_TEMP=[nozzle_temperature_initial_layer] BED_TEMP=[bed_temperature_initial_layer_single]
 ```
 
-``` gcode title="Machine End" linenums="1"
+``` gcode title="Machine End" 
 END_PRINT
 ```
 
-``` gcode title="Before Layer Change" linenums="1"
+``` gcode title="Before Layer Change" 
 ;BEFORE_LAYER_CHANGE
 ;[layer_z]
 G92 E0
 ```
 
-``` gcode title="Layer Change" linenums="1"
+``` gcode title="Layer Change" 
 SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}
 ;AFTER_LAYER_CHANGE
 ;[layer_z]
 ```
 
-``` gcode title="Timelapse" linenums="1"
+``` gcode title="Timelapse" 
 TIMELAPSE_TAKE_FRAME
 ```
 
-``` gcode title="Change Filament" linenums="1"
+``` gcode title="Change Filament" 
 M600
 ```
 
-``` gcode title="Pause" linenums="1"
+``` gcode title="Pause" 
 PAUSE
 ```

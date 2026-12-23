@@ -508,7 +508,7 @@ The Starship terminal prompt is a cross-platform, cross-shell application that r
 
 1.  Install the latest Starship version in the `/opt/bin` directory:
 
-    ``` bash linenums="1" 
+    ``` bash  
     # Download install script
     sudo curl -sS https://starship.rs/install.sh -o /opt/scripts/starship-install.sh
 
@@ -521,17 +521,17 @@ The Starship terminal prompt is a cross-platform, cross-shell application that r
 
 2.  Add init script to `~/.bashrc`:
 
-    ``` bash linenums="1"
+    ``` bash 
     eval "$(starship init bash)"
     ```
 
 3.  Copy the `starship.toml` config file into the `~/.config` directory:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo cp starship.toml .config/
     ```
 
-    ``` toml { .mono-title title="~/.config/starship.toml" linenums="1" }
+    ``` toml { .mono-title title="~/.config/starship.toml" }
     --8<-- "starship-zimaos.toml"
     ```
 
@@ -600,7 +600,7 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 
 1.  Download the `fastfetch-install.sh` script from my [GitHub](https://github.com/benhaube/fastfetch-login-preset){ external-link } repository to the `/tmp` directory:
 
-    ``` bash linenums="1"
+    ``` bash 
     cd /tmp
     curl -fsSLO https://raw.githubusercontent.com/benhaube/fastfetch-login-preset/refs/heads/master/fastfetch-install.sh
     ```
@@ -667,7 +667,7 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 
 1.  Copy the `login.jsonc` preset file into the presets directory:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo cp login.jsonc /opt/share/fastfetch/presets
     ```
 
@@ -685,7 +685,7 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 
 4.  Add the `fastfetch` command to the `~/.bashrc` file to run on login:
 
-    ``` bash linenums="1"
+    ``` bash 
     echo "" && fastfetch -c login # (1)!
     ```
 
@@ -693,7 +693,7 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 
 #### Config Files
 
-``` json { .mono-title title="/opt/share/fastfetch/presets/login.jsonc" linenums="1" }
+``` json { .mono-title title="/opt/share/fastfetch/presets/login.jsonc" }
 --8<-- "code/config/fastfetch-login-zimaos.jsonc"
 ```
 
@@ -777,19 +777,19 @@ A modern, reliable task scheduler for ZimaOS with a completely redesigned web in
 
 1.  Download the latest release from [GitHub](https://github.com/chicohaager/cron/releases/latest){ external-link }.
 
-    ``` bash linenums="1"
+    ``` bash 
     wget https://github.com/chicohaager/cron/releases/download/<version>/cron.raw
     ```
 
 2.  Copy the `cron.raw` package into the `/tmp` directory on the server:
 
-    ``` bash linenums="1"
+    ``` bash 
     scp cron.raw admin@ZimaOS-NAS:/tmp/
     ```
 
 3.  Install the package:
 
-    ``` bash linenums="1"
+    ``` bash 
     ssh admin@ZimaOS-NAS
     sudo zpkg install /tmp/cron.raw
     ```
@@ -820,19 +820,19 @@ Host firewall for ZimaOS &mdash; a standalone module with a web UI and a live se
 
 1.  Download the latest release from [GitHub](https://github.com/chicohaager/zfw/releases/latest){ external-link }.
 
-    ``` bash linenums="1"
+    ``` bash 
     wget https://github.com/chicohaager/zfw/releases/download/<version>/zfw-<version>-amd64.tar.gz
     ```
 
 2.  Copy the compressed archive into the `/tmp` directory on the server:
 
-    ``` bash linenums="1"
+    ``` bash 
     scp zfw-<version>-amd64.tar.gz admin@ZimaOS-NAS:/tmp/
     ```
 
 3.  Extract the archive, enter the directory, and run the `install.sh` script:
 
-    ``` bash linenums="1"
+    ``` bash 
     ssh admin@ZimaOS-NAS 
     cd /tmp && tar xzf zfw-<version>-amd64.tar.gz && cd zfw-*
     sudo sh install.sh

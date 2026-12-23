@@ -76,7 +76,7 @@ The world's most popular Web Server, high performance Load Balancer, Reverse Pro
 
 ### :symbols-file-code-corner:&ensp;Docker Compose File
 
-``` yaml { .mono-title title="../AppData/dockge/stacks/network-documentation-portfolio/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="../AppData/dockge/stacks/network-documentation-portfolio/compose.yaml" }
 --8<-- "nginx.yml"
 ```
 
@@ -86,7 +86,7 @@ The world's most popular Web Server, high performance Load Balancer, Reverse Pro
 
 ### :symbols-file-cog:&ensp;Config File
 
-``` nginx { .mono-title title="../AppData/Network-Portfolio/default.conf" linenums="1" }
+``` nginx { .mono-title title="../AppData/Network-Portfolio/default.conf" }
 --8<-- "nginx.conf"
 ```
 

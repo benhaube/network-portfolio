@@ -73,13 +73,13 @@ Visualization of real-time track data and telemetry synced to F1 live and replay
 
 ### :symbols-file-code-corner:&ensp;Docker Compose File
 
-``` yaml { .mono-title title="../AppData/dockge/stacks/f1-replay-timing/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="../AppData/dockge/stacks/f1-replay-timing/compose.yaml" }
 --8<-- "f1-replay-timing.yaml"
 ```
 
 ### :symbols-file-type-corner:&ensp;Environment Variables
 
-``` properties { .mono-title title="../AppData/dockge/stacks/f1-replay-timing/.env" linenums="1" }
+``` properties { .mono-title title="../AppData/dockge/stacks/f1-replay-timing/.env" }
 --8<-- "f1-replay-timing.env"
 ```
 

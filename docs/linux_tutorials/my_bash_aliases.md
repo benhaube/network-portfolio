@@ -31,7 +31,7 @@ _A Great Start_
 
 ---
 
-``` bash title="Bash Aliases" linenums="1"
+``` bash title="Bash Aliases" 
 --8<-- "bash-aliases.sh"
 ```
 

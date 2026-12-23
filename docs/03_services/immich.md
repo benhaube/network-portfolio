@@ -99,7 +99,7 @@ High performance self-hosted photo and video management solution. An alternative
 
 ### :symbols-file-code-corner:&ensp;Docker Compose File
 
-``` yaml { .mono-title title="../AppData/dockge/stacks/immich/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="../AppData/dockge/stacks/immich/compose.yaml" }
 --8<-- "immich.yml"
 ```
 

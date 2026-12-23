@@ -77,7 +77,7 @@ A free and open-source Klipper web interface for managing your 3D-printer.
 
 Fluidd is installed on the Creality K1C via the [Helper-Script](https://guilouz.github.io/Creality-Helper-Script-Wiki/){ external-link } and requires the Nginx server and Moonraker API to be installed first. Follow the [Fluidd install](https://guilouz.github.io/Creality-Helper-Script-Wiki/helper-script/fluidd-k1/){ external-link } instructions from the Helper-Script documentation.
 
-``` bash title="Setup Creality Helper Script" linenums="1"
+``` bash title="Setup Creality Helper Script" 
 --8<-- "install-helper-script.sh"
 ```
 

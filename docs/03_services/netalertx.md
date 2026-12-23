@@ -79,7 +79,7 @@ Centralized network visibility and continuous asset discovery. Monitor devices, 
 
 ### :symbols-file-code-corner:&ensp;Docker Compose File
 
-``` yaml { .mono-title title="../AppData/dockge/stacks/netalertx/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="../AppData/dockge/stacks/netalertx/compose.yaml" }
 --8<-- "netalertx.yaml"
 ```
 
@@ -114,6 +114,6 @@ NetAlertX supports additional plugins to extend its functionality, each with its
 
 NetAlertX allows users to add custom device and property SVG icons through the settings, but they need to be `base64` encoded first. Below is a file containing icons from the open-source Lucide project that are already `base64` encoded.
 
-``` toml title="Base64 Encoded Lucide Icons" linenums="1" 
+``` toml title="Base64 Encoded Lucide Icons"  
 --8<-- "lucide_base64_encoded.txt"
 ```

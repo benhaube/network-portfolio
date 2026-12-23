@@ -84,7 +84,7 @@ Insert description of service here
 
 ## :symbols-settings:&ensp;Configuration
 
-``` bash title="" linenums="1"
+``` bash title="" 
 # Paste your docker-compose.yaml or docker run command here!
 docker run -d \
   --name=homeassistant \

@@ -103,13 +103,13 @@ Painless, self-hosted, all-in-one software development service. Including Git ho
 
 ### :symbols-file-code-corner:&ensp;Docker Compose File
 
-``` yaml { .mono-title title="../AppData/dockge/stacks/gitea/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="../AppData/dockge/stacks/gitea/compose.yaml" }
 --8<-- "gitea.yml"
 ```
 
 ### :symbols-file-cog:&ensp;Config File
 
-``` ini { .mono-title title="../data/gitea/conf/app.ini" linenums="1" }
+``` ini { .mono-title title="../data/gitea/conf/app.ini" }
 --8<-- "gitea_app.ini"
 ```
 

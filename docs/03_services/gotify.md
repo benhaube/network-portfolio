@@ -98,7 +98,7 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
 ### :symbols-file-code-corner:&ensp;Docker Compose File
 
-``` yaml { .mono-title title="../AppData/dockge/stacks/gotify/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="../AppData/dockge/stacks/gotify/compose.yaml" }
 --8<-- "gotify.yml"
 ```
 
@@ -128,7 +128,7 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
 1.  Open the [Beszel Hub](https://beszel.rac3r4life.online){ external-link } settings menu, go to the **"Notifications"** sub-menu, and enter the following URL into the **"Webhook / Push Notifications"** section.
 
-    ``` text linenums="1"
+    ``` text 
     gotify://gotify.rac3r4life.online/<YourAppToken>
     ```
 
@@ -146,7 +146,7 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
     **URL Format:**
 
-    ``` text linenums="1"
+    ``` text 
     gotify://gotify.rac3r4life.online/<YourAppToken>
     ```
 
@@ -163,13 +163,13 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
 1.  Create the custom script:
 
-    ``` sh linenums="1"
+    ``` sh 
     nano /jffs/scripts/ddns-start
     ```
 
 2.  Paste this code into the file, then save and close.
 
-    ``` sh { .mono-title title="/jffs/scripts/ddns-start" linenums="1" hl_lines="5 13 14" }
+    ``` sh { .mono-title title="/jffs/scripts/ddns-start" hl_lines="5 13 14" }
     --8<-- "ddns-start.sh"
     ```
 
@@ -183,7 +183,7 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
 3.  Make the script executable:
 
-    ``` sh linenums="1"
+    ``` sh 
     chmod +x /jffs/scripts/ddns-start
     ```
 
@@ -191,13 +191,13 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
 1.  Create the custom wrapper script:
 
-    ``` sh linenums="1"
+    ``` sh 
     nano /jffs/scripts/gotify-backupmon.sh
     ```
 
 2.  Paste this code into the file, then save and close.
 
-    ``` sh { .mono-title title="/jffs/scripts/gotify-backupmon.sh" linenums="1" hl_lines="4 5" }
+    ``` sh { .mono-title title="/jffs/scripts/gotify-backupmon.sh" hl_lines="4 5" }
     --8<-- "gotify-backupmon.sh"
     ```
 
@@ -207,7 +207,7 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
 3.  Make the script executable:
 
-    ``` sh linenums="1"
+    ``` sh 
     chmod +x /jffs/scripts/gotify-backupmon.sh
     ```
 
@@ -215,13 +215,13 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
     + Open the script in the `nano` text editor:
 
-        ``` sh linenums="1"
+        ``` sh 
         nano /jffs/scripts/services-start
         ```
 
     + Append the following code to the bottom of the script:
 
-        ``` sh { .mono-title title="/jffs/scripts/services-start" linenums="1" }
+        ``` sh { .mono-title title="/jffs/scripts/services-start" }
         # (1)!
         (
             sleep 15
@@ -243,13 +243,13 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
     + Run the `services-start` script manually:
 
-        ``` sh linenums="1"
+        ``` sh 
         /jffs/scripts/services-start
         ```
 
     + Verify your cron job was successfully added to the `crontab`:
 
-        ``` sh linenums="1"
+        ``` sh 
         cru l
         ```
 
@@ -257,13 +257,13 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
 1.  Create the script:
 
-    ``` sh linenums="1"
+    ``` sh 
     nano /opt/share/connmon.d/userscripts.d/gotify-connmon.sh
     ```
 
 2.  Paste this code into the file, then save and close.
 
-    ``` sh { .mono-title title="/opt/share/connmon.d/userscripts.d/gotify-connmon.sh" linenums="1" hl_lines="4 5" }
+    ``` sh { .mono-title title="/opt/share/connmon.d/userscripts.d/gotify-connmon.sh" hl_lines="4 5" }
     --8<-- "gotify-connmon.sh"
     ```
 
@@ -274,7 +274,7 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
 3.  Make the script executable:
 
-    ``` sh linenums="1"
+    ``` sh 
     chmod +x /opt/share/connmon.d/userscripts.d/gotify-connmon.sh
     ```
 
@@ -284,7 +284,7 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
 1.  Verify the default script `dnsmasq` is currently using for its DHCP script:
 
-    ``` sh linenums="1"
+    ``` sh 
     cat /etc/dnsmasq.conf | grep dhcp-script
     ```
 
@@ -294,7 +294,7 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
 2.  Create a `dnsmasq.postconf` script to modify the `dnsmasq` configuration dynamically before the service starts:
 
-    ``` sh { .mono-title title="/jffs/scripts/dnsmasq.postconf" linenums="1" }
+    ``` sh { .mono-title title="/jffs/scripts/dnsmasq.postconf" }
     --8<-- "dnsmasq.postconf"
     ```
 
@@ -304,7 +304,7 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
     : This script will act as the middleman. Dnsmasq passes four arguments to this script automatically: Action _(`add`, `old`, or `del`)_, MAC address, IP address, and Hostname.
 
-    ``` sh { .mono-title title="/jffs/scripts/dhcp-event.sh" linenums="1" hl_lines="14 15" }
+    ``` sh { .mono-title title="/jffs/scripts/dhcp-event.sh" hl_lines="14 15" }
     --8<-- "dhcp-event.sh"
     ```
 
@@ -316,7 +316,7 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
 4.  Apply permissions and restart `dnsmasq` service:
 
-    ``` sh linenums="1"
+    ``` sh 
     chmod +x /jffs/scripts/dnsmasq.postconf
     chmod +x /jffs/scripts/dhcp-event.sh
     service restart_dnsmasq
@@ -330,17 +330,17 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
 1.  Create the script:
 
-    ``` bash { .mono-title title="Debian Servers:  /usr/local/bin/" linenums="1" }
+    ``` bash { .mono-title title="Debian Servers:  /usr/local/bin/" }
     sudo nano /usr/local/bin/gotify-ssh-alert.sh
     ```
 
-    ``` bash { .mono-title title="ZimaOS NAS:  /opt/bin/" linenums="1" }
+    ``` bash { .mono-title title="ZimaOS NAS:  /opt/bin/" }
     sudo nano /opt/bin/gotify-ssh-alert.sh  # (1)!
     ```
 
     1. Since **ZimaOS** is an immutable operating system, it is necessary to use the `/opt/bin/` directory. This ensures the script is not deleted after OS upgrades and / or system reboots.
 
-    ``` sh { .mono-title title="ASUS Router:  /jffs/scripts/" linenums="1" }
+    ``` sh { .mono-title title="ASUS Router:  /jffs/scripts/" }
     nano /jffs/scripts/gotify-ssh-alert.sh  # (1)!
     ```
 
@@ -352,7 +352,7 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
 2.  Paste the following code into the `nano` text editor:
 
-    ``` bash title="Linux Servers" linenums="1" hl_lines="9 10"
+    ``` bash title="Linux Servers"  hl_lines="9 10"
     --8<-- "gotify-ssh-alert.sh"
     ```
 
@@ -360,7 +360,7 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
     2. Replace the `TOKEN` and `URL` variables with your actual Gotify App token and URL.
     3. Send the `POST` request to Gotify.
 
-    ``` sh title="ASUS Router" linenums="1" hl_lines="8 9"
+    ``` sh title="ASUS Router"  hl_lines="8 9"
     --8<-- "gotify-ssh-alert-router.sh"
     ```
 
@@ -371,17 +371,17 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
 3.  Set restrictive permissions, allow execution, and ensure `root` ownership of the `gotify-ssh-alert.sh` file:
 
-    ``` bash title="Debian Servers" linenums="1"
+    ``` bash title="Debian Servers" 
     sudo chmod 700 /usr/local/bin/gotify-ssh-alert.sh
     sudo chown root:root /usr/local/bin/gotify-ssh-alert.sh
     ```
 
-    ``` bash title="ZimaOS NAS" linenums="1"
+    ``` bash title="ZimaOS NAS" 
     sudo chmod 700 /opt/bin/gotify-ssh-alert.sh
     sudo chown root:root /opt/bin/gotify-ssh-alert.sh
     ```
 
-    ``` sh title="ASUS Router" linenums="1"
+    ``` sh title="ASUS Router" 
     chmod +x /jffs/scripts/gotify-ssh-alert.sh  # (1)!
     ```
 
@@ -389,19 +389,19 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 
 4.  Edit the respective configuration files:
 
-    ``` bash { .mono-title title="Debian Servers:  /etc/pam.d/sshd" linenums="1" }
+    ``` bash { .mono-title title="Debian Servers:  /etc/pam.d/sshd" }
     session     optional     pam_exec.so     /usr/local/bin/gotify-ssh-alert.sh  # (1)!
     ```
 
     1. Add line to `/etc/pam.d/sshd` after the existing "session" lines.
 
-    ``` bash { .mono-title title="ZimaOS NAS:  /etc/pam.d/sshd" linenums="1" }
+    ``` bash { .mono-title title="ZimaOS NAS:  /etc/pam.d/sshd" }
     session     optional     /lib/security/pam_exec.so     /opt/bin/gotify-ssh-alert.sh  # (1)!
     ```
 
     1. Add line to `/etc/pam.d/sshd` after the existing "session" lines.  
 
-    ``` sh { .mono-title title="ASUS Router:  /jffs/configs/profile.add" linenums="1" }
+    ``` sh { .mono-title title="ASUS Router:  /jffs/configs/profile.add" }
     /jffs/scripts/gotify-ssh-alert.sh &  # (1)!
     ```
 
@@ -421,7 +421,7 @@ A simple server for sending and receiving messages in real-time per WebSocket. _
 5.  Enter your unique app token in the **"Application Token"** field.
 6.  Enter your Gotify server address in the **"Server URL"** field.
 
-    ``` text linenums="1"
+    ``` text 
     https://gotify.rac3r4life.online
     ```
 
@@ -441,13 +441,13 @@ The ZimaOS module, [Zima Cron](http://storage-server.internal/modules/cron/index
 
 1.  Create the custom script in the `/opt/scripts` directory:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo nano /opt/scripts/b2-appdata-bkp.sh
     ```
 
 2.  Paste the following code into the file:
 
-    ``` bash { .mono-title title="/opt/scripts/b2-appdata-bkp.sh" linenums="1" hl_lines="9 10" }
+    ``` bash { .mono-title title="/opt/scripts/b2-appdata-bkp.sh" hl_lines="9 10" }
     --8<-- "b2-appdata-bkp.sh"
     ```
 
@@ -462,7 +462,7 @@ The ZimaOS module, [Zima Cron](http://storage-server.internal/modules/cron/index
 
 3.  Set the execute permission:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo chmod +x /opt/scripts/b2-appdata-bkp.sh
     ```
 
@@ -472,13 +472,13 @@ The ZimaOS module, [Zima Cron](http://storage-server.internal/modules/cron/index
 
 1.  Create the custom script in the `/opt/scripts` directory:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo nano /opt/scripts/b2-immich-bkp.sh
     ```
 
 2.  Paste the following code into the file:
 
-    ``` bash { .mono-title title="/opt/scripts/b2-immich-bkp.sh" linenums="1" hl_lines="9 10" }
+    ``` bash { .mono-title title="/opt/scripts/b2-immich-bkp.sh" hl_lines="9 10" }
     --8<-- "b2-immich-bkp.sh"
     ```
 
@@ -493,7 +493,7 @@ The ZimaOS module, [Zima Cron](http://storage-server.internal/modules/cron/index
 
 3.  Set the execute permission:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo chmod +x /opt/scripts/b2-immich-bkp.sh
     ```
 
@@ -503,13 +503,13 @@ The ZimaOS module, [Zima Cron](http://storage-server.internal/modules/cron/index
 
 1.  Create the custom script in the `/opt/scripts` directory:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo nano /opt/scripts/b2-backup-bkp.sh
     ```
 
 2.  Paste the following code into the file:
 
-    ``` bash { .mono-title title="/opt/scripts/b2-backup-bkp.sh" linenums="1" hl_lines="9 10" }
+    ``` bash { .mono-title title="/opt/scripts/b2-backup-bkp.sh" hl_lines="9 10" }
     --8<-- "b2-backup-bkp.sh"
     ```
 
@@ -524,7 +524,7 @@ The ZimaOS module, [Zima Cron](http://storage-server.internal/modules/cron/index
 
 3.  Set the execute permission:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo chmod +x /opt/scripts/b2-backup-bkp.sh
     ```
 
@@ -534,19 +534,19 @@ The ZimaOS module, [Zima Cron](http://storage-server.internal/modules/cron/index
 
 1.  Create the custom script in the `/opt/scripts` directory:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo nano /opt/scripts/docker-cleanup.sh
     ```
 
 2.  Paste the following code into the file:
 
-    ``` bash { .mono-title title="/opt/scripts/docker-cleanup.sh" linenums="1" hl_lines="3 4" }
+    ``` bash { .mono-title title="/opt/scripts/docker-cleanup.sh" hl_lines="3 4" }
     --8<-- "docker-cleanup_zima.sh"
     ```
 
 3.  Set the execute permission:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo chmod +x /opt/scripts/docker-cleanup.sh
     ```
 
@@ -556,13 +556,13 @@ The ZimaOS module, [Zima Cron](http://storage-server.internal/modules/cron/index
 
 1.  Create the custom script in the `/opt/scripts` directory:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo nano /opt/scripts/tmp-cleanup.sh
     ```
 
 2.  Paste the following code into the file:
 
-    ``` bash { .mono-title title="/opt/scripts/tmp-cleanup.sh" linenums="1" hl_lines="4 5" }
+    ``` bash { .mono-title title="/opt/scripts/tmp-cleanup.sh" hl_lines="4 5" }
     --8<-- "code/bash/tmp-cleanup_zima.sh"
     ```
 
@@ -570,7 +570,7 @@ The ZimaOS module, [Zima Cron](http://storage-server.internal/modules/cron/index
 
 3.  Set the execute permission:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo chmod +x /opt/scripts/tmp-cleanup.sh
     ```
 

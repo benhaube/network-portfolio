@@ -106,7 +106,7 @@ Syncthing is a continuous file synchronization program. It synchronizes files be
 
 :    :brands-fedora:&ensp;Fedora / RHEL
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo dnf install -y syncthing
     sudo systemctl enable syncthing@bhaube.service
     sudo systemctl start syncthing@bhaube.service
@@ -114,7 +114,7 @@ Syncthing is a continuous file synchronization program. It synchronizes files be
 
 :    :brands-debian:&ensp;Debian 13 _(trixie)_
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo apt install -y syncthing
     sudo systemctl enable syncthing@server-admin.service
     sudo systemctl start syncthing@server-admin.service
@@ -122,7 +122,7 @@ Syncthing is a continuous file synchronization program. It synchronizes files be
 
 :    :services-zimaos:&ensp;ZimaOS
 
-    ``` bash linenums="1"
+    ``` bash 
     docker compose up -d
     ```
 
@@ -132,6 +132,6 @@ Syncthing is a continuous file synchronization program. It synchronizes files be
 
 ### :symbols-file-code-corner:&ensp;Docker Compose File
 
-``` yaml { .mono-title title="../AppData/dockge/stacks/syncthing/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="../AppData/dockge/stacks/syncthing/compose.yaml" }
 --8<-- "syncthing-zima.yml"
 ```

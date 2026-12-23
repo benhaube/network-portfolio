@@ -25,7 +25,7 @@ The `unattended-upgrades` service is enabled for critical bug fixes and CVE patc
 
 To update Debian packages manually with the `apt` package manager use the following command:
 
-``` bash linenums="1"
+``` bash 
 sudo apt update && sudo apt upgrade
 ```
 
@@ -110,19 +110,19 @@ The Starship terminal prompt is a cross-platform, cross-shell application that r
 
 1.  Install the latest Starship version:
 
-    ``` bash linenums="1"
+    ``` bash 
     curl -sS https://starship.rs/install.sh | sh
     ```
 
 2.  Add init script to shell's config file:
 
-    ``` bash linenums="1"
+    ``` bash 
     eval "$(starship init bash)"
     ```
 
 3.  Place the custom config file in the `~/.config` directory:
 
-    ``` toml { .mono-title title="~/.config/starship.toml" linenums="1" }
+    ``` toml { .mono-title title="~/.config/starship.toml" }
     --8<-- "starship-raspi.toml"
     ```
 
@@ -191,14 +191,14 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 
 1.  Install the JSON parsing library dependency:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo apt update
     sudo apt install libyyjson0
     ```
 
 2.  Download the `fastfetch-install.sh` script from my [GitHub](https://github.com/benhaube/fastfetch-login-preset){ external-link } repository:
 
-    ``` bash linenums="1"
+    ``` bash 
     curl -fsSLO https://raw.githubusercontent.com/benhaube/fastfetch-login-preset/refs/heads/master/fastfetch-install.sh
     ```
 
@@ -216,13 +216,13 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 
 5.  Copy the `login.jsonc` preset file into the presets directory:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo cp login.jsonc /usr/share/fastfetch/presets
     ```
 
 6.  Add the `fastfetch` command to the `~/.bashrc` file:
 
-    ``` bash linenums="1"
+    ``` bash 
     echo "" && fastfetch -c login  # (1)!
     ```
 
@@ -276,7 +276,7 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 
 #### Fastfetch Preset File
 
-``` json { .mono-title title="/usr/share/fastfetch/presets/login.jsonc" linenums="1" }
+``` json { .mono-title title="/usr/share/fastfetch/presets/login.jsonc" }
 --8<-- "fastfetch-login-pi-server.jsonc"
 ```
 

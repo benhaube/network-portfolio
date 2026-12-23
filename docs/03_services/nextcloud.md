@@ -62,6 +62,6 @@ Self-hosted cloud storage and collaboration platform.
 
 ## :symbols-settings:&ensp;Configuration
 
-``` yaml { .mono-title title="compose.yml" linenums="1" }
+``` yaml { .mono-title title="compose.yml" }
 --8<-- "nextcloud.yml"
 ```

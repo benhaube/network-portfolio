@@ -42,14 +42,14 @@ The first step is to install the OpenSSL package, providing the tools necessary 
 
     **Debian / Ubuntu**&emsp;![Debian package version](https://img.shields.io/debian/v/openssl/stable?label=openssl&color=A81D33){ style='vertical-align: middle;' }
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo apt update
     sudo apt install openssl
     ```
 
     **Fedora / RHEL**&emsp;![Fedora package version](https://img.shields.io/fedora/v/openssl/koji?label=openssl&color=51A2DA){ style='vertical-align: middle;' }
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo yum install openssl
     # or 
     sudo dnf install openssl
@@ -61,7 +61,7 @@ After installing OpenSSL, next we need to generate a private key. Private keys a
 
 1.  Use the following command to generate a new 2048-bit RSA private key:
 
-    ``` bash linenums="1"
+    ``` bash 
     openssl genrsa -out <example.key> 2048  # (1)!
     ```
 
@@ -73,7 +73,7 @@ Now that we have a private key, we need to create a Certificate Signing Request.
 
 1.  Use the following command to create the CSR:
 
-    ``` bash linenums="1"
+    ``` bash 
     openssl req -new -key <example.key> -out <example.csr>  # (1)!
     ```
 
@@ -85,7 +85,7 @@ Now that we have the private key and the CSR we have the pieces we need to gener
 
 1.  Use the following command to generate a self-signed certificate:
 
-    ``` bash linenums="1"
+    ``` bash 
     openssl x509 -req -days 365 -in <example.csr> -signkey <example.key> -out <example.crt>  # (1)!
     ```
 

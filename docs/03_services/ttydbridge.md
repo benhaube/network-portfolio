@@ -63,7 +63,7 @@ A "bridge" to the host environment, allowing you to easily use the host terminal
 
 ## :symbols-settings:&ensp;Configuration
 
-``` yaml { .mono-title title="~/.casaos/apps/ttydbridge/docker-compose.yml" linenums="1" }
+``` yaml { .mono-title title="~/.casaos/apps/ttydbridge/docker-compose.yml" }
 --8<-- "ttydBridge.yml"
 ```
 

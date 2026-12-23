@@ -60,7 +60,7 @@ A web-based network traffic monitoring application released under GPLv3. It is t
 
 ## :symbols-settings:&ensp;Configuration
 
-``` yaml { .mono-title title="~/.casaos/apps/ntopng/docker-compose.yml" linenums="1" }
+``` yaml { .mono-title title="~/.casaos/apps/ntopng/docker-compose.yml" }
 --8<-- "ntopng.yml"
 ```
 

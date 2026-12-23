@@ -83,7 +83,7 @@ A self-hosted, real-time port monitoring and discovery tool.
 
 #### Pi 4B Server
 
-``` yaml { .mono-title title="/opt/stacks/portracker/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="/opt/stacks/portracker/compose.yaml" }
 --8<-- "portracker-pi-4b.yml"
 ```
 
@@ -98,6 +98,6 @@ A self-hosted, real-time port monitoring and discovery tool.
 
 #### ZimaOS NAS
 
-``` yaml { .mono-title title="../AppData/dockge/stacks/portracker/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="../AppData/dockge/stacks/portracker/compose.yaml" }
 --8<-- "portracker-zima.yml"
 ```

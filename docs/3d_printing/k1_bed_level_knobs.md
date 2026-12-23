@@ -112,11 +112,11 @@ _Fine Tune Your Bed Level_
 
     **Option 2:** Add this to `printer.cfg`
 
-    ``` cfg title="K1 / K1C / K1SE" linenums="1"
+    ``` cfg title="K1 / K1C / K1SE" 
     --8<-- "screw-tilt-k1.cfg"
     ```
 
-    ``` cfg title="K1 MAX" linenums="1"
+    ``` cfg title="K1 MAX" 
     --8<-- "screw-tilt-k1max.cfg"
     ```
 

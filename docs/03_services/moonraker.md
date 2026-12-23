@@ -71,7 +71,7 @@ Moonraker is a Python 3 based web server that exposes APIs with which client app
 
 ### :symbols-monitor-arrow-down-corner:&ensp;Install
 
-``` bash title="Setup Creality Helper Script" linenums="1"
+``` bash title="Setup Creality Helper Script" 
 --8<-- "install-helper-script.sh"
 ```
 
@@ -81,7 +81,7 @@ Moonraker is a Python 3 based web server that exposes APIs with which client app
 
 ### :symbols-file-cog:&ensp;Config File
 
-``` ini { .mono-title title="/usr/data/printer_data/config/moonraker.cfg" linenums="1" }
+``` ini { .mono-title title="/usr/data/printer_data/config/moonraker.cfg" }
 --8<-- "moonraker.cfg"
 ```
 

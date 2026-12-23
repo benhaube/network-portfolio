@@ -57,7 +57,7 @@ _Immich Slideshow for Nest Hub_
 
 ### :symbols-file-code-corner:&ensp;Photo Cleaning Script
 
-``` javascript title="Javascript" linenums="1"
+``` javascript title="Javascript" 
 --8<-- "code/clean-google-photos.js"
 ```
 
@@ -69,7 +69,7 @@ _Immich Slideshow for Nest Hub_
 
 Add these services to your existing Immich stack or a new stack.
 
-``` yaml { .mono-title title="compose.yml" linenums="1" }
+``` yaml { .mono-title title="compose.yml" }
 --8<-- "code/yaml/immich-frame.yaml"
 ```
 
@@ -82,7 +82,7 @@ Add these services to your existing Immich stack or a new stack.
 
 Place this in the same folder as your docker-compose file.
 
-``` json { .mono-title title="config.json" linenums="1" }
+``` json { .mono-title title="config.json" }
 --8<-- "code/config/immich-frame-config.json"
 ```
 
@@ -103,6 +103,6 @@ Install "DashCast" add-on in [Home Assistant](../03_services/home_assistant.md).
 
 **Automation YAML:**
 
-``` yaml { .mono-title title="/home-assistant-container/automations.yaml" linenums="1" }
+``` yaml { .mono-title title="/home-assistant-container/automations.yaml" }
 --8<-- "code/yaml/ha-automations.yaml"
 ```

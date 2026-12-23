@@ -78,26 +78,26 @@ Samba is an open-source software suite that has, since 1992, provided file and p
 
 ### :symbols-server:&ensp;Pi 4B Server
 
-``` linuxconfig { .mono-title title="/etc/samba/smb.conf" linenums="1" }
+``` linuxconfig { .mono-title title="/etc/samba/smb.conf" }
 --8<-- "smb-pi-4b.conf"
 ```
 
 ### :symbols-server-nas:&ensp;ZimaOS NAS
 
-``` linuxconfig { .mono-title title="/etc/samba/smb.conf" linenums="1" }
+``` linuxconfig { .mono-title title="/etc/samba/smb.conf" }
 --8<-- "smb-zima.conf"
 ```
 
 #### User Configuration Files
 
-``` linuxconfig { .mono-title title="/etc/samba/casa.admin.conf" linenums="1" }
+``` linuxconfig { .mono-title title="/etc/samba/casa.admin.conf" }
 --8<-- "casa.admin.conf"
 ```
 
-``` linuxconfig { .mono-title title="/etc/samba/casa.bhaube.conf" linenums="1" }
+``` linuxconfig { .mono-title title="/etc/samba/casa.bhaube.conf" }
 --8<-- "casa.bhaube.conf"
 ```
 
-``` linuxconfig { .mono-title title="/etc/samba/casa.rpereira.conf" linenums="1" }    
+``` linuxconfig { .mono-title title="/etc/samba/casa.rpereira.conf" }    
 --8<-- "casa.rpereira.conf"
 ```

@@ -169,7 +169,7 @@ The `/home` directory backed up every weekday at **23:00 UTC** to [ZimaOS NAS](z
 
 1.  Place `home-bkp-nas.sh` in the `~/.local/bin` directory.
 
-    ``` bash { .mono-title title="~/.local/bin/home-bkp-nas.sh" linenums="1" hl_lines="6 12 13 43" }
+    ``` bash { .mono-title title="~/.local/bin/home-bkp-nas.sh" hl_lines="6 12 13 43" }
     --8<-- "home-bkp-nas.sh"
     ```
 
@@ -178,7 +178,7 @@ The `/home` directory backed up every weekday at **23:00 UTC** to [ZimaOS NAS](z
 
 2.  Place `.bkp-exclude-nas` in the home _(`~/`)_ directory.
 
-    ``` kconfig { .mono-title title="~/.bkp-exclude-nas" linenums="1" }
+    ``` kconfig { .mono-title title="~/.bkp-exclude-nas" }
     --8<-- "bkp-exclude-nas"
     ```
 
@@ -186,23 +186,23 @@ The `/home` directory backed up every weekday at **23:00 UTC** to [ZimaOS NAS](z
 4.  Run the command `#!bash touch ~/.var/log/backup_log.log` to create the empty log file.
 5.  Place `home-backup` in the `/etc/logrotate.d/` directory.
 
-    ``` nginx { .mono-title title="/etc/logrotate.d/home-backup" linenums="1" }
+    ``` nginx { .mono-title title="/etc/logrotate.d/home-backup" }
     --8<-- "logrotate-home-backup"
     ```
 
 6.  Place `home-bkp-nas.timer` and `home-bkp-nas.service` in the `~/.config/systemd/user/` directory.
 
-    ``` systemd { .mono-title title="~/.config/systemd/user/home-bkp-nas.timer" linenums="1" }
+    ``` systemd { .mono-title title="~/.config/systemd/user/home-bkp-nas.timer" }
     --8<-- "home-bkp-nas.timer"
     ```
 
-    ``` systemd { .mono-title title="~/.config/systemd/user/home-bkp-nas.service" linenums="1" }
+    ``` systemd { .mono-title title="~/.config/systemd/user/home-bkp-nas.service" }
     --8<-- "home-bkp-nas.service"
     ```
 
 7.  Run the following commands to reload the systemd daemons and enable the timer:
 
-    ``` bash linenums="1"
+    ``` bash 
     systemctl --user daemon-reload
     systemctl --user enable home-bkp-nas.timer
     ```
@@ -237,7 +237,7 @@ The Starship terminal prompt is a cross-platform, cross-shell application that r
 
         The below command uses `--nogpgcheck` because it must fetch the package repo from the origin server. Once the keys are installed all further packages installed from Terra will be verified against the key. If preferable, you can download and inspect the RPMs yourself first.
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release terra-gpg-keys
     ```
 
@@ -250,13 +250,13 @@ The Starship terminal prompt is a cross-platform, cross-shell application that r
 
 3.  Add init script to shell's config file:
 
-    ``` bash linenums="1"
+    ``` bash 
     eval "$(starship init bash)"
     ```
 
 4.  Place the custom config file in the `~/.config` directory:
 
-    ``` toml { .mono-title title="~/.config/starship.toml" linenums="1" }
+    ``` toml { .mono-title title="~/.config/starship.toml" }
     --8<-- "starship-desktop.toml"
     ```
 
@@ -275,20 +275,20 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 
 1.  Install Fastfetch:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo dnf upgrade
     sudo dnf install fastfetch
     ```
 
 2.  Copy the `login.jsonc` preset file into the presets directory:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo cp login.jsonc /usr/share/fastfetch/presets
     ```
 
 3.  Add the `fastfetch` command to the `~/.bashrc.d/env` file:
 
-    ``` bash linenums="1"
+    ``` bash 
     echo "" && fastfetch -c login # (1)!
     ```
 
@@ -296,7 +296,7 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 
 #### Fastfetch Preset File
 
-``` json { .mono-title title="/usr/share/fastfetch/presets/login.jsonc" linenums="1" }
+``` json { .mono-title title="/usr/share/fastfetch/presets/login.jsonc" }
 --8<-- "fastfetch-login-desktop.jsonc"
 ```
 

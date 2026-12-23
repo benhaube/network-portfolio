@@ -72,13 +72,13 @@ A networking service that automatically maps a static domain name _(FQDN)_ to a 
 
 1.  Create a script on the router in the `/jffs/scripts` directory to update the IP every time it changes:
 
-    ``` sh linenums="1"
+    ``` sh 
     nano /jffs/scripts/ddns-start
     ```
 
 2.  Paste this code into the file, then save and close.
 
-    ``` sh { .mono-title title="/jffs/scripts/ddns-start" linenums="1" hl_lines="5 13 14" }
+    ``` sh { .mono-title title="/jffs/scripts/ddns-start" hl_lines="5 13 14" }
     --8<-- "ddns-start.sh"
     ```
 
@@ -92,7 +92,7 @@ A networking service that automatically maps a static domain name _(FQDN)_ to a 
 
 3.  Make the script executable:
 
-    ``` sh linenums="1"
+    ``` sh 
     chmod +x /jffs/scripts/ddns-start
     ```
 
@@ -107,13 +107,13 @@ A networking service that automatically maps a static domain name _(FQDN)_ to a 
 
 1.  Install the `certbot` package on a separate PC:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo dnf install -y certbot
     ```
 
 2.  Create the two shell scripts needed to obtain the Certbot validation record and transfer the TLS certificate / key to the router:
 
-    ``` bash { .mono-title title="auth_hook.sh" linenums="1" hl_lines="5" }
+    ``` bash { .mono-title title="auth_hook.sh" hl_lines="5" }
     --8<-- "auth_hook.sh"
     ```
 
@@ -125,13 +125,13 @@ A networking service that automatically maps a static domain name _(FQDN)_ to a 
 
     2.  The validation string provided by Certbot.
 
-    ``` bash { .mono-title title="deploy_cert.sh" linenums="1" hl_lines="3 4" }
+    ``` bash { .mono-title title="deploy_cert.sh" hl_lines="3 4" }
     --8<-- "deploy_cert.sh"
     ```
 
     1.    You may need to install the SFTP server on the router with Entware using the following command:
 
-        ``` sh linenums="1"
+        ``` sh 
         opkg install openssh-sftp-server
         ```
 
@@ -139,13 +139,13 @@ A networking service that automatically maps a static domain name _(FQDN)_ to a 
 
 3.  Set restrictive permissions, so only the `root` user can read, write, and execute the scripts:
 
-    ``` bash linenums="1"
+    ``` bash 
     chmod 700 auth_hook.sh deploy_cert.sh
     ```
 
 4.  Run the Certbot command to get the TLS certificate from Lets Encrypt:
 
-    ``` bash linenums="1"
+    ``` bash 
     # Obtain superuser permissions
     sudo -i
 

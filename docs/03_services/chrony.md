@@ -66,12 +66,12 @@ A versatile implementation of the Network Time Protocol. It can synchronize the 
 
 ### :symbols-server:&ensp;Server
 
-``` nt { .mono-title title="/opt/share/ntpmerlin.d/chrony.conf" linenums="1" }
+``` nt { .mono-title title="/opt/share/ntpmerlin.d/chrony.conf" }
 --8<-- "chrony.conf"
 ```
 
 ### :symbols-monitor-smartphone:&ensp;Clients
 
-``` nt { .mono-title title="/etc/chrony.conf" linenums="1" }
+``` nt { .mono-title title="/etc/chrony.conf" }
 --8<-- "chrony-client.conf"
 ```

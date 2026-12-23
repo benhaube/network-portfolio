@@ -47,7 +47,7 @@ To complete this tutorial you will need the following packages:
 
 You can simply use the command below if you only need to do one icon, but if you have several icons _(or just want to have an easy way to do it in the future)_ you can follow the instructions to define a function.
 
-``` bash { .wrap-code linenums="1" }
+``` bash { .wrap-code }
 cat <your-icon>.svg | node -e "const fs = require('fs'); console.log('data:image/svg+xml;charset=utf-8,' + encodeURIComponent(fs.readFileSync(0, 'utf-8')))"
 ```
 
@@ -63,7 +63,7 @@ If you want to handle the color and size adjustments without even opening a text
 
 Here is a one-liner that injects a green hex code and a `48px x 48px` size into your standard `icon.svg` and outputs the final data URI:
 
-``` bash { .wrap-code linenums="1" }
+``` bash { .wrap-code }
 cat icon.svg | sed 's/<svg/<svg fill="%2310B981" width="48" height="48"/g' | node -e "const fs = require('fs'); console.log('data:image/svg+xml;charset=utf-8,' + encodeURIComponent(fs.readFileSync(0, 'utf-8')))"
 ```
 
@@ -75,13 +75,13 @@ This is the perfect use case for a shell alias / function. On Linux we can easil
 
 1.  Open your terminal profile configuration _(usually `~/.bashrc` if you are using Bash, or `~/.zshrc` if you are using Zsh)_ in your preferred editor:
 
-    ``` bash linenums="1"
+    ``` bash 
     nano ~/.bashrc
     ```
 
 2.  Scroll to the bottom of the file and paste this block:
 
-    ``` bash linenums="1"
+    ``` bash 
     svg2uri() {
       # (1)!
       node -e "const fs = require('fs'); console.log('data:image/svg+xml;charset=utf-8,' + encodeURIComponent(fs.readFileSync(0, 'utf-8').trim()))"
@@ -102,7 +102,7 @@ This is the perfect use case for a shell alias / function. On Linux we can easil
 
 4.  Reload the Bash configuration:
 
-    ``` bash linenums="1"
+    ``` bash 
     source ~/.bashrc
     ```
 
@@ -112,13 +112,13 @@ Now you can pipe any SVG directly into your new command.
 
 1.  If you just want the raw conversion:
 
-    ``` bash linenums="1"
+    ``` bash 
     cat icon.svg | svg2uri
     ```
 
 2.  Or, if you want to use the `sed` trick I mentioned above to inject a color or change size before it gets encoded, you can just chain them together:
 
-    ``` bash linenums="1"
+    ``` bash 
     cat icon.svg | sed 's/<svg/<svg fill="%2310B981" width="48" height="48"/g' | svg2uri
     ```
 
@@ -128,7 +128,7 @@ If you want to skip highlighting and copying the terminal output altogether, you
 
 1.  On Linux you have either `xclip` _(X11)_ or `wl-copy` _(Wayland)_ available:
 
-    ``` bash linenums="1"
+    ``` bash 
     cat icon.svg | svg2uri | wl-copy  # (1)! 
     cat icon.svg | svg2uri | xclip -selection clipboard  # (2)!
     ```
@@ -142,11 +142,11 @@ If you want to skip highlighting and copying the terminal output altogether, you
 
 Once you have your generated string, you can drop it directly into your code:
 
-``` html title="Example: HTML" linenums="1" 
+``` html title="Example: HTML"  
 <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D..." alt="My Icon" />
 ```
 
-``` css title="Example: CSS" linenums="1"
+``` css title="Example: CSS" 
 .my-icon {
   background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D...");
 }
@@ -160,13 +160,13 @@ In addition to the function that converts an SVG's XML text into a URI, I have a
 
 1.  Open your terminal profile configuration _(usually `~/.bashrc` if you are using Bash, or `~/.zshrc` if you are using Zsh)_ in your preferred editor:
 
-    ``` bash linenums="1"
+    ``` bash 
     nano ~/.bashrc
     ```
 
 2.  Scroll to the bottom of the file and paste this block:
 
-    ``` bash linenums="1"
+    ``` bash 
     svg2b64() {
       printf 'data:image/svg+xml;base64,%s\n' "$(base64 -w 0 "$@")"
     }
@@ -180,7 +180,7 @@ In addition to the function that converts an SVG's XML text into a URI, I have a
 
 4.  Reload the Bash configuration:
 
-    ``` bash linenums="1"
+    ``` bash 
     source ~/.bashrc
     ```
 

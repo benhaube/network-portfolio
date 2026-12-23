@@ -120,7 +120,7 @@ Provides secure encrypted communications between two untrusted hosts over an ins
 
 1.  Make the required changes to the SSH config file:
 
-    ``` nt { .mono-title title="/etc/ssh/sshd_config" linenums="1" }
+    ``` nt { .mono-title title="/etc/ssh/sshd_config" }
     --8<-- "sshd_config"
     ```
 
@@ -128,7 +128,7 @@ Provides secure encrypted communications between two untrusted hosts over an ins
 
 2.  Restart the SSH service for the change to take effect:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo systemctl restart sshd
     ```
 
@@ -136,7 +136,7 @@ Provides secure encrypted communications between two untrusted hosts over an ins
 
 1.  Paste this ASCII message into the banner file:
 
-    ``` text { .mono-title title="/etc/issue.net" linenums="1" }
+    ``` text { .mono-title title="/etc/issue.net" }
     --8<-- "issue.net"
     ```
 
@@ -148,25 +148,25 @@ Provides secure encrypted communications between two untrusted hosts over an ins
 
 1.  Run this command to clear MOTD file:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo truncate -s 0 /etc/motd
     ```
 
 2.  See what dynamic MOTD scripts exist:
 
-    ``` bash linenums="1"
+    ``` bash 
     ls -l /etc/update-motd.d/
     ```
 
 3.  Remove executable permission for unwanted scripts:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo chmod -x /etc/update-motd.d/SCRIPT_TO_REMOVE
     ```
 
 4.  To re-enable a script give it execute permission again:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo chmod +x /etc/update-motd.d/SCRIPT_TO_ENABLE
     ```
 
@@ -174,14 +174,14 @@ Provides secure encrypted communications between two untrusted hosts over an ins
 
 1.  Open the SSH config file with a text editor:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo nano /etc/ssh/sshd_config
     ```
 
 2.  Find the line, `PrintLastLog yes`, and change it to `PrintLastLog no`.
 3.  Restart the SSH service for the change to take effect:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo systemctl restart sshd
     ```
 
@@ -206,7 +206,7 @@ Provides secure encrypted communications between two untrusted hosts over an ins
 
 1.  Install the **flatpak** version of the Bitwarden desktop application from [Flathub](https://flathub.org/en/apps/com.bitwarden.desktop "Flathub &mdash; Bitwarden"){ external-link }
 
-    ``` bash linenums="1"
+    ``` bash 
     flatpak install -y com.bitwarden.desktop
     ```
 
@@ -214,7 +214,7 @@ Provides secure encrypted communications between two untrusted hosts over an ins
 3.  Make sure to enable **"Start automatically on login"** and **"Enable SSH agent"** in the Bitwarden application's settings.
 4.  Paste this line into the client's `~/.bashrc` file to enable the Bitwarden SSH key agent.
 
-    ``` bash linenums="1"
+    ``` bash 
     export SSH_AUTH_SOCK=/home/$USER/.var/app/com.bitwarden.desktop/data/.bitwarden-ssh-agent.sock
     ```
 
@@ -287,19 +287,19 @@ The flatpak version of the **Bitwarden** desktop client requires a custom policy
 
 1.  Create the `~/.ssh` directory:
 
-    ``` bash linenums="1"
+    ``` bash 
     mkdir -p ~/.ssh
     ```
 
 2.  Create the config file:
 
-    ``` bash linenums="1"
+    ``` bash 
     nano ~/.ssh/config
     ```
 
 3.  Paste the following into the config file:
 
-    ``` kconfig { .mono-title title="~/.ssh/config" linenums="1" }
+    ``` kconfig { .mono-title title="~/.ssh/config" }
     --8<-- "ssh-client-config"
     ```
 
@@ -313,7 +313,7 @@ The flatpak version of the **Bitwarden** desktop client requires a custom policy
 
 4.  Create the `IdentityFile` for all of the servers in the `~/.ssh` directory and paste in the public key.
 
-    ``` bash title="Example" linenums="1"
+    ``` bash title="Example" 
     nano ~/.ssh/[hostname].pub
     ```
 

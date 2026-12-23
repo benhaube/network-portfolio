@@ -70,6 +70,6 @@ Anti-virus security dashboard for ZimaOS with automatic disk discovery, scan pro
 
 ### :symbols-file-code-corner:&ensp;Docker Compose File
 
-``` yaml { .mono-title title="../AppData/dockge/stacks/clamav-dashboard/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="../AppData/dockge/stacks/clamav-dashboard/compose.yaml" }
 --8<-- "clamav-dashboard.yaml"
 ```

@@ -88,7 +88,7 @@ An open-source authoritative as well as recursive DNS server that can be used fo
 
 1. Use the following command to download and run the install script on each server:
 
-    ``` bash linenums="1"
+    ``` bash 
     curl -sSL https://download.technitium.com/dns/install.sh | sudo bash
     ```
 
@@ -163,14 +163,14 @@ The settings for both Technitium DNS server nodes are backed up in `.tar.gz` arc
 
 ### :symbols-file-cog:&ensp;Zone Files
 
-``` zone { .mono-title title="50.168.192.in-addr.arpa.zone" linenums="1" }
+``` zone { .mono-title title="50.168.192.in-addr.arpa.zone" }
 --8<-- "50.168.192.in-addr.arpa.zone"
 ```
 
-``` zone { .mono-title title="cluster-catalog.internal.zone" linenums="1" }
+``` zone { .mono-title title="cluster-catalog.internal.zone" }
 --8<-- "cluster-catalog.internal.zone"
 ```
 
-``` zone { .mono-title title="internal.zone" linenums="1" }
+``` zone { .mono-title title="internal.zone" }
 --8<-- "internal.zone"
 ```

@@ -119,18 +119,18 @@ Contains the command-line client for Cloudflare Tunnel, a tunneling daemon that 
 
 #### Debian Server
 
-``` yaml { .mono-title title="/opt/stacks/cloudflared/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="/opt/stacks/cloudflared/compose.yaml" }
 --8<-- "cloudflared-debian-vm.yaml"
 ```
 
 #### Pi 4B Server
 
-``` yaml { .mono-title title="/opt/stacks/cloudflared/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="/opt/stacks/cloudflared/compose.yaml" }
 --8<-- "cloudflared-pi-server.yml"
 ```
 
 #### ZimaOS NAS
 
-``` yaml { .mono-title title="../AppData/dockge/stacks/cloudflared/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="../AppData/dockge/stacks/cloudflared/compose.yaml" }
 --8<-- "code/yaml/cloudflared-zimaos-nas.yaml"
 ```

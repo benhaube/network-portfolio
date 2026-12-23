@@ -52,7 +52,7 @@ Synchronize configuration between multiple [Pi-hole](pi-hole.md#overview){ data-
 
 ## :symbols-settings:&ensp;Configuration
 
-``` yaml { .mono-title title="compose.yml" linenums="1" }
+``` yaml { .mono-title title="compose.yml" }
 --8<-- "nebula-sync.yml"
 ```
 

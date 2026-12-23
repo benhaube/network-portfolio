@@ -64,7 +64,7 @@ Lightweight, open-source Web server written in Go. Used as a _reverse-proxy_ for
 
 1.  Add the official Caddy repository.
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo apt install -y debian-keyring debian-archive-keyring apt-transport-https curl
     curl -1sLf 'https://dl.cloudsmith.io/public/caddy/stable/gpg.key' | sudo gpg --dearmor -o /usr/share/keyrings/caddy-stable-archive-keyring.gpg
     curl -1sLf 'https://dl.cloudsmith.io/public/caddy/stable/debian.deb.txt' | sudo tee /etc/apt/sources.list.d/caddy-stable.list
@@ -72,26 +72,26 @@ Lightweight, open-source Web server written in Go. Used as a _reverse-proxy_ for
 
 2.  Install the package.
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo apt update
     sudo apt install caddy
     ```
 
 3.  Edit the configuration.
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo nano /etc/caddy/Caddyfile
     ```
 
 4.  Apply configuration changes by reloading the Systemd service.
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo systemctl reload caddy
     ```
 
 ### :symbols-file-cog:&ensp;The 'Caddyfile'
 
-``` nginx { .mono-title title="/etc/caddy/Caddyfile" linenums="1" }
+``` nginx { .mono-title title="/etc/caddy/Caddyfile" }
 --8<-- "Caddyfile"
 ```
 

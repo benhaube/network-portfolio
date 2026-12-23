@@ -62,7 +62,7 @@ A free & open-source HTML5 network performance estimation tool.
 
 ### :symbols-file-code-corner:&ensp;Docker Compose file
 
-``` yaml { .mono-title title="../AppData/dockge/stacks/openspeedtest/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="../AppData/dockge/stacks/openspeedtest/compose.yaml" }
 --8<-- "openspeedtest.yml"
 ```
 

@@ -86,7 +86,7 @@ A fancy self-hosted service monitoring tool.
 
 ### :symbols-file-code-corner:&ensp;Docker Compose File
 
-``` yaml { .mono-title title="/opt/stacks/uptime-kuma/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="/opt/stacks/uptime-kuma/compose.yaml" }
 --8<-- "uptime-kuma.yml"
 ```
 

@@ -61,6 +61,6 @@ KRDP is a Remote Desktop Protocol server implementation for the KDE Plasma deskt
 
 ## :symbols-settings:&ensp;Configuration
 
-``` ini { .mono-title title="~/.config/krdpserverrc" linenums="1" }
+``` ini { .mono-title title="~/.config/krdpserverrc" }
 --8<-- "krdpserverrc"
 ```

@@ -87,6 +87,6 @@ Homebox is the inventory and organization system built for the home user! With a
 
     To generate a random string use the following command:
 
-    ``` bash linenums="1"
+    ``` bash 
     openssl rand -base64 48
     ```

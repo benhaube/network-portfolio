@@ -13,21 +13,21 @@ Automatic weekly updates for RPM packages, firmware, and Flatpak applications ar
 
 To update Fedora RPM packages manually with the CLI run the following commands:
 
-``` bash linenums="1"
+``` bash 
 sudo dnf upgrade -y --refresh --offline
 sudo dnf offline reboot -y
 ```
 
 To update firmware manually with the CLI run the following commands:
 
-``` bash linenums="1"
+``` bash 
 sudo fwupdmgr get-updates
 sudo fwupdmgr update
 ```
 
 To update Flatpak apps manually with the CLI run the following command:
 
-``` bash linenums="1"
+``` bash 
 flatpak update -y
 ```
 

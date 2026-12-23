@@ -17,7 +17,7 @@ Keeping your system up-to-date usually involves invoking multiple package manage
 
         The below command uses `--nogpgcheck` because it must fetch the package repo from the origin server. Once the keys are installed all further packages installed from Terra will be verified against the key. If preferable, you can download and inspect the RPMs yourself first.
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo dnf install --nogpgcheck --repofrompath 'terra,https://repos.fyralabs.com/terra$releasever' terra-release terra-gpg-keys
     ```
 

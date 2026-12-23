@@ -34,7 +34,7 @@ In order to send email notifications from a headless server we need to install t
 
     ![msmtp package version](https://img.shields.io/debian/v/msmtp/stable?label=msmtp&color=A81D33){ style='vertical-align: middle;' }
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo apt install msmtp
     ```
 
@@ -42,7 +42,7 @@ In order to send email notifications from a headless server we need to install t
 
     ![msmtp package version](https://img.shields.io/fedora/v/msmtp/koji?label=msmtp&color=51A2DA){ style='vertical-align: middle;' }
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo dnf install msmtp
     ```
 
@@ -52,13 +52,13 @@ Now we need to create the configuration file for `msmtp` so that it can log into
 
 1.  Using the text editor of your choice _(e.g., nano)_, create a configuration file, `/etc/msmtprc`:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo nano /etc/msmtprc
     ```
 
 2.  Paste the following into the configuration file:
 
-    ``` bash { .mono-title title="/etc/msmtprc" linenums="1" hl_lines="11 13-14" }
+    ``` bash { .mono-title title="/etc/msmtprc" hl_lines="11 13-14" }
     --8<-- "msmtprc"
     ```
 
@@ -72,7 +72,7 @@ Now we need to create the configuration file for `msmtp` so that it can log into
     { .no-bullets }
 5.  Set restrictive permissions for the configuration file.
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo chmod 600 /etc/msmtprc
     sudo chown root:root /etc/msmtprc
     ```
@@ -83,7 +83,7 @@ Now we need to create the configuration file for `msmtp` so that it can log into
 
 6.  Create the hidden file containing the app password for your email login in the **root** user's home directory.
 
-    ``` bash { .wrap-code linenums="1" }
+    ``` bash { .wrap-code }
     read -s -p "Enter your Email App Password: " EMAIL_PASS && sudo bash -c "echo $EMAIL_PASS > /root/.email_app_password" && echo
     ```
 
@@ -99,7 +99,7 @@ Now we need to create the configuration file for `msmtp` so that it can log into
 
 7.  Set the required permissions for the `/root/.email_app_password` file. This is crucial for security, as this file contains the actual login credential.
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo chmod 600 /root/.email_app_password
     sudo chown root:root /root/.email_app_password
     ```
@@ -114,7 +114,7 @@ Now we need to create the configuration file for `msmtp` so that it can log into
 
 1.  Edit `/etc/pam.d/sshd` and add the following **after** the existing "session" lines:
 
-    ``` bash title="Edit File" linenums="1"
+    ``` bash title="Edit File" 
     sudo cp /etc/pam.d/sshd /etc/pam.d/sshd.bkp  # (1)! 
     sudo -e /etc/pam.d/sshd  # (2)!
     ```
@@ -122,7 +122,7 @@ Now we need to create the configuration file for `msmtp` so that it can log into
     1. Make a backup of the `/etc/pam.d/sshd` file to restore in case you break something.
     2. Command to edit PAM config file.
 
-    ``` bash title="Add to File" linenums="1"
+    ``` bash title="Add to File" 
     session     optional     pam_exec.so /usr/local/bin/ssh-login-notify.sh  # (1)!
     ```
 
@@ -134,7 +134,7 @@ Now we need to create the configuration file for `msmtp` so that it can log into
 
     The final file should look like this:
 
-    ``` desktop { .mono-title title="/etc/pam.d/sshd" linenums="1" hl_lines="26" }
+    ``` desktop { .mono-title title="/etc/pam.d/sshd" hl_lines="26" }
     --8<-- "pam-sshd"
     ```
 
@@ -150,13 +150,13 @@ Finally, it is time to create the shell script. The shell script is vital. It is
 
 1.  Create the shell script:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo nano /usr/local/bin/ssh-login-notify.sh
     ```
 
 2.  Paste the following into your script file, and replace `example@example.com` with the email address to which you would like the notifications to be sent.
 
-    ``` bash { .mono-title title="ssh-login-notify.sh" linenums="1" hl_lines="7" }
+    ``` bash { .mono-title title="ssh-login-notify.sh" hl_lines="7" }
     --8<-- "ssh-login-notify.sh"
     ```
 
@@ -169,7 +169,7 @@ Finally, it is time to create the shell script. The shell script is vital. It is
     { .no-bullets }
 4.  Give execute permission to the script:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo chmod +x /usr/local/bin/ssh-login-notify.sh  # (1)!
     ```
 
@@ -186,7 +186,7 @@ Finally, it is time to create the shell script. The shell script is vital. It is
 3.  If, for some reason, the email is not in your inbox, check your spam/junk folders.
 4.  If the email is not in your spam/junk folders, check the logs to see what went wrong.
 
-    ``` bash linenums="1"
+    ``` bash 
     journalctl -t msmtp
     ```
 
@@ -201,13 +201,13 @@ If you have a [Gotify](../03_services/gotify.md) instance, you can use it to sen
 1.  Open your Gotify Web-UI dashboard, create a new App named "SSH", and take note of the App token. We will paste the App token into the Bash script.
 2.  Create the shell script:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo nano /usr/local/bin/gotify-ssh-alert.sh
     ```
 
 3.  Paste the following code into your script file, and replace the variables `TOKEN` and `URL` with your actual Gotify App token and URL.
 
-    ``` bash { .mono-title title="gotify-ssh-alert.sh" linenums="1" hl_lines="9 10" }
+    ``` bash { .mono-title title="gotify-ssh-alert.sh" hl_lines="9 10" }
     --8<-- "gotify-ssh-alert.sh"
     ```
 
@@ -223,7 +223,7 @@ If you have a [Gotify](../03_services/gotify.md) instance, you can use it to sen
 5.  Set restrictive permissions, allow execution, and ensure `root` ownership of the `gotify-ssh-alert.sh` file:
     - This is an important security step because the script contains the secret token that authenticates with the Gotify server.
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo chmod 700 /usr/local/bin/gotify-ssh-alert.sh
     sudo chown root:root /usr/local/bin/gotify-ssh-alert.sh
     ```
@@ -231,7 +231,7 @@ If you have a [Gotify](../03_services/gotify.md) instance, you can use it to sen
 6.  Add this line to the `/etc/pam.d/sshd` file:
     - If you need help editing the configuration file... [:symbols-arrow-up:&thinsp;see the instructions above&thinsp;:symbols-arrow-up:](#enable-login-alerts-with-pam)
 
-    ``` bash linenums="1"
+    ``` bash 
     session     optional     pam_exec.so /usr/local/bin/gotify-ssh-alert.sh  # (1)!
     ```
 
@@ -268,13 +268,13 @@ If you have a [Gotify](../03_services/gotify.md) instance, you can use it to sen
 
     1. Open the configuration file in a text editor:
 
-        ``` bash linenums="1"
+        ``` bash 
         sudo nano /etc/apt/apt.conf.d/50unattended-upgrades
         ```
 
     2. Find _(or add)_ the `Sender` line and set it to your authorized email:
 
-        ``` bash linenums="1"
+        ``` bash 
         Unattended-Upgrade::Sender "your-authorized-email@domain.com";
         ```
 
@@ -287,12 +287,12 @@ If you have a [Gotify](../03_services/gotify.md) instance, you can use it to sen
 
     4. Restart the `unattended-upgrades` Systemd service:
 
-        ``` bash linenums="1"
+        ``` bash 
         sudo systemctl restart unattended-upgrades.service
         ```
 
     5. Test the fix:
 
-        ``` bash linenums="1"
+        ``` bash 
         sudo unattended-upgrade --dry-run --debug
         ```

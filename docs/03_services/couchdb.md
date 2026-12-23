@@ -80,12 +80,12 @@ Seamless multi-primary syncing database with an intuitive HTTP / JSON API, desig
 
 ### :symbols-file-code-corner:&ensp;Docker Compose File
 
-``` yaml { .mono-title title="../AppData/dockge/stacks/obsidian-livesync/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="../AppData/dockge/stacks/obsidian-livesync/compose.yaml" }
 --8<-- "code/yaml/couchdb.yml"
 ```
 
 ### :symbols-file-cog:&ensp;Config File
 
-``` ini { .mono-title title="../AppData/obsidian-livesync/data/local.ini" linenums="1" }
+``` ini { .mono-title title="../AppData/obsidian-livesync/data/local.ini" }
 --8<-- "code/config/couchdb-local.ini"
 ```

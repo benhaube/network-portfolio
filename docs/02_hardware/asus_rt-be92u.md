@@ -202,19 +202,19 @@ The `ChkWAN.sh` script can monitor the connection status of the WAN interface, a
 
 1.  Download the `ChkWAN.sh` script to the router and give it permission to execute:
 
-    ``` sh linenums="1"
+    ``` sh 
     curl --retry 3 "https://raw.githubusercontent.com/MartineauUK/Chk-WAN/master/ChkWAN.sh" -o "/jffs/scripts/ChkWAN.sh" && chmod 755 "/jffs/scripts/ChkWAN.sh"
     ```
 
 2.  Manually test the script with the default PING method, and the script will passively report the status, rather than proactively restart the WAN or reboot the router:
 
-    ``` sh linenums="1"
+    ``` sh 
     ./ChkWAN.sh noaction once nowait
     ```
 
 3.  Add the following code to the `wan-event` script contained in the `/jffs/scripts` directory:
 
-    ``` sh { .mono-title title="/jffs/scripts/wan-event" linenums="1" }
+    ``` sh { .mono-title title="/jffs/scripts/wan-event" }
     if [ "$2" == "connected" ]; then
       #  (1)!
       cru a WAN_Check "*/5 * * * * /jffs/scripts/ChkWAN.sh wan ping=9.9.9.9,149.112.112.112,8.8.8.8,1.1.1.1"
@@ -229,18 +229,18 @@ The `ChkWAN.sh` script can monitor the connection status of the WAN interface, a
 
 4.  Trigger the `wan-event` script to add the crontab entry:
 
-    ``` sh linenums="1"
+    ``` sh 
     sh /jffs/scripts/wan-event wan0 connected
     ```
 
 5.  Check the crontab for the `ChkWAN.sh` entry:
 
-    ``` sh linenums="1"
+    ``` sh 
     cru l
     ```
 
     You should see the following line in the crontab:
 
-    ``` text linenums="1"
+    ``` text 
     */5 * * * * /jffs/scripts/ChkWAN.sh wan ping=9.9.9.9,149.112.112.112,8.8.8.8,1.1.1.1 #WAN_Check#
     ```

@@ -96,7 +96,7 @@ A lightweight server monitoring hub with historical data, docker stats, and aler
 
 Run the following command in a terminal on a client machine to generate API tokens.
 
-``` bash linenums="1"
+``` bash 
 curl -X POST "http://pi-server.internal:8090/api/collections/users/auth-with-password" \
   -H "Content-Type: application/json" \
   -d '{"identity":"user@example.com","password":"your-password"}'  # (1)!
@@ -108,19 +108,19 @@ curl -X POST "http://pi-server.internal:8090/api/collections/users/auth-with-pas
 
 #### Pi 4B Server&ensp;_(Hub & Agent)_
 
-``` yaml { .mono-title title="/opt/stacks/beszel/docker-compose.yml" linenums="1" }
+``` yaml { .mono-title title="/opt/stacks/beszel/docker-compose.yml" }
 --8<-- "beszel-pi-4b.yaml"
 ```
 
 #### Debian Server
 
-``` yaml { .mono-title title="/opt/stacks/beszel-agent/docker-compose.yml" linenums="1" }
+``` yaml { .mono-title title="/opt/stacks/beszel-agent/docker-compose.yml" }
 --8<-- "beszel-debian-vm.yaml"
 ```
 
 #### ZimaOS NAS
 
-``` yaml { .mono-title title="../AppData/dockge/stacks/beszel-agent/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="../AppData/dockge/stacks/beszel-agent/compose.yaml" }
 --8<-- "beszel-zima.yaml"
 ```
 

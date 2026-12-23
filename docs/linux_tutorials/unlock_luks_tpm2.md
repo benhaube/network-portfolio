@@ -44,7 +44,7 @@ Your encrypted volume must be using **LUKS2** format.
 
     Check the **LUKS** version your encrypted volume is using with this command:
 
-    ``` bash linenums="1"
+    ``` bash 
     cryptsetup luksDump /dev/your_device
     ```
 
@@ -108,7 +108,7 @@ The `systemd-cryptenroll` command adds a new random key to one of your LUKS key 
 
 1.  Run the enrollment command as **root**.
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo systemd-cryptenroll --tpm2-device=auto --tpm2-pcrs=0+4+7+11 /dev/your_device
     ```
 
@@ -144,17 +144,17 @@ The `systemd-cryptenroll` command adds a new random key to one of your LUKS key 
 
 1.  Edit the `/etc/crypttab` file to tell the boot process to use the TPM2 device.
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo -e /etc/crypttab
     ```
 
 2.  Find the line for your LUKS volume and append `tpm2-device=auto` to the options field _(the fourth column)_.
 
-    ``` ini title="Before (Example)" linenums="1"
+    ``` ini title="Before (Example)" 
     luks-UUID-HERE UUID=... none luks
     ```
 
-    ``` ini title="After (Example)" linenums="1"
+    ``` ini title="After (Example)" 
     luks-UUID-HERE UUID=... none luks,tpm2-device=auto  
     ```
 
@@ -172,17 +172,17 @@ The `systemd-cryptenroll` command adds a new random key to one of your LUKS key 
 
 1.  Open `/etc/default/grub` with a text editor as a superuser. _(e.g., using `nano` or `vim`)_
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo nano /etc/default/grub
     ```
 
 2.  Find the line that starts with `GRUB_CMDLINE_LINUX_DEFAULT` or `GRUB_CMDLINE_LINUX` and append the new option inside the quotation marks, separated by a space from any existing parameters:
 
-    ``` ini title="Before (Example)" linenums="1"
+    ``` ini title="Before (Example)" 
     GRUB_CMDLINE_LINUX="quiet splash"
     ```
 
-    ``` ini title="After (Example)" linenums="1"
+    ``` ini title="After (Example)" 
     GRUB_CMDLINE_LINUX="quiet splash rd.luks.options=tpm2-device=auto"
     ```
 
@@ -204,13 +204,13 @@ The change you made in `/etc/default/grub` will not take effect until you regene
 
 :   :brands-debian:&ensp;For **Debian / Ubuntu** use `update-grub`:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo update-grub
     ```
 
 :   :brands-fedora:&ensp;For **Fedora / RHEL** use `grub2-mkconfig`:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo grub2-mkconfig -o /boot/grub/grub.cfg
     ```
 
@@ -220,7 +220,7 @@ The boot unlocking happens in the early boot stage **(initramfs / initrd)**, so 
 
 :   :brands-debian:&ensp;For **Debian / Ubuntu** use `dpkg-reconfigure` or `update-initramfs`:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo dpkg-reconfigure linux-image-<version>
     # or 
     sudo update-initramfs -u -k <version>
@@ -228,7 +228,7 @@ The boot unlocking happens in the early boot stage **(initramfs / initrd)**, so 
 
 :   :brands-fedora:&ensp;For **Fedora / RHEL** use `dracut` command:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo dracut -f
     ```
 
@@ -244,14 +244,14 @@ The boot unlocking happens in the early boot stage **(initramfs / initrd)**, so 
     :symbols-key-round:&ensp;**Backup Key**
     :    Always keep at least one regular passphrase or a **recovery key** for your LUKS volume as a backup. If the TPM fails, the UEFI is updated, or your boot configuration changes in a way that alters the PCR values, the TPM will not release the key.
 
-        ``` bash linenums="1"
+        ``` bash 
         sudo systemd-cryptenroll --recovery-key /dev/your_device
         ```
 
     :symbols-rectangle-ellipsis:&ensp;**TPM PIN**
     :    Using a **TPM PIN** in addition to the PCRs can mitigate some of these risks. This can be done by using the flag `--tpm2-with-pin=yes` with the enrollment command.
 
-        ``` bash linenums="1"
+        ``` bash 
         sudo systemd-cryptenroll --tpm2-device=auto --tpm2-pcrs=0+4+7+11 --tpm2-with-pin=yes /dev/your_device
         ```
 
@@ -260,7 +260,7 @@ The boot unlocking happens in the early boot stage **(initramfs / initrd)**, so 
     :symbols-eraser:&ensp;**Wiping the slot**
     :    If you update your firmware, kernel, or bootloader and the automatic unlock stops working, you will need to use your backup passphrase and then wipe and re-enroll the TPM key.
 
-        ``` bash linenums="1"
+        ``` bash 
         sudo systemd-cryptenroll --wipe-slot=tpm2 --tpm2-device=auto /dev/your_device
         sudo systemd-cryptenroll --tpm2-device=auto --tpm2-pcrs=0+4+7+11 /dev/your_device
         sudo dracut -f  # (1)! 

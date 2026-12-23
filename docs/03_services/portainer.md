@@ -89,16 +89,16 @@ A lightweight service delivery platform for containerized applications.
 
 ### Hub
 
-``` yaml title="Pi 4B Server" linenums="1"
+``` yaml title="Pi 4B Server" 
 --8<-- "portainer-pi-4b.yml"
 ```
 
 ### Agent
 
-``` yaml title="Pi Zero 2W Server" linenums="1"
+``` yaml title="Pi Zero 2W Server" 
 --8<-- "portainer-pi-zero.yml"
 ```
 
-``` yaml title="ZimaOS NAS" linenums="1"
+``` yaml title="ZimaOS NAS" 
 --8<-- "portainer-zima.yml"
 ```

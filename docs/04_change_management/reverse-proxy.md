@@ -75,7 +75,7 @@ _Domain Names for Local Services_
 
 ### Example Caddyfile
 
-``` nginx { .mono-title title="/etc/caddy/Caddyfile" linenums="1" }
+``` nginx { .mono-title title="/etc/caddy/Caddyfile" }
 # Immich Photo Server
 immich.internal {
     reverse_proxy [192.168.50.4]:2283

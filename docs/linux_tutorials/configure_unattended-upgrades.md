@@ -48,13 +48,13 @@ _Using Unattended-Upgrades_
 
 1.  Update the package index:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo apt update && sudo apt upgrade -y 
     ```
 
 2.  Install the `unattended-upgrades` package:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo apt install unattended-upgrades
     ```
 
@@ -70,7 +70,7 @@ There are two optional packages you can install to extend the functionality of `
     + Useful for servers that can tolerate scheduled downtime.
     + Works in conjunction with `Automatic-Reboot` configuration options.
 
-        ``` bash linenums="1"
+        ``` bash 
         sudo apt install apt-config-auto-update -y
         ```
 
@@ -80,7 +80,7 @@ There are two optional packages you can install to extend the functionality of `
     + Enables the `OnlyOnACPower` setting, skipping updates when on battery power.
     + Recommended for all portable devices, but not for desktop PCs and servers that have continuous AC power.
 
-        ``` bash linenums="1"
+        ``` bash 
         sudo apt install powermgmt-base -y
         ```
 
@@ -88,13 +88,13 @@ There are two optional packages you can install to extend the functionality of `
 
 1.  Run a 'dry-run' test to confirm the package is working and to see which origins are allowed:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo unattended-upgrades --dry-run --debug
     ```
 
 2.  Check the command output for allowed origins and to see what packages would have been updated:
 
-    ``` shell-session title="Expected Output" linenums="1"
+    ``` shell-session title="Expected Output" 
     Starting unattended upgrades script
     Allowed origins are: origin=Debian,codename=trixie,label=Debian, origin=Debian,codename=trixie,label=Debian-Security, origin=Debian,codename=trixie-security,label=Debian-Security
     Initial blacklist:
@@ -128,11 +128,11 @@ Instead of using cron jobs, the `unattended-upgrades` package relies on Systemd 
 
 1.  Check the status of `apt-daily.timer`:
 
-    ``` bash linenums="1"
+    ``` bash 
     systemctl status apt-daily.timer
     ```
 
-    ``` shell-session title="Expected Output" linenums="1"
+    ``` shell-session title="Expected Output" 
     ● apt-daily.timer - Daily apt download activities
          Loaded: loaded (/usr/lib/systemd/system/apt-daily.timer; enabled; preset: enabled)
          Active: active (waiting) since Fri 2026-01-23 12:44:18 EST; 3 months 23 days ago
@@ -145,11 +145,11 @@ Instead of using cron jobs, the `unattended-upgrades` package relies on Systemd 
 
 2.  Check the status of `apt-daily-upgrade.timer`:
 
-    ``` bash linenums="1"
+    ``` bash 
     systemctl status apt-daily-upgrade.timer
     ```
 
-    ``` shell-session title="Expected Output" linenums="1"
+    ``` shell-session title="Expected Output" 
     ● apt-daily-upgrade.timer - Daily apt upgrade and clean activities
          Loaded: loaded (/usr/lib/systemd/system/apt-daily-upgrade.timer; enabled; preset: enabled)
          Active: active (waiting) since Fri 2026-01-23 12:44:18 EST; 3 months 23 days ago
@@ -162,11 +162,11 @@ Instead of using cron jobs, the `unattended-upgrades` package relies on Systemd 
 
 3.  View the next scheduled timers:
 
-    ``` bash linenums="1"
+    ``` bash 
     systemctl list-timers apt-daily*
     ```
 
-    ``` shell-session title="Expected Output" linenums="1"
+    ``` shell-session title="Expected Output" 
     NEXT                         LEFT LAST                              PASSED UNIT                    ACTIVATES
     ----------------------------------------------------------------------------------------------------------------------------                
     Tue 2026-05-19 11:57:20 EDT 45min Mon 2026-05-18 21:29:30 EDT      13h ago apt-daily.timer         apt-daily.service
@@ -211,13 +211,13 @@ The configuration file, `/etc/apt/apt.conf.d/50unattended-upgrades`, dictates wh
 
 1.  Make a backup of the original configuration file:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo cp /etc/apt/apt.conf.d/50unattended-upgrades{,.bak}
     ```
 
 2.  Edit the configuration file:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo nano /etc/apt/apt.conf.d/50unattended-upgrades
     ```
 
@@ -229,7 +229,7 @@ The `Origins-Pattern` section of the configuration file dictates which repositor
 
     The variable, `${distro_codename}`, automatically expands to your Debian release _(Bullseye, Bookworm, or Trixie)_. This makes the configuration portable across versions.
 
-``` cpp { .mono-title title="/etc/apt/apt.conf.d/50unattended-upgrades" linenums="1" }
+``` cpp { .mono-title title="/etc/apt/apt.conf.d/50unattended-upgrades" }
 Unattended-Upgrade::Origins-Pattern {
     //  (1)!
 //  "origin=Debian,codename=${distro_codename}-updates";
@@ -253,7 +253,7 @@ The `Package-Blacklist` section uses Python regular expressions to exclude speci
 
 1.  Here are some examples:
 
-    ``` cpp { .mono-title title="/etc/apt/apt.conf.d/50unattended-upgrades" linenums="1" }
+    ``` cpp { .mono-title title="/etc/apt/apt.conf.d/50unattended-upgrades" }
     Unattended-Upgrade::Package-Blacklist {
         "linux-";  // (1)!
     //  "libc6$";  (2)
@@ -282,7 +282,7 @@ There are three main options to control email behavior.
 
 1.  Setup email alerts to monitor upgrade activity:
 
-    ``` cpp { .mono-title title="/etc/apt/apt.conf.d/50unattended-upgrades" linenums="1" }
+    ``` cpp { .mono-title title="/etc/apt/apt.conf.d/50unattended-upgrades" }
     Unattended-Upgrade::Mail "admin@example.com";
     Unattended-Upgrade::MailReport "on-change";
     Unattended-Upgrade::Sender "your-authorized-email@example.com";
@@ -303,7 +303,7 @@ Some updates require a system reboot to take effect _(e.g., kernel, libc, system
 
 1.  These options control automatic reboot behavior:
 
-    ``` cpp { .mono-title title="/etc/apt/apt.conf.d/50unattended-upgrades" linenums="1" }
+    ``` cpp { .mono-title title="/etc/apt/apt.conf.d/50unattended-upgrades" }
     Unattended-Upgrade::Automatic-Reboot "true";  // (1)!
     Unattended-Upgrade::Automatic-Reboot-WithUsers "true";  // (2)!
     Unattended-Upgrade::Automatic-Reboot-Time "03:00";  // (3)!
@@ -315,7 +315,7 @@ Some updates require a system reboot to take effect _(e.g., kernel, libc, system
 
 2.  Check for pending reboots:
 
-    ``` bash linenums="1"
+    ``` bash 
     cat /var/run/reboot-required 2>/dev/null || echo "No reboot required"
     ```
 
@@ -323,7 +323,7 @@ Some updates require a system reboot to take effect _(e.g., kernel, libc, system
 
 1.  Control whether `unattended-upgrades` removes orphaned packages automatically:
 
-    ``` cpp { .mono-title title="/etc/apt/apt.conf.d/50unattended-upgrades" linenums="1" }
+    ``` cpp { .mono-title title="/etc/apt/apt.conf.d/50unattended-upgrades" }
     Unattended-Upgrade::Remove-Unused-Kernel-Packages "true";  // (1)!
     Unattended-Upgrade::Remove-New-Unused-Dependencies "true";  // (2)!
     Unattended-Upgrade::Remove-Unused-Dependencies "false";  // (3)!
@@ -337,7 +337,7 @@ Some updates require a system reboot to take effect _(e.g., kernel, libc, system
 
 1.  Configure the method `unattended-upgrades` uses to log activity:
 
-    ``` cpp { .mono-title title="/etc/apt/apt.conf.d/50unattended-upgrades" linenums="1" }
+    ``` cpp { .mono-title title="/etc/apt/apt.conf.d/50unattended-upgrades" }
     Unattended-Upgrade::SyslogEnable "true";  // (1)!
     Unattended-Upgrade::SyslogFacility "daemon";  // (2)!
     Unattended-Upgrade::Verbose "true";  // (3)!
@@ -355,7 +355,7 @@ These options are intended for laptops and metered internet connections.
 
 1.  Prevent upgrades in unfavorable conditions:
 
-    ``` cpp { .mono-title title="/etc/apt/apt.conf.d/50unattended-upgrades" linenums="1" }
+    ``` cpp { .mono-title title="/etc/apt/apt.conf.d/50unattended-upgrades" }
     Unattended-Upgrade::OnlyOnACPower "true";  // (1)!
     Unattended-Upgrade::Skip-Updates-On-Metered-Connections "true";  // (2)!
     Acquire::http::Dl-Limit "500";  // (3)!
@@ -373,7 +373,7 @@ These options are intended for laptops and metered internet connections.
 
 Other useful settings in the configuration file:
 
-``` cpp { .mono-title title="/etc/apt/apt.conf.d/50unattended-upgrades" linenums="1" }
+``` cpp { .mono-title title="/etc/apt/apt.conf.d/50unattended-upgrades" }
 Unattended-Upgrade::AutoFixInterruptedDpkg "true";  // (1)!
 Unattended-Upgrade::MinimalSteps "true";  // (2)!
 Unattended-Upgrade::InstallOnShutdown "false";  // (3)!
@@ -391,7 +391,7 @@ It is highly recommended to do a 'dry-run' after making changes to the configura
 
 1.  Run the following command to do a `dry-run`:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo unattended-upgrades --dry-run --debug
     ```
 
@@ -406,13 +406,13 @@ It is highly recommended to do a 'dry-run' after making changes to the configura
 
 1.  View the recent log activity:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo cat /var/log/unattended-upgrades/unattended-upgrades.log
     ```
 
 2.  Here is an example log output showing a successful automatic upgrade run:
 
-    ``` text { .mono-title title="unattended-upgrades.log" linenums="1" }
+    ``` text { .mono-title title="unattended-upgrades.log" }
     2026-05-19 06:25:15,546 INFO Starting unattended upgrades script
     2026-05-19 06:25:15,547 INFO Allowed origins are: origin=Debian,codename=trixie,label=Debian, origin=Debian,codename=trixie,label=Debian-Security, origin=Debian,codename=trixie-security,label=Debian-Security
     2026-05-19 06:25:15,547 INFO Initial blacklist: 
@@ -427,19 +427,19 @@ It is highly recommended to do a 'dry-run' after making changes to the configura
 
 3.  See only the last 50 lines of the log:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo tail -n 50 /var/log/unattended-upgrades/unattended-upgrades.log
     ```
 
 4.  Search for entries from a specific date:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo grep "2026-05-14" /var/log/unattended-upgrades/unattended-upgrades.log
     ```
 
 5.  Search the log for a specific package:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo grep "nano" /var/log/unattended-upgrades/unattended-upgrades.log
     ```
 
@@ -447,13 +447,13 @@ It is highly recommended to do a 'dry-run' after making changes to the configura
 
 1.  If you have `syslog` enabled in the configuration file, you can view the logs with `journalctl`:
 
-    ``` bash linenums="1"
+    ``` bash 
     journalctl -u unattended-upgrades
     ```
 
 2.  View **only** logs from today:
 
-    ``` bash linenums="1"
+    ``` bash 
     journalctl -u unattended-upgrades --since today
     ```
 
@@ -463,13 +463,13 @@ It is highly recommended to do a 'dry-run' after making changes to the configura
 
 1.  Confirm the systemd timer is enabled:
 
-    ``` bash linenums="1"
+    ``` bash 
     systemctl status apt-daily-upgrade.timer
     ```
 
 2.  If the systemd timer is disabled, enable it:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo systemctl enable apt-daily-upgrade.timer
     sudo systemctl start apt-daily-upgrade.timer
     ```
@@ -478,14 +478,14 @@ It is highly recommended to do a 'dry-run' after making changes to the configura
 
 1.  If your log is showing packages are held back, check for conflicting dependencies:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo apt update
     sudo apt --simulate upgrade
     ```
 
 2.  Resolve conflicting dependencies by running a full-upgrade manually:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo apt upgrade
     ```
 
@@ -495,13 +495,13 @@ If `unattended-upgrades` reports lock file errors, this means another package ma
 
 1.  Check for running `apt` processes:
 
-    ``` bash linenums="1"
+    ``` bash 
     ps aux | grep -E 'apt|dpkg'
     ```
 
 2.  If the `apt` lock is stale, run the following commands:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo rm /var/lib/apt/lists/lock
     sudo rm /var/lib/dpkg/lock-frontend
     sudo dpkg --configure -a
@@ -513,7 +513,7 @@ Syntax errors in the configuration file will cause `unattended-upgrades` to fail
 
 1.  Run the following command to check for errors:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo unattended-upgrades --dry-run --debug 2>&1 | head -20
     ```
 
@@ -521,25 +521,25 @@ Syntax errors in the configuration file will cause `unattended-upgrades` to fail
 
 1.  To remove `unattended-upgrades` and optional packages installed previously, run the following command:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo apt remove unattended-upgrades apt-config-auto-update powermgmt-base
     ```
 
 2.  Run the following command to remove orphaned dependencies:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo apt autoremove
     ```
 
 3.  Run the following command to verify the package is removed:
     + _No output confirms the package is no longer installed._
 
-        ``` bash linenums="1"
+        ``` bash 
         dpkg -l | grep unattended-upgrades
         ```
 
 4.  After removing the packages the configuration files will remain. Manually delete the configuration files with the following command:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo rm /etc/apt/apt.conf.d/50unattended-upgrades /etc/apt/apt.conf.d/50unattended-upgrades.bak 2>/dev/null
     ```

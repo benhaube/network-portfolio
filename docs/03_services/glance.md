@@ -111,7 +111,7 @@ A self-hosted dashboard built for people who want their information in one place
 
     : For additional security, the passwords are not stored in clear text within the service's configuration files. Instead, the passwords are hashed, and defined using Docker secrets. To change a user's password, attach to the container's shell and run the following command:
 
-        ``` bash linenums="1"
+        ``` bash 
         ./glance password:hash <my-password>
         ```
 
@@ -121,7 +121,7 @@ A self-hosted dashboard built for people who want their information in one place
 
     : The "Server Secret" needs to be set in the `./secrets/auth_secret.txt` file. To generate a new server secret, attach to the container's shell and run the following command:
 
-        ``` bash linenums="1"
+        ``` bash 
         ./glance secret:make
         ```
 
@@ -129,7 +129,7 @@ A self-hosted dashboard built for people who want their information in one place
 
     : Add the secret to the `glance.yml` configuration file.
 
-        ``` yaml { .mono-title title="glance.yml (snippet)" linenums="1" }
+        ``` yaml { .mono-title title="glance.yml (snippet)" }
         auth:
           secret-key: ${secret:auth_secret}
           users:
@@ -155,7 +155,7 @@ A self-hosted dashboard built for people who want their information in one place
 
     :   The Glance dashboard widgets have been moved into their own directory to clean up the page YAML files. The new widgets directory is `./config/widgets/`. Using the `$include` directive, the separate widget YAML files can be added to the pages resulting in a much cleaner and easy to manage file structure.
 
-        ``` yaml { .mono-title title="page.yml (example)" linenums="1" }
+        ``` yaml { .mono-title title="page.yml (example)" }
         columns:
               
             - size: full
@@ -187,7 +187,7 @@ A self-hosted dashboard built for people who want their information in one place
 
 ### :symbols-file-code-corner:&ensp;Docker Compose File
 
-``` yaml { .mono-title title="/opt/stacks/glance/docker-compose.yml" linenums="1" }
+``` yaml { .mono-title title="/opt/stacks/glance/docker-compose.yml" }
 --8<-- "glance-compose.yml"
 ```
 
@@ -203,7 +203,7 @@ A self-hosted dashboard built for people who want their information in one place
 
 #### Dynacat
 
-``` yaml { .mono-title title="/opt/stacks/glance/config/dynacat.yml" linenums="1" }
+``` yaml { .mono-title title="/opt/stacks/glance/config/dynacat.yml" }
 --8<-- "dynacat.yml"
 ```
 
@@ -222,7 +222,7 @@ A self-hosted dashboard built for people who want their information in one place
 
 4.  The directory, `./secrets`, contains the hashed passwords. To change a user's password and generate the hash, enter the container's shell and use the following command:
 
-    ``` sh linenums="1"
+    ``` sh 
     ./glance password:hash <my-password>
     ```
 
@@ -240,7 +240,7 @@ A self-hosted dashboard built for people who want their information in one place
 
 #### Glance
 
-``` yaml { .mono-title title="/opt/stacks/glance/config/glance.yml" linenums="1" } 
+``` yaml { .mono-title title="/opt/stacks/glance/config/glance.yml" } 
 --8<-- "glance.yml"
 ```
 
@@ -259,7 +259,7 @@ A self-hosted dashboard built for people who want their information in one place
 
 4.  The directory, `./secrets`, contains the hashed passwords. To change a user's password and generate the hash, enter the container's shell and use the following command:
 
-    ``` sh linenums="1"
+    ``` sh 
     ./glance password:hash <my-password>
     ```
 
@@ -279,7 +279,7 @@ A self-hosted dashboard built for people who want their information in one place
 
 #### Home
 
-``` yaml { .mono-title title="/opt/stacks/glance/config/pages/home.yml" linenums="1" }
+``` yaml { .mono-title title="/opt/stacks/glance/config/pages/home.yml" }
 --8<-- "glance-home.yml"
 ```
 
@@ -288,7 +288,7 @@ A self-hosted dashboard built for people who want their information in one place
 
 #### Network
 
-``` yaml { .mono-title title="/opt/stacks/glance/config/pages/network.yml" linenums="1" }
+``` yaml { .mono-title title="/opt/stacks/glance/config/pages/network.yml" }
 --8<-- "glance-network.yml"
 ```
 
@@ -297,7 +297,7 @@ A self-hosted dashboard built for people who want their information in one place
 
 #### Formula 1
 
-``` yaml { .mono-title title="/opt/stacks/glance/config/pages/formula1.yml" linenums="1" }
+``` yaml { .mono-title title="/opt/stacks/glance/config/pages/formula1.yml" }
 --8<-- "glance-formula1.yml"
 ```
 

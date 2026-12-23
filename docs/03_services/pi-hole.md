@@ -85,12 +85,12 @@ A DNS sinkhole that protects your devices from unwanted content without installi
 
 ### :symbols-monitor-arrow-down-corner:&ensp;Install
 
-``` bash linenums="1"
+``` bash 
 curl -sSL https://install.pi-hole.net | bash
 ```
 
 ### :symbols-file-cog:&ensp;Pi-hole Config File
 
-``` toml { .mono-title title="/etc/pihole/pihole.toml" linenums="1" }
+``` toml { .mono-title title="/etc/pihole/pihole.toml" }
 --8<-- "pihole.toml"
 ```

@@ -81,13 +81,13 @@ High performance extendable Web-UI and RPC server for `yt-dlp` with low impact o
 
 1.  Create the configuration directory:
 
-    ``` bash linenums="1"
+    ``` bash 
     sudo mkdir -p /DATA/AppData/dockge/stacks/yt-dlp-webui/data
     ```
 
 2.  Enter that directory and create the `config.yml` configuration file:
 
-    ``` bash linenums="1"
+    ``` bash 
     cd /DATA/AppData/dockge/stacks/yt-dlp-webui/data
     sudo nano config.yml
     ```
@@ -102,7 +102,7 @@ High performance extendable Web-UI and RPC server for `yt-dlp` with low impact o
 
 4.  Start the container with the Docker compose file, then run this command to obtain your JWT:
 
-    ``` bash linenums="1"
+    ``` bash 
     curl -X POST "http://storage-server.internal:3033/auth/login" \
       -H "Content-Type: application/json" \
       -d '{"username":"your-username","password":"your-password"}'  # (1)!
@@ -114,7 +114,7 @@ High performance extendable Web-UI and RPC server for `yt-dlp` with low impact o
 
 ### :symbols-file-code-corner:&ensp;Docker Compose File
 
-``` yaml { .mono-title title="../AppData/dockge/stacks/yt-dlp-webui/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="../AppData/dockge/stacks/yt-dlp-webui/compose.yaml" }
 --8<-- "yt-dlp.yml"
 ```
 

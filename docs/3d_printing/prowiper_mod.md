@@ -118,6 +118,6 @@ _Improved Nozzle Brush Routine_
 
 ## :symbols-file-code-corner:&ensp;PROWIPER G-Code
 
-``` cfg { .mono-title title="3DPHUB_PROWIPER.cfg" linenums="1" hl_lines="43 58" }
+``` cfg { .mono-title title="3DPHUB_PROWIPER.cfg" hl_lines="43 58" }
 --8<-- "3dhub_prowiper.cfg"
 ```

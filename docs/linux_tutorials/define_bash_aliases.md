@@ -35,19 +35,19 @@ _Increase Productivity_
 
 1.  Create a backup of your `.bashrc` file contained in your home (`~/`) directory. We want to have a backup of the original file before we make any changes just in case. Any errors in the `~/.bashrc` file could potentially cause the terminal to fail to initialize.
 
-    ``` bash linenums="1"
+    ``` bash 
     cp ~/.bashrc ~/.bashrc.bkp 
     ```
 
 2.  Check your `~/.bashrc` file to make sure it includes the following code:
 
-    ``` bash { .mono-title title="~/.bashrc" linenums="1" }
+    ``` bash { .mono-title title="~/.bashrc" }
     --8<-- "debian-bashrc"
     ```
 
     + Your **Debian / Ubuntu** based distribution should have this code in the `~/.bashrc` file by default, but in case it doesn't you can open the file in the text editor of your choice _(e.g., nano)_ and paste it into the end of the file.
 
-        ``` bash linenums="1"
+        ``` bash 
         nano ~/.bashrc
         ```
 
@@ -58,7 +58,7 @@ _Increase Productivity_
 
 3.  Create a new file in your home (`~/`) directory called `.bash_aliases`
 
-    ``` bash linenums="1"
+    ``` bash 
     nano ~/.bash_aliases
     ```
 
@@ -76,19 +76,19 @@ _Increase Productivity_
 
 1.  Create a backup of your `.bashrc` file contained in your home _(`~/`)_ directory. We want to have a backup of the original file before we make any changes just in case. Any errors in the `~/.bashrc` file could potentially cause the terminal to fail to initialize.
 
-    ``` bash linenums="1"
+    ``` bash 
     cp ~/.bashrc ~/.bashrc.bkp
     ```
 
 2.  Check your `~/.bashrc` file to make sure it includes the following code:
 
-    ``` bash { .mono-title title="~/.bashrc" linenums="1" }
+    ``` bash { .mono-title title="~/.bashrc" }
     --8<-- "fedora-bashrc"
     ```
 
     + Your **Fedora / RHEL** based distribution should have this code in the `~/.bashrc` file by default, but in case it doesn't you can open the file in the text editor of your choice _(e.g., nano)_ and paste it into the end of the file.
 
-        ``` bash linenums="1"
+        ``` bash 
         nano ~/.bashrc
         ```
 
@@ -105,13 +105,13 @@ _Increase Productivity_
 
 3.  Make a new directory `~/.bashrc.d` within your home directory.
 
-    ``` bash linenums="1"
+    ``` bash 
     mkdir -p ~/.bashrc.d
     ```
 
 4.  Enter the directory and create a new file called 'aliases' to store all of your desired aliases.
 
-    ``` bash linenums="1"
+    ``` bash 
     cd ~/.bashrc.d
     nano aliases
     ```

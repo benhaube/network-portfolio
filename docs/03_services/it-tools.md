@@ -63,6 +63,6 @@ Handy tools for network administrators and developers.
 
 --8<-- "managed-by-arcane.md"
 
-``` yaml { .mono-title title="/opt/stacks/it-tools/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="/opt/stacks/it-tools/compose.yaml" }
 --8<-- "it-tools.yml"
 ```

@@ -82,6 +82,6 @@ _Manually Clean Your Nozzle_
 
 ## :symbols-file-code-corner:&ensp;G-code Macro
 
-``` cfg { .mono-title title="manual-nozzle-clean-v2.cfg" linenums="1" }
+``` cfg { .mono-title title="manual-nozzle-clean-v2.cfg" }
 --8<-- "manual-nozzle-clean.cfg"
 ```

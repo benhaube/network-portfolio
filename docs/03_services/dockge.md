@@ -97,20 +97,20 @@ A fancy, easy-to-use, and reactive self-hosted Docker Compose stack-oriented man
 
 1.  Create the directories that store your stacks and stores Dockge's stack:
 
-    ``` bash linenums="1"
+    ``` bash 
     mkdir -p /opt/stacks /opt/dockge
     cd /opt/dockge
     ```
 
 2.  Download the `compose.yaml` file:
 
-    ``` bash linenums="1"
+    ``` bash 
     curl https://raw.githubusercontent.com/louislam/dockge/master/compose.yaml --output compose.yaml
     ```
 
 3.  Start the server:
 
-    ``` bash linenums="1"
+    ``` bash 
     docker compose up -d
     ```
 
@@ -120,7 +120,7 @@ A fancy, easy-to-use, and reactive self-hosted Docker Compose stack-oriented man
 
 1.  To update Dockge, run the following commands:
 
-    ``` bash linenums="1"
+    ``` bash 
     cd /opt/dockge
     docker compose pull && docker compose up -d
     ```
@@ -129,7 +129,7 @@ A fancy, easy-to-use, and reactive self-hosted Docker Compose stack-oriented man
 
 #### Debian 13 Servers
 
-``` yaml { .mono-title title="/opt/dockge/compose.yaml" linenums="1" }
+``` yaml { .mono-title title="/opt/dockge/compose.yaml" }
 --8<-- "dockge.yaml"
 ```
 
@@ -146,6 +146,6 @@ A fancy, easy-to-use, and reactive self-hosted Docker Compose stack-oriented man
 
 #### ZimaOS NAS
 
-``` yaml { .mono-title title="/DATA/.casaos/apps/big-bear-dockge/docker-compose.yml" linenums="1" } 
+``` yaml { .mono-title title="/DATA/.casaos/apps/big-bear-dockge/docker-compose.yml" } 
 --8<-- "dockge-zima.yaml"
 ```

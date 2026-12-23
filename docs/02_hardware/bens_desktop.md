@@ -289,8 +289,10 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 3.  Add the `fastfetch` command to the `~/.bashrc.d/env` file:
 
     ``` bash linenums="1"
-    echo "" && fastfetch -c login
+    echo "" && fastfetch -c login # (1)!
     ```
+
+    1. The `#!bash echo ""` command inserts a blank line between the prompt and the Fastfetch printout.
 
 #### Fastfetch Preset File
 

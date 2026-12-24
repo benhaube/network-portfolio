@@ -2,7 +2,6 @@ services:
   arcane:
     image: ghcr.io/getarcaneapp/manager:latest
     container_name: arcane
-    restart: unless-stopped
     ports:
       - "3552:3552"
     volumes:
@@ -12,7 +11,11 @@ services:
       - /DATA/AppData/arcane-backups:/backups
       - /DATA/AppData/dockge/stacks:/DATA/AppData/dockge/stacks
     environment:
-      - ARCANE_APP_URL=http://storage-server.internal:3552
+      - ARCANE_TLS_ENABLED=true
+      - ARCANE_TLS_CERT_FILE=/app/data/arcane-tls/server.crt
+      - ARCANE_TLS_KEY_FILE=/app/data/arcane-tls/server.key
+      - ARCANE_APP_URL=https://storage-server.internal:3552
+      - ARCANE_PORT=3552
       - PUID=0
       - PGID=0
       - ARCANE_ENCRYPTION_KEY=${ENCRYPTION_KEY}
@@ -24,8 +27,7 @@ services:
       timeout: 3s
       retries: 5
       start_period: 15s
-    labels:
-      - com.getarcaneapp.arcane.icon=arcane
+    restart: unless-stopped
 
 volumes:
   arcane-data:

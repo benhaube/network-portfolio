@@ -1,13 +1,16 @@
 services:
   arcane-edge-agent:
     image: ghcr.io/getarcaneapp/agent:latest
-    container_name: arcane-edge-agent
+    container_name: arcane-agent
     restart: unless-stopped
     environment:
       - ARCANE_AGENT=true
       - ARCANE_AGENT_TRANSPORT=auto
       - ARCANE_AGENT_TOKEN=${AGENT_TOKEN}
-      - ARCANE_MANAGER_API_URL=http://192.168.50.5:3552
+      - ARCANE_MANAGER_API_URL=https://storage-server.internal:3552
+      - ARCANE_AGENT_LISTEN=0.0.0.0:3553
+      - ARCANE_AGENT_URL=http://<server-hostname>.internal:3553
+      - SSL_CERT_FILE=/app/data/arcane-tls/server.crt
       - PUID=0
       - PGID=0
       - ARCANE_PROJECTS_DIRECTORY=/opt/stacks
@@ -17,8 +20,12 @@ services:
       - arcane-backups:/backups
       - arcane-builds:/builds
       - /opt/stacks:/opt/stacks
-    labels:
-      - com.getarcaneapp.arcane.icon=arcane
+    healthcheck:
+      test: ["CMD", "./arcane-agent", "health", "--timeout", "2s"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 15s
 
 volumes:
   arcane-data:

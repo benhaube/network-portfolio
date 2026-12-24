@@ -2,6 +2,7 @@ services:
   arcane:
     image: ghcr.io/getarcaneapp/manager:latest
     container_name: arcane
+    restart: unless-stopped
     ports:
       - "3552:3552"
     volumes:
@@ -27,7 +28,6 @@ services:
       timeout: 3s
       retries: 5
       start_period: 15s
-    restart: unless-stopped
 
 volumes:
   arcane-data:

@@ -49,9 +49,7 @@ Modern Docker management, designed for everyone. A comprehensive set of tools to
 
 **URL / Access**
 
-- <http://storage-server.internal:3552>
-{ .no-bullets }
-- <http://storage-server-2.internal:3552>
+- <https://storage-server.internal:3552>
 { .no-bullets }
 
 **Credentials**
@@ -61,6 +59,12 @@ Modern Docker management, designed for everyone. A comprehensive set of tools to
 -   [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
 { .no-bullets }
     - Local Network&ensp;:symbols-move-right:&ensp;"Arcane (admin)"
+-   [:symbols-key-round:&ensp;Passkeys](https://en.wikipedia.org/wiki/Passkey){ external-link }
+{ .no-bullets }
+- 2FA / MFA
+{ .no-bullets }
+    - :symbols-key-fido2:&ensp;FIDO2 / WebAuthn
+    - :symbols-asterisk:&ensp;Recovery Codes
 
 ## :symbols-package-search:&ensp;Deployment Details
 

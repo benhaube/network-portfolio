@@ -1,5 +1,5 @@
 services:
-  arcane-edge-agent:
+  arcane-agent:
     image: ghcr.io/getarcaneapp/agent:latest
     container_name: arcane-agent
     restart: unless-stopped

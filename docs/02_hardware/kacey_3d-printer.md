@@ -258,7 +258,7 @@ If you updated your **K1 / K1C / K1 Max** and can’t downgrade because the prin
 
 ### :symbols-file-terminal:&ensp;Creality Helper Script
 
-![release badge](https://img.shields.io/github/v/tag/Guilouz/Creality-Helper-Script?sort=semver&label=Release){ style='vertical-align: middle;' }
+![release badge](https://img.shields.io/github/v/tag/Guilouz/Creality-Helper-Script?sort=semver&label=Helper-Script){ style='vertical-align: middle;' }
 
 The Helper Script allows you to install the latest official builds and many useful features. It is completely automated and necessary changes are made automatically when installing a feature and restored after uninstallation. When the script is updated, installed files are automatically updated as well.
 
@@ -347,7 +347,7 @@ If you have already installed **Moonraker**, **Fluidd** or **Mainsail** provided
 
 ### :symbols-app-window:&ensp;HelixScreen
 
-![release badge](https://img.shields.io/github/v/release/prestonbrown/helixscreen?label=Release&color=%23C61434){ style="vertical-align: middle;" }
+![release badge](https://img.shields.io/github/v/release/prestonbrown/helixscreen?label=HelixScreen&color=%23C61434){ style="vertical-align: middle;" }
 
 Your printer can do way more than your current touchscreen lets you. Bed mesh visualization, input shaper graphs, multi-material management, print history — it's all trapped in a browser tab. HelixScreen puts it at your fingertips. Fast, beautiful, and frugal enough to run on hardware you already own — your printer's onboard SoC, a Raspberry Pi from a drawer, or anything newer.
 

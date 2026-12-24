@@ -58,7 +58,7 @@ High performance self-hosted photo and video management solution. An alternative
 { .no-bullets }
     - Local Network&ensp;:symbols-move-right:&ensp;"Immich (admin)"
     - Local Network&ensp;:symbols-move-right:&ensp;"Immich (bhaube)"
--   [:symbols-key-round:&ensp;Passkey](https://en.wikipedia.org/wiki/Passkey){ external-link }
+-   [:symbols-key-round:&ensp;Passkeys](https://en.wikipedia.org/wiki/Passkey){ external-link }
 { .no-bullets }
 
 ## :symbols-package-search:&ensp;Deployment Details

@@ -7,7 +7,6 @@ services:
       - ARCANE_AGENT=true
       - ARCANE_AGENT_TRANSPORT=auto
       - ARCANE_AGENT_TOKEN=${AGENT_TOKEN}
-      - ARCANE_MANAGER_API_URL=https://storage-server.internal:3552
       - ARCANE_AGENT_LISTEN=0.0.0.0:3553
       - ARCANE_AGENT_URL=http://<server-hostname>.internal:3553
       - SSL_CERT_FILE=/app/data/arcane-tls/server.crt

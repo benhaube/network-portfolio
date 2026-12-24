@@ -20,7 +20,7 @@ hide:
   - toc
 ---
 
-![Arcane icon](../assets/icons/arcane-old.svg){ width=200 }
+![Arcane icon](../assets/icons/arcane.svg){ width=200 }
 
 # Arcane
 

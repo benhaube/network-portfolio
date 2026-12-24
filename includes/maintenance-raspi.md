@@ -19,7 +19,7 @@ SPDX-License-Identifier: ISC
 
 ### :symbols-rotate-cw-clock:&ensp;Update Process
 
-![apt release badge](https://img.shields.io/debian/v/apt/stable?label=apt&color=f56565)&ensp;![unattended-upgrades release badge](https://img.shields.io/debian/v/unattended-upgrades/stable?label=unattended-upgrades&color=f56565)
+![apt release badge](https://img.shields.io/debian/v/apt/stable?label=apt&color=f56565){ style='vertical-align: middle;' }&ensp;![unattended-upgrades release badge](https://img.shields.io/debian/v/unattended-upgrades/stable?label=unattended-upgrades&color=f56565){ style='vertical-align: middle;' }
 
 The `unattended-upgrades` service is enabled for critical bug fixes and CVE patches to apply automatically. Manual OS updates can be applied with the `apt` package manager. Updates for services using a Docker image can be applied manually with `docker compose` or by using the update utility in [Dockge](../03_services/dockge.md).
 

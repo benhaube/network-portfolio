@@ -1,6 +1,6 @@
 x-arcane:
-  icon: https://haube-pereira.com/icons/gitea.svg
-  urls:
+  icon: https://haube-pereira.com/icons/git.svg
+  urls: 
     - https://about.gitea.com/
 
 services:
@@ -8,28 +8,30 @@ services:
     container_name: gitea
     image: docker.gitea.com/gitea:latest
     restart: always
-    networks:
-      - gitea
-    ports:
-      - "3080:3000"
-      - "222:22"
     volumes:
       - ./data:/data
       - /etc/timezone:/etc/timezone:ro
       - /etc/localtime:/etc/localtime:ro
+    ports:
+      - 3080:3000
+      - 222:22
     environment:
       - USER_UID=1000
       - USER_GID=1000
+    networks:
+      - gitea
   runner:
     container_name: gitea_runner
-    image: gitea/act_runner:latest
+    image: gitea/runner:latest
     restart: always
     volumes:
       - ./runner-data:/data
       - /var/run/docker.sock:/var/run/docker.sock
     environment:
-      - GITEA_INSTANCE_URL=http://192.168.50.4:3080
-      - GITEA_RUNNER_REGISTRATION_TOKEN=<your_token_here>
+      - GITEA_INSTANCE_URL=http://storage-server.internal:3080
+      - GITEA_RUNNER_REGISTRATION_TOKEN=${RUNNER_TOKEN}
+    networks: 
+      - gitea
 
 networks:
   gitea:

@@ -79,7 +79,6 @@ Contains the command-line client for Cloudflare Tunnel, a tunneling daemon that 
 - :symbols-server-nas:&ensp;ZimaOS NAS
 { .no-bullets }
     - <https://auth.rac3r4life.online>
-    - <https://gitea.rac3r4life.online>
     - <https://gotify.rac3r4life.online>
     - <https://homebox.rac3r4life.online>
     - <https://immich.rac3r4life.online>

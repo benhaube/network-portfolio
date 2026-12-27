@@ -34,7 +34,7 @@ _Git with a Cup of Tea_
 
 Painless, self-hosted, all-in-one software development service. Including Git hosting, code review, team collaboration, package registry and CI/CD.
 
-![status badge](https://uptime.rac3r4life.online/api/badge/73/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/73/uptime){ style='vertical-align: middle;' }&ensp;![cert expire badge](https://uptime.rac3r4life.online/api/badge/141/cert-exp){ style='vertical-align: middle;' }&ensp;![release badge](https://img.shields.io/github/v/release/go-gitea/gitea?label=Release&color=%234493F8){ style='vertical-align: middle;' }
+![status badge](https://uptime.rac3r4life.online/api/badge/73/status){ style='vertical-align: middle;' }&ensp;![uptime badge](https://uptime.rac3r4life.online/api/badge/73/uptime){ style='vertical-align: middle;' }&ensp;![release badge](https://img.shields.io/github/v/release/go-gitea/gitea?label=Release&color=%234493F8){ style='vertical-align: middle;' }
 
 **Port(s)**
 
@@ -47,22 +47,20 @@ Painless, self-hosted, all-in-one software development service. Including Git ho
 
 -   :symbols-app-window:&ensp;Web-UI:
 { .no-bullets }
-    - <http://storage-server.internal:3080>
-    - <http://storage-server-2.internal:3080>
-    - <https://gitea.rac3r4life.online>
+    - <https://storage-server.internal:3080>
 -   :symbols-square-terminal:&ensp;SSH:
 { .no-bullets }
     - `git@storage-server.internal:222`
 
 **Credentials**
 
-- [:services-authentik:&ensp;Authentik OAuth](https://auth.rac3r4life.online){ external-link }
+-   [:services-authentik:&ensp;Authentik OAuth](https://auth.rac3r4life.online){ external-link }
 { .no-bullets }
-- [:brands-gitlab:&ensp;GitLab OAuth](https://gitlab.com/-/user_settings/applications){ external-link }
+-   [:brands-gitlab:&ensp;GitLab OAuth](https://gitlab.com/-/user_settings/applications){ external-link }
 { .no-bullets }
-- [:brands-github:&ensp;GitHub OAuth](https://github.com/settings/developers){ external-link }
+-   [:brands-github:&ensp;GitHub OAuth](https://github.com/settings/developers){ external-link }
 { .no-bullets }
-- [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
+-   [:services-bitwarden:&ensp;Bitwarden](https://vault.bitwarden.com "Bitwarden Web Vault"){ external-link }
 { .no-bullets }
     - Local Network&ensp;:symbols-move-right:&ensp;"Gitea (admin)"
     - Local Network&ensp;:symbols-move-right:&ensp;"Gitea (benhaube)"
@@ -72,6 +70,8 @@ Painless, self-hosted, all-in-one software development service. Including Git ho
 { .no-bullets }
     - Local Network&ensp;:symbols-move-right:&ensp;"Gitea Admin"
     - Local Network&ensp;:symbols-move-right:&ensp;"Gitea User"
+-   [:symbols-key-round:&ensp;Passkeys](https://en.wikipedia.org/wiki/Passkey){ external-link }
+{ .no-bullets }
 - 2FA / MFA
 { .no-bullets }
     - :symbols-key-fido2:&ensp;FIDO2 / WebAuthn
@@ -82,7 +82,7 @@ Painless, self-hosted, all-in-one software development service. Including Git ho
 | Host Device                                                          | Method                                    | Container Name | Image                           | Status { data-sort-method="none" }                                                                              | Port(s)           |
 | :------------------------------------------------------------------- | :---------------------------------------- | :------------- | :------------------------------ | :-------------------------------------------------------------------------------------------------------------- | :---------------- |
 | [:symbols-server-nas:&nbsp;ZimaOS NAS](../02_hardware/zimaos_nas.md) | :symbols-container:&nbsp;Docker Container | `gitea`        | `docker.gitea.com/gitea:latest` | ![status badge](https://uptime.rac3r4life.online/api/badge/67/status?label=){ style='vertical-align: middle;' } | `3080`&ensp;`222` |
-|                                                                      | :symbols-container:&nbsp;Docker Container | `gitea_runner` | `gitea/act_runner:latest`       | ![status badge](https://uptime.rac3r4life.online/api/badge/74/status?label=){ style='vertical-align: middle;' } | `-`               |
+|                                                                      | :symbols-container:&nbsp;Docker Container | `gitea_runner` | `gitea/runner:latest`           | ![status badge](https://uptime.rac3r4life.online/api/badge/74/status?label=){ style='vertical-align: middle;' } | `-`               |
 
 ---
 
@@ -92,14 +92,15 @@ Painless, self-hosted, all-in-one software development service. Including Git ho
 
 ### :symbols-folder-git-2:&ensp;Data Directories
 
-| Contents            | Path                                                                 |
-| :------------------ | :------------------------------------------------------------------- |
-| Docker Compose File | `/media/nvme0n1p1/AppData/dockge/stacks/gitea/compose.yaml`          |
-| Gitea Config File   | `/media/nvme0n1p1/AppData/dockge/stacks/gitea/conf/app.ini`          |
-| Gitea App Data      | `/media/nvme0n1p1/AppData/dockge/stacks/gitea/data`                  |
-| Repository Data     | `/media/nvme0n1p1/AppData/dockge/stacks/gitea/data/git/repositories` |
-| SSH Data            | `/media/nvme0n1p1/AppData/dockge/stacks/gitea/data/ssh`              |
-| Runner Data         | `/media/nvme0n1p1/AppData/dockge/stacks/gitea/runner-data`           |
+| Contents            | Path                                                        |
+| :------------------ | :---------------------------------------------------------- |
+| Docker Compose File | `/media/nvme0n1p1/AppData/dockge/stacks/gitea/compose.yaml` |
+| Gitea App Data      | `/media/nvme0n1p1/AppData/dockge/stacks/gitea/data/`        |
+| Runner Data         | `/media/nvme0n1p1/AppData/dockge/stacks/gitea/runner-data`  |
+| Gitea Config File   | `../data/gitea/conf/app.ini`                                |
+| HTTP/S Cert & Key   | `../data/gitea/https/`                                      |
+| Repository Data     | `../data/git/repositories/`                                 |
+| SSH Data            | `../data/ssh/`                                              |
 
 ### :symbols-file-code-corner:&ensp;Docker Compose File
 

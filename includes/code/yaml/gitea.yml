@@ -1,6 +1,6 @@
 x-arcane:
   icon: https://haube-pereira.com/icons/git.svg
-  urls: 
+  urls:
     - https://about.gitea.com/
 
 services:
@@ -28,9 +28,9 @@ services:
       - ./runner-data:/data
       - /var/run/docker.sock:/var/run/docker.sock
     environment:
-      - GITEA_INSTANCE_URL=http://storage-server.internal:3080
+      - GITEA_INSTANCE_URL=https://storage-server.internal:3080
       - GITEA_RUNNER_REGISTRATION_TOKEN=${RUNNER_TOKEN}
-    networks: 
+    networks:
       - gitea
 
 networks:

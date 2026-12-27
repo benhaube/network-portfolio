@@ -98,7 +98,7 @@ Painless, self-hosted, all-in-one software development service. Including Git ho
 | Gitea App Data      | `/media/nvme0n1p1/AppData/dockge/stacks/gitea/data/`        |
 | Runner Data         | `/media/nvme0n1p1/AppData/dockge/stacks/gitea/runner-data`  |
 | Gitea Config File   | `../data/gitea/conf/app.ini`                                |
-| Runner Config File  | `../data/runner-data/config.yaml`                           |
+| Runner Config File  | `../runner-data/config.yaml`                                |
 | HTTP/S Cert & Key   | `../data/gitea/https/`                                      |
 | Repository Data     | `../data/git/repositories/`                                 |
 | SSH Data            | `../data/ssh/`                                              |
@@ -135,9 +135,44 @@ Painless, self-hosted, all-in-one software development service. Including Git ho
 
 4. Update the `[server]` block in the Gitea config file and restart the container:
 
-    ``` ini { .mono-title title="../data/gitea/conf/app.ini" }
+    ``` ini { .mono-title title="../data/gitea/conf/app.ini" linenums="15" }
     --8<-- "gitea_app.ini:15:23"
     ```
+
+### :symbols-circle-play:&ensp;Configure Runner
+
+1. Create the configuration file, `config.yaml`, using the [example configuration](https://docs.gitea.com/runner/reference/config-example/){ external-link }, and place it in the `../runner-data/` directory.
+2. Edit the configuration to allow the self-signed certificate:
+
+    ``` yaml { .mono-title title="../runner-data/config.yaml" }
+    --8<-- "gitea_runner_config.yaml:1:2"
+    ```
+
+3. Edit the configuration to disable Docker image force pull:
+
+    ``` yaml { .mono-title title="../runner-data/config.yaml" }
+    --8<-- "gitea_runner_config.yaml:4:5"
+    ```
+
+4. Edit the configuration to enable the container healthcheck:
+
+    ``` yaml { .mono-title title="../runner-data/config.yaml" }
+    --8<-- "gitea_runner_config.yaml:7:11"
+    ```
+
+5. Set the `GITEA_INSTANCE_URL` environment variable in the Docker compose file:
+
+    ``` yaml { .mono-title title="../AppData/dockge/stacks/gitea/compose.yaml" }
+    --8<-- "gitea.yml:23:23,30:32"
+    ```
+
+6. Set the `GITEA_RUNNER_REGISTRATION_TOKEN` in the `.env` file using the variable `RUNNER_TOKEN`:
+
+    ``` properties { .mono-title title="Example: .env" }
+    RUNNER_TOKEN=8w1g64GCm7JO9riZGmvLA6IvYodemXD9S6dVcQSK
+    ```
+
+7. Restart the container stack and check the logs to confirm the new runner is registered.
 
 ### :symbols-svg:&ensp;Change Site Logo
 

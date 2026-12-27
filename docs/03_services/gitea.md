@@ -98,6 +98,7 @@ Painless, self-hosted, all-in-one software development service. Including Git ho
 | Gitea App Data      | `/media/nvme0n1p1/AppData/dockge/stacks/gitea/data/`        |
 | Runner Data         | `/media/nvme0n1p1/AppData/dockge/stacks/gitea/runner-data`  |
 | Gitea Config File   | `../data/gitea/conf/app.ini`                                |
+| Runner Config File  | `../data/runner-data/config.yaml`                           |
 | HTTP/S Cert & Key   | `../data/gitea/https/`                                      |
 | Repository Data     | `../data/git/repositories/`                                 |
 | SSH Data            | `../data/ssh/`                                              |
@@ -108,11 +109,35 @@ Painless, self-hosted, all-in-one software development service. Including Git ho
 --8<-- "gitea.yml"
 ```
 
-### :symbols-file-cog:&ensp;Config File
+### :symbols-file-cog:&ensp;Gitea Config File
 
 ``` ini { .mono-title title="../data/gitea/conf/app.ini" }
 --8<-- "gitea_app.ini"
 ```
+
+### :symbols-shield-check:&ensp;Configure HTTPS
+
+1. Connect to the Gitea container's _(`gitea`)_ shell over SSH or via [Arcane](arcane.md).
+2. Create the `/data/gitea/https` directory and generate the certificate & key files:
+
+    ``` bash
+    mkdir -p /data/gitea/https
+    cd /data/gitea/https && gitea cert --host storage-server.internal
+    ```
+
+3. Set the permissions to ensure the Gitea runtime user _(`git`)_ can read the key while keeping it restricted:
+
+    ``` bash
+    chown git:git /data/gitea/https/cert.pem /data/gitea/https/key.pem
+    chmod 644 /data/gitea/https/cert.pem
+    chmod 600 /data/gitea/https/key.pem
+    ```
+
+4. Update the `[server]` block in the Gitea config file and restart the container:
+
+    ``` ini { .mono-title title="../data/gitea/conf/app.ini" }
+    --8<-- "gitea_app.ini:15:23"
+    ```
 
 ### :symbols-svg:&ensp;Change Site Logo
 

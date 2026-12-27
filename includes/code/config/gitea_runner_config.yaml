@@ -1,0 +1,11 @@
+runner:
+  insecure: true
+
+container:
+  force_pull: false
+
+health_check:
+  enabled: true
+  min_free_disk_space_mb: 1024
+  interval: 30s
+  timeout: 10s

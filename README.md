@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="./readme-assets/logo.png" alt="Project / Site Logo" width="300" height="300">
+    <img src="./readme-assets/logo.png" alt="Project / Site Logo" width="250" height="250">
 </p>
 
 <p align="center">

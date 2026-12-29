@@ -14,3 +14,12 @@ services:
     environment:
       - COUCHDB_PASSWORD=${PASSWORD}
       - COUCHDB_USER=${USER}
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "curl -i -H 'Authorization:Basic <base64-encoded-string>' --fail -s http://127.0.0.1:5984/_up",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 5

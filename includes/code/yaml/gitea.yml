@@ -20,16 +20,43 @@ services:
       - USER_GID=1000
     networks:
       - gitea
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "curl",
+          "-fsS",
+          "https://127.0.0.1:3000/api/healthz",
+          "--insecure",
+        ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
   runner:
     container_name: gitea_runner
     image: gitea/runner:latest
+    depends_on:
+      server:
+        condition: service_healthy
     restart: always
     volumes:
       - ./runner-data:/data
       - /var/run/docker.sock:/var/run/docker.sock
     environment:
+      - CONFIG_FILE=/data/config.yaml
       - GITEA_INSTANCE_URL=https://storage-server.internal:3080
       - GITEA_RUNNER_REGISTRATION_TOKEN=${RUNNER_TOKEN}
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "pgrep -f 'gitea-runner daemon' >/dev/null && test -f /data/.runner",
+        ]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
     networks:
       - gitea
 

@@ -6,16 +6,16 @@
   "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
   "logo": {
     "color": {
-      "1": "cyan",
+      "1": "#51A2DA",
       "2": "white"
     }
   },
   "display": {
     "bar": {
-      "width": 10 // (1)!
+      "width": 10
     },
     "percent": {
-      "type": 3, // (2)!
+      "type": 3,
       "color": {
         "green": "green",
         "yellow": "light_yellow",
@@ -23,12 +23,12 @@
       }
     },
     "key": {
-      "type": "icon", // (3)!
-      "width": 5 // (4)!
+      "type": "icon",
+      "width": 5
     },
-    "separator": " ↪", // (5)!
+    "separator": " ↪",
     "color": {
-      "separator": "bright_cyan",
+      "separator": "#51A2DA",
       "title": "white",
       "keys": "white"
     }
@@ -39,7 +39,7 @@
       "key": " ",
       "type": "datetime",
       "format": "{month-name-short} {day-pretty}, {year}: {hour-pretty}:{minute-pretty}:{second-pretty} {timezone-name}",
-      "outputColor": "bright_cyan"
+      "outputColor": "#51A2DA"
     },
     {
       "key": " ",
@@ -55,7 +55,10 @@
       "format": "{2}"
     },
     "uptime",
-    "packages",
+    {
+      "type": "packages",
+      "combined": true
+    },
     "break",
     {
       "type": "poweradapter",
@@ -89,9 +92,10 @@
     {
       "type": "localip",
       "key": "Local IP",
+      "showIpv6": true,
       "showMac": true,
       "showSpeed": true,
-      "format": "{4} ({7}) - IPv4[{1}] MAC[{3}]"
+      "format": "{4} - IPv4[{1}] MAC[{3}]"
     },
     {
       "type": "publicip",

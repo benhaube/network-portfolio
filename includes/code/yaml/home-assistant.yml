@@ -8,14 +8,23 @@ x-arcane:
 services:
   homeassistant:
     container_name: homeassistant
-    image: "ghcr.io/home-assistant/home-assistant:latest"
+    image: ghcr.io/home-assistant/home-assistant:latest
     restart: unless-stopped
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    volumes:
+      - /home-assistant-container:/config
+      - /etc/localtime:/etc/localtime:ro
+      - /run/dbus:/run/dbus:ro
     privileged: true
     network_mode: host
     dns:
       - 192.168.50.6
       - 192.168.50.2
-    volumes:
-      - /home-assistant-container:/config
-      - /etc/localtime:/etc/localtime:ro
-      - /run/dbus:/run/dbus:ro
+    healthcheck:
+      test: "curl --fail -s -S http://localhost:8123 >/dev/null && echo Listening on port 8123 || exit 1"
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 10s

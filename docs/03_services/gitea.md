@@ -162,8 +162,8 @@ Painless, self-hosted, all-in-one software development service. Including Git ho
 
 5. Set the `GITEA_INSTANCE_URL` environment variable in the Docker compose file:
 
-    ``` yaml { .mono-title title="../AppData/dockge/stacks/gitea/compose.yaml" }
-    --8<-- "gitea.yml:23:23,30:32"
+    ``` yaml { .mono-title title="../AppData/dockge/stacks/gitea/compose.yaml" hl_lines="4" }
+    --8<-- "gitea.yml:36:36,46:49"
     ```
 
 6. Set the `GITEA_RUNNER_REGISTRATION_TOKEN` in the `.env` file using the variable `RUNNER_TOKEN`:
@@ -201,8 +201,8 @@ The built-in themes are `gitea-light`, `gitea-dark`, and `gitea-auto` _(which au
 2. Extract the CSS files, and place them in the `./public/assets/css/` directory on the server.
 3. Add `<theme-name>` of your desired themes to the comma-separated list of setting `THEMES` in `app.ini`, or leave `THEMES` empty to allow all themes.
 
-    ``` ini title="Example"
-    --8<-- "gitea_app.ini:105:107"
+    ``` ini { title="Example" linenums="110" }
+    --8<-- "gitea_app.ini:108:110"
     ```
 
 ### :symbols-layout-template:&ensp;Gitea Mail Templates

@@ -9,6 +9,7 @@ services:
   apprise:
     container_name: apprise
     image: caronc/apprise:latest
+    restart: unless-stopped
     ports:
       - "8100:8000"
     volumes:

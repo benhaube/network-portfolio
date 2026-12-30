@@ -38,15 +38,21 @@ A free & open-source HTML5 network performance estimation tool.
 
 **Port(s)**
 
-- `3004`
+- `3000`
+{ .no-bullets }
+- `3001`
 { .no-bullets }
 
 **URL / Access**
 
-- <http://storage-server.internal:3004>
+-   HTTP
 { .no-bullets }
-- <http://storage-server-2.internal:3004>
+    - <http://storage-server.internal:3000>
+    - <http://storage-server-2.internal:3000>
+-   HTTPS
 { .no-bullets }
+    - <https://storage-server.internal:3001>
+    - <https://storage-server-2.internal:3001>
 
 ## :symbols-package-search:&ensp;Deployment Details
 

@@ -158,6 +158,7 @@ Any time one of these abbreviations is used on a page, a hover tooltip is genera
 *[NICs]: Network Interface Cards
 *[NSP]: Network Security Policy
 *[NTP]: Network Time Protocol
+*[NUT]: Network UPS Tools
 *[NVM]: Non-volatile Memory
 *[NVMe]: Non-volatile Memory Express
 *[OIDC]: OpenID Connect
@@ -240,6 +241,7 @@ Any time one of these abbreviations is used on a page, a hover tooltip is genera
 *[UI]: User Interface
 *[UKI]: Unified Kernel Image
 *[UNIX]: An operating system analogous to DOS and Windows, supporting multiple concurrent users.
+*[UPS]: Uninterruptible Power Supply
 *[URI]: Uniform Resource Identifier
 *[URL]: Uniform Resource Locator
 *[URLs]: Uniform Resource Locators

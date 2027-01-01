@@ -77,7 +77,8 @@
             "file:///home/bhaube/Development/network-portfolio/includes/code/yaml/arcane-agent-pi-server.yaml",
             "file:///home/bhaube/Development/network-portfolio/includes/code/yaml/arcane-manager-zimaos.yaml",
             "file:///home/bhaube/Development/network-portfolio/includes/code/yaml/globalping-probe.yaml",
-            "file:///home/bhaube/Development/network-portfolio/includes/code/yaml/apprise.yaml"
+            "file:///home/bhaube/Development/network-portfolio/includes/code/yaml/apprise.yaml",
+            "file:///home/bhaube/Development/network-portfolio/includes/code/yaml/peanut.yaml"
         ],
         "https://raw.githubusercontent.com/not-first/glance-schema/master/schema.json": [
             "file:///home/bhaube/Development/network-portfolio/includes/code/yaml/glance.yml",

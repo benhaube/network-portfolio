@@ -1,0 +1,28 @@
+NUT_SERVERS:
+  - NAME: ZimaOS NAS
+    HOST: 192.168.50.4
+    PORT: 3493
+    USERNAME: monuser
+    PASSWORD: secret
+    DISABLED: false
+INFLUX_HOST: ""
+INFLUX_TOKEN: ""
+INFLUX_ORG: ""
+INFLUX_BUCKET: ""
+INFLUX_INTERVAL: 10
+INFLUX_READ_HISTORY: false
+DATE_FORMAT: MM/DD/YYYY
+TIME_FORMAT: 12-hour
+DASHBOARD_SECTIONS:
+  - key: KPIS
+    enabled: true
+  - key: CHARTS
+    enabled: true
+  - key: VARIABLES
+    enabled: true
+  - key: OUTLETS
+    enabled: true
+  - key: CLIENTS
+    enabled: true
+DISABLE_VERSION_CHECK: false
+TEMPERATURE_UNIT: celsius

@@ -3,7 +3,7 @@
 # SPDX-License-Identifier: ISC
 
 icon: services/apprise
-title: Apprise
+title: Apprise Server
 subtitle: Notification API
 description: A lightweight REST framework that wraps the Apprise Notification Library.
 status: new
@@ -21,7 +21,7 @@ hide:
 
 ![Apprise Icon](../assets/icons/apprise.svg){ width=200 }
 
-# Apprise
+# Apprise Server
 
 _Notification API_
 

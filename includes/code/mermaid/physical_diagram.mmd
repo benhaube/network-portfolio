@@ -18,7 +18,7 @@ flowchart TD
     
 %% --- Nodes --- %%
 
-    %% --- ISP --- %%
+    Power(("<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap preview-icon"><path d="M15.914 4a1.5 1.5 0 0 0-2.474-1.561l-9 9A1.5 1.5 0 0 0 5.5 14h4.002a.5.5 0 0 1 .471.666L8.086 20a1.5 1.5 0 0 0 2.475 1.56l9-9A1.5 1.5 0 0 0 18.5 10h-3.997a.5.5 0 0 1-.472-.667z"/></svg><br>Power")):::isp
     ISP(("<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' class='lucide lucide-globe-icon lucide-globe'><circle cx='12' cy='12' r='10'/><path d='M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20'/><path d='M2 12h20'/></svg><br>WAN")):::isp
 
     %% --- Living Room & Server Rack --- %%
@@ -34,6 +34,7 @@ flowchart TD
             Zima["ZimaOS NAS<br><code>[192.168.50.4]</code><br><code>[192.168.50.5]</code>"]:::twoFiveGb
             VM["Debian Server<br><code>[192.168.50.6]</code>"]:::multi
         end
+        UPS["Tripp Lite UPS<br><i>INTERNET600U</i>"]:::usb
         subgraph TV_Stand ["<b>TV Stand</b>"]
             SwitchTV["LiteWave Switch<br><i>(LS1005G)</i>"]:::gigabit
             GoogleTV["Google TV Streamer"]:::gigabit
@@ -105,6 +106,14 @@ flowchart TD
     SwitchTV -- "Port 2<br><i>(Black Cat6a)</i>" --> GoogleTV
     SwitchTV -- "Port 3<br><i>(Black Cat5e)</i>" --> SmartTV
     SwitchTV -- "Port 4<br><i>(Black Cat5e)</i>" --> Nintendo
+
+    %% --- UPS Connections --- %%
+    Power == "Mains" ==> UPS
+    UPS -. "USB Data" .- Zima
+    UPS -- "Power" --> Zima
+    UPS -- "Power" --> RouterMain
+    UPS -- "Power" --> Modem
+    UPS -- "Power" --> SwitchAgg
 
     %% --- Office --- %%
     SwitchOffice -- "Port 1<br><i>(White Cat5e)</i>" --> DesktopBen

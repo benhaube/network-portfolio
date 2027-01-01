@@ -692,34 +692,6 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 
     1. The `#!bash echo ""` command inserts a blank line above the Fastfetch printout. The symbols `&&` tell Bash to run the first command then the second command in order.
 
-#### Config Files
-
-``` json { .mono-title title="/opt/share/fastfetch/presets/login.jsonc" }
---8<-- "code/config/fastfetch-login-zimaos.jsonc"
-```
-
-1.  Sets the width of the percentage bars.
-2.  **Options:**
-
-    - `1` = number
-    - `2` = bar
-    - `3` = both
-    - `9` = colored number
-
-3.  **Options:**
-
-    - `string`
-    - `icon`
-    - `both`
-    - `none`
-
-4.  Aligns all keys to this uniform width.
-5.  Sets the separator symbol used between the keys and values.
-
-``` text { .mono-title title="/opt/share/fastfetch/logos/zimaos.txt" }
---8<-- "code/config/fastfetch-logo-zimaos.txt"
-```
-
 ### :symbols-layout-grid-plus:&ensp;ZimaOS Module Manager
 
 ![release badge](https://img.shields.io/github/v/release/chicohaager/modmanager?label=Module%20Manager&color=234B3E){ style="vertical-align: middle;" }

@@ -384,27 +384,3 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
     sudo systemctl daemon-reload
     sudo systemctl enable --now fastfetch-update.timer
     ```
-
-#### Fastfetch Preset File
-
-``` json { .mono-title title="/usr/share/fastfetch/presets/login.jsonc" }
---8<-- "fastfetch-login-debian-vm.jsonc"
-```
-
-1.  Sets the width of the percentage bars.
-2.  **Options:**
-
-    - `1` = number
-    - `2` = bar
-    - `3` = both
-    - `9` = colored number
-
-3.  **Options:**
-
-    - `string`
-    - `icon`
-    - `both`
-    - `none`
-
-4.  Aligns all keys to this uniform width.
-5.  Sets the separator symbol used between the keys and values.

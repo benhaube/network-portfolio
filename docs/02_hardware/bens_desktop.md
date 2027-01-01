@@ -294,12 +294,6 @@ The Fastfetch Login Preset prints a customized Fastfetch output that shows relev
 
     1. The `#!bash echo ""` command inserts a blank line above the Fastfetch printout. The symbols `&&` tell Bash to run the first command then the second command in order.
 
-#### Fastfetch Preset File
-
-``` json { .mono-title title="/usr/share/fastfetch/presets/login.jsonc" }
---8<-- "fastfetch-login-desktop.jsonc"
-```
-
 --8<-- "antigravity-fedora.md"
 
 --8<-- "firefox-fedora.md"

@@ -136,3 +136,101 @@ The secondary DNS server in the [Technitium](../03_services/technitium.md#overvi
 ## :symbols-sticky-notes:&ensp;Maintenance & Notes
 
 --8<-- "maintenance-raspi.md"
+
+### :symbols-log-in:&ensp;Fastfetch Login Preset
+
+![Fastfetch login preset on Debian Server](../assets/screenshots/fastfetch-pi-server-light.png#only-light){ .on-glb width=340 align=right }
+![Fastfetch login preset on Debian Server](../assets/screenshots/fastfetch-pi-server-dark.png#only-dark){ .on-glb width=340 align=right }
+
+![fastfetch release badge](https://img.shields.io/github/v/tag/fastfetch-cli/fastfetch?sort=semver&label=Fastfetch&color=0172B1){ style="vertical-align: middle;" }&ensp;![login preset release badge](https://img.shields.io/github/v/tag/benhaube/fastfetch-login-preset?sort=semver&label=Login%20Preset&color=0172B1){ style="vertical-align: middle;" }
+
+The Fastfetch Login Preset prints a customized Fastfetch output that shows relevant information every time a new terminal session is started. All variants of the preset are hosted in a code repository on GitHub.
+
+[Fastfetch&ensp;:brands-github:](https://github.com/fastfetch-cli/fastfetch){ .md-button }&emsp;[Login Preset&ensp;:brands-github:](https://github.com/benhaube/fastfetch-login-preset){ .md-button }
+
+#### Install & Configure
+
+1.  Install the JSON parsing library dependency:
+
+    ``` bash 
+    sudo apt update
+    sudo apt install libyyjson0
+    ```
+
+2.  Download the `fastfetch-install.sh` script from my [GitHub](https://github.com/benhaube/fastfetch-login-preset){ external-link } repository:
+
+    ``` bash 
+    curl -fsSLO https://raw.githubusercontent.com/benhaube/fastfetch-login-preset/refs/heads/master/fastfetch-install.sh
+    ```
+
+3.  Move the install script into the `/opt/scripts` directory, and give it permission to execute:
+
+    ``` bash
+    sudo mv fastfetch-install.sh /opt/scripts && sudo chown root:root /opt/scripts/fastfetch-install.sh && sudo chmod 755 /opt/scripts/fastfetch-install.sh
+    ```
+
+4.  Run the `fastfetch-install.sh` shell script to install the latest version of fastfetch into the `/usr/bin` directory:
+
+    ``` bash
+    sudo ./opt/scripts/fastfetch-install.sh --dir /usr
+    ```
+
+5.  Copy the `login.jsonc` preset file into the presets directory:
+
+    ``` bash 
+    sudo cp login.jsonc /usr/share/fastfetch/presets
+    ```
+
+6.  Add the `fastfetch` command to the `~/.bashrc` file:
+
+    ``` bash 
+    echo "" && fastfetch -c login  # (1)!
+    ```
+
+    1. The `#!bash echo ""` command inserts a blank line above the Fastfetch printout. The symbols `&&` tell Bash to run the first command then the second command in order.
+
+#### Auto Update
+
+1.  Create the Systemd service unit file:
+
+    ``` bash
+    sudo nano /etc/systemd/system/fastfetch-update.service
+    ```
+
+    ``` systemd { .mono-title title="/etc/systemd/system/fastfetch-update.service" }
+    [Unit]
+    Description=Weekly Fastfetch update script
+
+    [Service]
+    Type=oneshot
+    ExecStart=/opt/scripts/fastfetch-install.sh --dir /usr
+
+    [Install]
+    WantedBy=multi-user.target
+    ```
+
+2.  Create the Systemd timer unit file:
+
+    ``` bash
+    sudo nano /etc/systemd/system/fastfetch-update.timer
+    ```
+
+    ``` systemd { .mono-title title="/etc/systemd/system/fastfetch-update.timer" }
+    [Unit]
+    Description=Run weekly Fastfetch update script
+
+    [Timer]
+    OnCalendar=Sun 06:00:00
+    Persistent=true
+    RandomizedDelaySec=5m
+
+    [Install]
+    WantedBy=timers.target
+    ```
+
+3.  Reload Systemd daemons and enable timer unit:
+
+    ``` bash
+    sudo systemctl daemon-reload
+    sudo systemctl enable --now fastfetch-update.timer
+    ```

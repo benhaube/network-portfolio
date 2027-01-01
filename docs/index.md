@@ -224,6 +224,9 @@ hide:
 [:services-openspeedtest:&ensp;OpenSpeedTest](03_services/openspeedtest.md)
 : A free & open-source HTML5 network performance estimation tool.
 
+[:services-peanut:&ensp;PeaNUT](03_services/peanut.md)
+: A tiny dashboard for network UPS tools. PeaNUT is a user-friendly UI that can monitor UPS devices connected to your network via NUT, view real-time statistics and status of UPS devices, execute commands on UPS devices, and provide API access for integration with other tools.
+
 [:services-pi-hole:&ensp;Pi-hole](03_services/pi-hole.md)
 : A DNS sinkhole that protects your devices from unwanted content without installing any client-side software.
 

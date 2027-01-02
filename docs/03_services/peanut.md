@@ -86,9 +86,9 @@ A tiny dashboard for network UPS tools. PeaNUT is a user-friendly UI that can mo
 
 ### :symbols-file-type-corner:&ensp;Environment Variables
 
-The `.env` file stores the variable, `AUTH_SECRET`. This is a 32-bit base64 encoded string that keeps browser sessions valid across restarts. The container will run without settings this variable, but browser sessions will need to re-authenticate every time the server or container restarts.
+The `.env` file stores the variable, `AUTH_SECRET`. This is a 256-bit / 32-byte base64 encoded string that keeps browser sessions valid across restarts. The container will run without settings this variable, but browser sessions will need to re-authenticate every time the server or container restarts.
 
-1.  Generate a random 32-bit base64 encoded string with the following command:
+1.  Generate a random 256-bit / 32-byte base64 encoded string with the following command:
 
     ``` bash
     openssl rand -base64 32
